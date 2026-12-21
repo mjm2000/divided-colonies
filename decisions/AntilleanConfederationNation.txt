@@ -3,6 +3,7 @@ country_decisions = {
 	antillean_confederation_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -79,9 +80,11 @@ country_decisions = {
 			}
 		}
 		change_tag = ATC
-		ai_will_do = {
+		
+	}
+        ai_will_do = {
 			factor = 1
 		}
-	}
 
+}
 }

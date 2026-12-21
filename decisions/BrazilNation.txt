@@ -3,6 +3,7 @@ country_decisions = {
 	brazil_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -95,7 +96,8 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-		change_tag = BLV
+			change_primary_culture = brazilian
+		change_tag = BRZ
 		}
 		ai_will_do = {
 			factor = 1

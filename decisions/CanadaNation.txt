@@ -3,6 +3,7 @@ country_decisions = {
 	canada_nation = {
 		major = yes
 		potential = {
+			culture_group = british
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = ACD
@@ -89,6 +90,7 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			change_primary_culture = anglo_canadian
 			change_tag = CAN
 		}
 		ai_will_do = {

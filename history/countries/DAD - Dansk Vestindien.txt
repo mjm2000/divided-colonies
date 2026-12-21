@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = crucian
+religion = protestant
+capital = 481

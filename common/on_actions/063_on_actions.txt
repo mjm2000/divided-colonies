@@ -1,7 +1,5 @@
 on_bi_yearly_pulse_4 = {
 	events = {
-		colonialimmigrantcultures.3
-		colonialimmigrantcultures.35
 		colonial_border_cleanup_core.1
 		colonial_border_cleanup_core.2
 

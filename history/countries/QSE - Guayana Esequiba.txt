@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = granadan
+religion = catholic
+capital = 2803

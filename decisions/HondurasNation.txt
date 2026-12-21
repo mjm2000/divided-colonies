@@ -3,6 +3,7 @@ country_decisions = {
 	honduras_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes

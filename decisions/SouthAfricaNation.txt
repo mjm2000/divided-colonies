@@ -3,6 +3,10 @@ country_decisions = {
 	southafrica_nation = {
 		major = yes
 		potential = {
+			OR = {
+				culture_group = british
+				primary_culture = dutch
+			}
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes

@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = cocoliche
+religion = catholic
+capital = 777

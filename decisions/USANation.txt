@@ -3,6 +3,7 @@ country_decisions = {
 	usa_nation = {
 		major = yes
 		potential = {
+			culture_group = british
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = NEG
@@ -94,6 +95,7 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			change_primary_culture = american
 			change_tag = USA
 		}
 		ai_will_do = {

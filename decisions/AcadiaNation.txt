@@ -92,6 +92,13 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			if = {
+				limit = { OR = { primary_culture = anglois primary_culture = plantagenian } }
+				change_primary_culture = plantagenian
+			}
+			else = {
+				change_primary_culture = acadian
+			}
 			change_tag = ACD
 		}
 		ai_will_do = {

@@ -67,7 +67,7 @@ country_decisions = {
 			is_free_or_tributary_trigger = yes
 			is_at_war = no
 			capital_scope = {
-				colonial_region = colonial_eastern_america
+				province_group = colonial_eastern_america
 				is_core = ROOT
 			}
 			2563 = {

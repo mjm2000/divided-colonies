@@ -1,4 +1,5 @@
 namespace = colonial_borders
+namespace = colonial_bordersNZadd
 
 # if colonial/former colonial country with colony vassals
 # somehow gets land in their vassal's territory - give it to vassal
@@ -3768,12 +3769,12 @@ country_event = {
 		any_country = {
 			vassal_of = ROOT
 			capital_scope = {
-				colonial_region = colonial_australia
+				province_group = colonial_australia
 			}
 		}
 		any_province = {
 			owned_by = ROOT
-			colonial_region = colonial_australia
+			province_group = colonial_australia
 		}
 	}	
 	mean_time_to_happen = {
@@ -3791,7 +3792,7 @@ country_event = {
 			limit = {
 				vassal_of = ROOT
 				capital_scope = {
-					colonial_region = colonial_australia
+					province_group = colonial_australia
 				}
 			}
 			country_event = {
@@ -5575,7 +5576,7 @@ country_event = {
 	}
 }
 country_event = {
-	id = colonial_borders.144
+	id = colonial_borders.154
 	title = "colonial_borders.EVTNAME144"
 	desc = "colonial_borders.EVTDESC1"
 	picture = BIG_BOOK_eventPicture
@@ -5622,7 +5623,7 @@ country_event = {
 				}
 			}
 			country_event = {
-				id = colonial_borders.145
+				id = colonial_borders.155
 			}
 		}
 		ai_chance = {
@@ -5639,7 +5640,7 @@ country_event = {
 }
 #second part of event
 country_event = {
-	id = colonial_borders.145
+	id = colonial_borders.155
 	title = "colonial_borders.EVTNAME2"
 	desc = "colonial_borders.EVTDESC2"
 	picture = BIG_BOOK_eventPicture
@@ -5660,7 +5661,7 @@ country_event = {
 }
 
 country_event = {
-	id = colonial_borders.146
+	id = colonial_borders.156
 	title = "colonial_borders.EVTNAME146"
 	desc = "colonial_borders.EVTDESC1"
 	picture = BIG_BOOK_eventPicture

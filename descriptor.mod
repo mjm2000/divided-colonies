@@ -1,4 +1,4 @@
-name="Divided Colonies 2.2(1.28)"
+name="Divided Colonies"
 archive="mod/dividedcolonies.zip"
 tags={
 	"Expansion"

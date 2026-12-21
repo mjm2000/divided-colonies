@@ -3,6 +3,7 @@ country_decisions = {
 	la_plata_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = PGN
@@ -80,6 +81,7 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			change_primary_culture = platinean
 			change_tag = LAP
 		}
 		ai_will_do = {

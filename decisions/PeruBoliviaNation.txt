@@ -3,6 +3,7 @@ country_decisions = {
 	peru_bolivia_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation}
 				tag = PEU
@@ -73,7 +74,7 @@ country_decisions = {
 					}
 				ROOT = {
 					inherit = PREV
-				}`
+				}
 			}
 			if = {
 				limit = {

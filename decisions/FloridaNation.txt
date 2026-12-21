@@ -24,7 +24,7 @@ country_decisions = {
 					}
 					capital_scope = {
 						OR = {
-							colonial_region = colonial_eastern_america
+							province_group = colonial_eastern_america
 							colonial_region = colonial_louisiana
 						}
 						is_core = ROOT
@@ -62,7 +62,7 @@ country_decisions = {
 			is_at_war = no
 			capital_scope = {
 				OR = {
-					colonial_region = colonial_eastern_america
+					province_group = colonial_eastern_america
 					colonial_region = colonial_louisiana
 				}
 				is_core = ROOT

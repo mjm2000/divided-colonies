@@ -3,6 +3,7 @@ country_decisions = {
 	grancolombia_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = VNZ

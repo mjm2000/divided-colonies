@@ -1570,6 +1570,7 @@ country_event = {
 			clr_province_flag = cotton_gin_flag1
 			add_province_modifier = { 
 				name = cotton_gin
+				duration = -1
 			}
 		}
 		random_owned_province = {
@@ -1579,6 +1580,7 @@ country_event = {
 			clr_province_flag = cotton_gin_flag2
 			add_province_modifier = { 
 				name = cotton_gin
+				duration = -1
 			}
 		}
 		random_owned_province = {
@@ -1588,6 +1590,7 @@ country_event = {
 			clr_province_flag = cotton_gin_flag3
 			add_province_modifier = { 
 				name = cotton_gin
+				duration = -1
 			}
 		}
 	}
@@ -2310,7 +2313,7 @@ country_event = {
 
 	option = {
 		name = "usa_dlc.EVTOPTA60" # Raise Professional Army
-		create_general = 50
+		create_general = { tradition = 50 }
 		add_mil_power = 100
 		add_army_tradition = 20
 	}

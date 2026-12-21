@@ -3,6 +3,7 @@ country_decisions = {
 	quebec_nation = {
 		major = yes
 		potential = {
+			culture_group = french
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = ACD
@@ -88,6 +89,13 @@ country_decisions = {
 					NOT = { government_rank = 2 }
 				}
 				set_government_rank = 2
+			}
+			if = {
+				limit = { OR = { primary_culture = anglois primary_culture = plantagenian } }
+				change_primary_culture = plantagenian
+			}
+			else = {
+				change_primary_culture = quebecois
 			}
 			change_tag = QUE
 		}

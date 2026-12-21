@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = nou_catala
+religion = catholic
+capital = 2833

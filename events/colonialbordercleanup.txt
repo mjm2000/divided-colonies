@@ -703,12 +703,12 @@ country_event = {
 
 	trigger = {
 		any_province = {
-			colonial_region = colonial_australia
+			province_group = colonial_australia
 			owner = {
 				is_colonial_nation_of = ROOT
 				capital_scope = {
 					NOT = {
-						colonial_region = colonial_australia
+						province_group = colonial_australia
 					}
 				}
 			}
@@ -725,12 +725,12 @@ country_event = {
 		name = "colonial_border_cleanup.EVTOPT1" #fix the provinces
 		every_province = {
 			limit = {
-				colonial_region = colonial_australia
+				province_group = colonial_australia
 				owner = {
 					is_colonial_nation_of = ROOT
 					capital_scope = {
 						NOT = {
-							colonial_region = colonial_australia
+							province_group = colonial_australia
 						}
 					}
 				}
@@ -744,12 +744,12 @@ country_event = {
 		name = "colonial_border_cleanup.EVTOPT2" #allow them to keep provinces
 		every_province = {
 			limit = {
-				colonial_region = colonial_australia
+				province_group = colonial_australia
 				owner = {
 					is_colonial_nation_of = ROOT
 					capital_scope = {
 						NOT = {
-							colonial_region = colonial_australia
+							province_group = colonial_australia
 						}
 					}
 				}

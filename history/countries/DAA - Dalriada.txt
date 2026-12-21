@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = caledonian
+religion = reformed
+capital = 979

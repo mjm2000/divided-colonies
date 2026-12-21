@@ -161,6 +161,7 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			change_primary_culture = yankee
 			change_tag = NEG
 		}
 		ai_will_do = {

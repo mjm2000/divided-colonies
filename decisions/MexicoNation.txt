@@ -3,6 +3,7 @@ country_decisions = {
 	mexico_nation = {
 		major = yes
 		potential = {
+			culture_group = iberian
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = YUC
@@ -89,6 +90,7 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
+			change_primary_culture = mexican
 			change_tag = MEX
 		}
 		ai_will_do = {

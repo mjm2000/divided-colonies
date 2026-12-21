@@ -1,0 +1,190 @@
+# culture region | Wikimedia Commons file | other file names to try
+# The flag of the colony or settlement the nation is based on, of the place
+# today, or of the people who settled there.
+en acadia | Flag of Annapolis Royal.svg
+en newbrunswick | Flag of New Brunswick.svg
+en newfoundland | Flag of Newfoundland and Labrador.svg
+en lowercanada | Flag of the Eastern Townships.svg
+en uppercanada | Flag of Ontario.svg
+en ruperts_land | Flag of the Hudson's Bay Company.svg | Hudson's Bay Company Flag.svg | Flag of Hudson's Bay Company.svg
+en maine | Flag of Maine (1901–1909).svg | Flag of Maine (1901-1909).svg | Flag of Maine, 1901-1909.svg
+en newhampshire | Flag of New Hampshire.svg
+en vermont | Flag of the Vermont Republic.svg | Flag of the Green Mountain Boys.svg
+en massachusetts | Flag of Massachusetts.svg | Flag of the Massachusetts Bay Colony.svg
+en rhodeisland | Flag of Rhode Island.svg
+en connecticut | Flag of Connecticut.svg
+en newyork | Flag of New York.svg | Flag of New York City.svg
+en jersey | Flag of New Jersey.svg
+en pennsylvania | Flag of Pennsylvania.svg
+en delaware | Flag of Delaware.svg
+en maryland | Flag of Maryland.svg
+en virginia | Flag of Virginia.svg
+en northcarolina | Flag of North Carolina.svg
+en southcarolina | Flag of South Carolina.svg
+en georgia | Flag of Georgia (U.S. state).svg | Flag of the State of Georgia.svg
+en florida | Flag of the Republic of East Florida.svg | Patriot Flag of East Florida.svg | Flag of Florida.svg
+en ohio | Flag of Ohio.svg
+en louisiana | Flag of Arkansas.svg
+en texas | Flag of Texas.svg
+en new_mexico | Flag of New Mexico.svg
+en california | Flag of California.svg
+en oregon | Flag of Oregon.svg
+en alaska | Flag of Alaska.svg
+en newnavarra | Flag of the Republic of Sonora.svg | Flag of Republic of Sonora.svg | Flag of the Republic of Lower California.svg
+en honduras | Flag of British Honduras (1919–1981).svg | Flag of British Honduras.svg | Flag of Belize.svg
+en nicaragua | Flag of the Mosquito Coast.svg | Flag of the Mosquito Monarchy.svg | Flag of Mosquitia.svg
+en colombia | Flag of San Andrés y Providencia.svg | Flag of the San Andrés, Providencia and Santa Catalina Department.svg
+en peru | Flag of the South Sea Company.svg
+en la_plata | Flag of the Falkland Islands.svg
+en guyana | Flag of British Guiana (1919–1954).svg | Flag of British Guiana.svg | Flag of British Guiana (1955–1966).svg
+en new_south_wales | Flag of New South Wales.svg
+en victoria | Flag of Victoria (Australia).svg
+en queensland | Flag of Queensland.svg
+en south_australia | Flag of South Australia.svg
+en western_australia | Flag of Western Australia.svg
+en northwest_territory | Flag of the Northern Territory.svg
+en tasmania | Flag of Tasmania.svg
+en new_zealand | Flag of New Zealand.svg
+sc acadia | Flag of Nova Scotia.svg
+sc ruperts_land | Flag of Manitoba.svg
+sc colombia | Flag of the Company of Scotland.svg | Flag of the Company of Scotland Trading to Africa and the Indies.svg | Flag of the Darien Company.svg
+sc nicaragua | Flag of Poyais.svg | Green Cross Flag of Poyais.svg | Flag of the Territory of Poyais.svg
+sc lowercanada | Flag of Glengarry County, Ontario.svg
+ie newfoundland | Flag of the Newfoundland Tricolour.svg | Newfoundland Tricolour.svg | Newfoundland tricolour.svg | Flag of the Star of the Sea Association.svg
+ie texas | Flag of the Saint Patrick's Battalion.svg | Saint Patrick's Battalion flag.svg | Flag of the Saint Patrick's Battalion (Reconstruction).svg
+ie new_south_wales | Flag of the Castle Hill rebellion.svg | Flag of Australia First.svg
+ie victoria | Eureka Flag.svg | Flag of the Eureka Stockade.svg
+wl la_plata | Flag of Y Wladfa.svg | Flag of the Welsh colony in Patagonia.svg | Flag of Puerto Madryn.svg | Flag of Chubut.svg | Bandera de la Provincia del Chubut.svg
+wl newfoundland | Flag of Wales.svg
+fr acadia | Flag of Acadia.svg
+fr newbrunswick | Flag of Madawaska.svg
+fr newfoundland | Flag of the Franco-Newfoundlanders.svg | Franco-Terreneuvien flag.svg | Flag of the Franco-Terreneuviens.svg
+fr lowercanada | Flag of Quebec.svg
+fr uppercanada | Flag of the Franco-Ontarians.svg | Franco-Ontarian flag.svg | Flag of Franco-Ontarians.svg
+fr ruperts_land | Flag of the Franco-Manitobains.svg | Franco-Manitoban flag.svg | Flag of the Franco-Manitobans.svg
+fr alaska | Flag of the Franco-Yukonnais.svg | Franco-Yukonnais flag.svg | Flag of the Franco-Yukonnais people.svg
+fr maine | Drapeau Franco-Américain.svg
+fr oregon | FlagofFranco-Colombiens.png
+fr louisiana | Flag of Louisiana (Feb 1861).svg | Flag of New Orleans, Louisiana.svg | Flag of New Orleans.svg
+fr ohio | Flag of the Illinois Country.svg | Flag of St. Louis, Missouri.svg | Flag of St. Louis.svg
+fr hispaniola | Flag of Saint-Domingue.svg | Flag of Haiti (1803).svg | Flag of Haiti (1791-1803).svg | Flag of Haiti (1803–1805).svg
+fr chile | Flag of the Kingdom of Araucanía and Patagonia.svg | Flag of the Kingdom of Araucania and Patagonia.svg | Flag of Araucania and Patagonia.svg
+fr graopara | Flag of the Republic of Independent Guyana (1886-1887).svg
+fr guyana | Flag of French Guiana.svg | Flag of French Guiana (local).svg
+es mexico | Flag of New Spain.svg | Bandera de Nueva España.svg
+es newgalicia | Flag of Jalisco.svg
+es newnavarra | Flag of Sonora.svg
+es newbiscay | Flag of Durango.svg
+es nuevo_leon | Flag of Nuevo Leon.svg | Flag of Nuevo León.svg
+es nuevo_santander | Flag of Tamaulipas.svg
+es nueva_extremadura | Flag of Coahuila.svg
+es yucatan | Flag of the Republic of Yucatan.svg | Flag of Yucatán.svg
+es texas | Flag of Coahuila y Tejas.svg | Flag of the First Republic of Texas.svg | Flag of Coahuila and Texas.svg
+es new_mexico | Flag of Santa Fe, New Mexico.png
+es california | Flag of the Californias.svg | Flag of Alta California.svg | Bandera de Baja California.svg
+es florida | Flag of Cross of Burgundy.svg
+es louisiana | Flag of Spanish Louisiana.svg | Flag of West Florida.svg
+es guatemala | Flag of Guatemala (1825–1838).svg | Flag of Guatemala.svg
+es chiapas | Flag of Chiapas.svg
+es honduras | Flag of Honduras.svg
+es san_salvador | Flag of El Salvador (1865–1912).svg | Flag of El Salvador.svg
+es nicaragua | Flag of Nicaragua.svg
+es costa_rica | Flag of Costa Rica (state).svg
+es cuba | Flag of La Demajagua.svg | La Demajagua Flag.svg | Flag of Cuba.svg
+es hispaniola | Flag of the Dominican Republic.svg
+es colombia | Flag of New Granada.svg | Flag of Cundinamarca.svg | Flag of the Free State of Cundinamarca.svg
+es venezuela | Flag of Venezuela (1811).svg | Flag of Venezuela (1811–1812).svg | Flag of the Captaincy General of Venezuela.svg
+es quito | Flag of Quito (1809).svg | Flag of Quito.svg | Bandera de Quito.svg
+es peru | Flag of Peru (1822).svg | Flag of Peru (1821–1822).svg | Flag of Peru (1821-1822).svg
+es upper_peru | Flag of Chuquisaca.svg | Flag of Bolivia (1825).svg | Flag of Bolivia (1825-1826).svg
+es chile | Flag of Chile (1812-1814).svg | Flag of Chile (1812–1814).svg | Flag of Chile (Patria Vieja).svg
+es la_plata | Flag of Argentina (1818).svg | Flag of Buenos Aires.svg | Bandera de la Provincia de Buenos Aires.svg
+es paraguay | Flag of Paraguay (1812-1826).svg | Flag of Paraguay (1811).svg | Flag of Paraguay (1812–1826).svg
+es uruguay | Flag of Artigas.svg | Flag of the Liga Federal.svg | Artigas Flag.svg
+es guyana | Flag of Bolívar State.svg | Flag of Bolivar State.svg
+ct california | Flag of Catalonia.svg
+ct florida | Bandera de Menorca.svg
+bq newfoundland | Flag of the Basque Country.svg
+bq acadia | Flag of Saint-Pierre and Miquelon.svg
+bq newbiscay | Bandera de Vizcaya.svg
+bq venezuela | Flag of the Guipuzcoan Company of Caracas.svg | Flag of the Royal Gipuzkoan Company of Caracas.svg | Flag of the Compañía Guipuzcoana.svg
+pt newfoundland | Flag of Terceira.svg
+pt uruguay | Flag of the Provincia Cisplatina.svg
+pt graopara | Bandeira do Pará.svg | Flag of Pará.svg
+pt maranhao | Bandeira do Maranhão.svg
+pt pernambuco | Bandeira de Pernambuco.svg
+pt bahia | Bandeira da Bahia.svg
+pt goyaz | Flag of Goiás.svg | Bandeira de Goiás.svg
+pt matogrosso | Bandeira de Mato Grosso.svg
+pt espirito_santo | Bandeira do Espírito Santo.svg
+pt sao_paulo | Bandeira do estado de São Paulo.svg | Bandeira de São Paulo.svg
+pt rio | Bandeira do estado do Rio de Janeiro.svg | Flag of Rio de Janeiro.svg
+pt riograndedosul | Bandeira do Rio Grande do Sul.svg | Flag of Piratini Republic.svg
+pt minasgerais | Bandeira de Minas Gerais.svg
+pt guyana | Bandeira do Amapá.svg
+nl newyork | Flag of New Amsterdam.svg | Flag of New Netherland.svg | Flag of the Dutch West India Company.svg
+nl jersey | Flag of Jersey City, New Jersey.png
+nl pennsylvania | Flag of the Dutch West India Company.svg | Flag of the Geoctroyeerde West-Indische Compagnie.svg
+nl delaware | Flag of Sussex County, Delaware.svg | Flag of Lewes, Delaware.svg
+nl connecticut | Flag of Albany, New York.svg
+nl guyana | Flag of Suriname (1959–1975).svg | Flag of Suriname (1959-1975).svg
+nl pernambuco | Flag of New Holland.svg | Flag of Dutch Brazil.svg | Flag of New-Holland.svg
+nl western_australia | Flag of the Dutch East India Company.svg
+nl new_zealand | Flag of Zeeland.svg
+de venezuela | Flag of Colonia Tovar.svg | Flag of Augsburg.svg
+de paraguay | Flag of Nueva Germania.svg
+de guyana | Flag of Hanau.svg | Flag of Hesse-Hanau.svg
+de newbrunswick | Flag of Brunswick.svg | Flag of the Duchy of Brunswick.svg | Flagge Herzogtum Braunschweig.svg
+de pennsylvania | Flag of the Pennsylvania German.png
+de sao_paulo | Flag of Blumenau.svg
+de rio | Bandeira de Nova Friburgo - RJ.svg
+de riograndedosul | Bandeira de São Leopoldo.svg | Bandeira de Novo Hamburgo.svg
+de northcarolina | Flag of New Bern, North Carolina.svg | Flag of Bern.svg | Flag of Canton of Bern.svg
+de new_south_wales | Flag of German New Guinea (proposed).svg | Proposed flag of German New Guinea.svg
+se delaware | Flag of New Sweden.svg | Flag of Wilmington, Delaware.svg
+se ohio | Swedish-American flag.svg
+se jersey | Flag of Salem County, New Jersey.svg
+se hispaniola | Flag of Saint Barthélemy (local).svg | Flag of Saint Barthelemy (local).svg
+dk greenland | Flag of Greenland.svg
+dk jersey | Flag of Borough of the Bronx.svg
+no newfoundland | Flag of Vinland.svg | Vinland flag.svg
+no greenland | Flag of Greenland (proposed, 1985).svg
+fi oregon | Flag of Finnish Americans.svg
+it argentina | Flag of Italian Argentines.svg
+it riograndedosul | Flag of Talian.svg | Bandeira de Caxias do Sul.svg
+it uruguay | Flag of the Italian Legion.svg
+cu venezuela | Flag of Courland.svg | Flag of the Duchy of Courland and Semigallia.svg | Flag of Courland (state).svg
+cu guyana | Flag of Tobago.svg
+pl sao_paulo | Bandeira de Curitiba.svg
+pl uppercanada | Flag of Kashubia.svg | Kashubian flag.svg | Flag of Kashubians.svg
+pl texas | Flag of Silesia.svg
+cz greenland | Flag of the Moravian Church.svg
+cz texas | Flag of Czech Texans.svg
+cz northcarolina | Flag of Winston-Salem, North Carolina.svg
+ru alaska | Flag of the Russian-American Company.svg | Flag of the Russian American Company.svg | Flag of the Russian-American Company (1806).svg
+ru california | Flag of the Russian-American Company (1806).svg | Flag of the Russian-American Company.svg
+ru queensland | Flag of Maclay Coast.svg
+ua ruperts_land | Flag of Ukrainian Canadians.svg
+ua oregon | Flag of Green Ukraine.svg
+yu chile | Flag of Antofagasta, Chile.svg
+gr florida | Flag of New Smyrna Beach, Florida.svg
+ro chile | Flag of Tierra del Fuego Province, Argentina.svg | Flag of Tierra del Fuego, Argentina.svg
+dk caribbean_territory | Flag of Denmark (state).svg
+fr canadian_territory | Royal Standard of the King of France.svg | Pavillon royal de la France.svg | Royal Standard of France.svg
+fr mexican_territory | Flag of Mexico (1864-1867).svg | Flag of the Second Mexican Empire (1864-1867).svg
+nl caribbean_territory | Flag of the Netherlands Antilles (1986–2010).svg | Flag of the Netherlands Antilles.svg
+nl brazilian_territory | Flag of New Holland.svg
+nl american_territory | Flag of the Dutch West India Company.svg
+nl australia_territory | Flag of the Dutch East India Company.svg
+pt brazilian_territory | Flag of the United Kingdom of Portugal, Brazil, and the Algarves.svg
+ie caribbean_territory | Flag of Montserrat.svg
+de gran_colombian_territory | Flag of Augsburg.svg
+fr australia_territory | Flag of New Caledonia.svg
+es venezuelan_guyana | Flag of Guayana Esequiba.svg | Bandera de la Guayana Esequiba.svg
+en lowercanada | Flag of the Patriote movement (Lower Canada).svg
+ro chile | Bandera de la Provincia de Tierra del Fuego.svg
+ua ruperts_land | Flag of Ukrainian-Canadians.svg
+ua riograndedosul | Flag of Prudentópolis.svg
+yu chile | Flag of Antofagasta Region, Chile.svg
+sc new_zealand | Flag of Otago.svg
+de la_plata | Bandera de Nueva Helvecia.svg

@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = peruano
+religion = catholic
+capital = 2833

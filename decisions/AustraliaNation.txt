@@ -3,6 +3,7 @@ country_decisions = {
 	australia_nation = {
 		major = yes
 		potential = {
+			culture_group = british
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -27,7 +28,7 @@ country_decisions = {
 			is_subject = no
 			is_at_war = no
 			capital_scope = {
-				colonial_region = colonial_australia
+				province_group = colonial_australia
 				is_core = ROOT
 				NOT = {
 					OR = {
@@ -75,6 +76,7 @@ country_decisions = {
 			}
 			add_prestige = 25
 			set_country_flag = changed_from_colonial_nation
+			change_primary_culture = australian
 			change_tag = AUS
 		}
 		ai_will_do = {
