@@ -9,6 +9,7 @@ country_decisions = {
 			NOT = { tag = PAP }
 			OR = {
 				is_former_colonial_nation = yes
+				has_country_flag = dc_regional_nation # a state formed by our decisions
 				is_colonial_nation = yes
 				AND = {
 					NOT = {

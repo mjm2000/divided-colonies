@@ -6,6 +6,7 @@ country_decisions = {
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
+				has_country_flag = dc_regional_nation # a state formed by our decisions
 				is_colonial_nation = yes
 			}
 			capital_scope = {
@@ -15,7 +16,7 @@ country_decisions = {
 		}
 		allow = {
 			adm_tech = 10
-			is_former_colonial_nation = yes
+			OR = { is_former_colonial_nation = yes AND = { has_country_flag = dc_regional_nation is_subject = no } }
 			is_subject = no
 			is_at_war = no
 			capital_scope = {
