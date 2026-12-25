@@ -1,0 +1,1 @@
+ENG = { enable_religion = baptist change_religion = baptist add_church_power = 500 236 = { ga_gather = { faith = baptist } } 239 = { ga_gather = { faith = quaker } } 245 = { ga_gather = { faith = methodist } } 243 = { ga_gather = { faith = unitarian } } 244 = { ga_gather = { faith = mormon } } }

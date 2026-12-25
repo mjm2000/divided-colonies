@@ -10,6 +10,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = american_territory
@@ -142,6 +143,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -311,6 +313,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = american_territory
@@ -377,6 +380,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -437,6 +441,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = american_territory
@@ -487,6 +492,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = americanrevolutionleader
 		has_country_flag = americanrevolutionsuccess
@@ -529,6 +535,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = canadian_territory
@@ -661,6 +668,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -830,6 +838,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = canadian_territory
@@ -896,6 +905,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -956,6 +966,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = canadian_territory
@@ -1006,6 +1017,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = canadianrevolutionleader
 		has_country_flag = canadianrevolutionsuccess
@@ -1049,6 +1061,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = mexican_territory
@@ -1181,6 +1194,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -1350,6 +1364,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = mexican_territory
@@ -1416,6 +1431,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -1476,6 +1492,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = mexican_territory
@@ -1526,6 +1543,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = mexicanrevolutionleader
 		has_country_flag = mexicanrevolutionsuccess
@@ -1569,6 +1587,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = gran_colombian_territory
@@ -1701,6 +1720,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -1870,6 +1890,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = gran_colombian_territory
@@ -1936,6 +1957,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -1996,6 +2018,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = gran_colombian_territory
@@ -2046,6 +2069,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = gran_colombianrevolutionleader
 		has_country_flag = gran_colombianrevolutionsuccess
@@ -2089,6 +2113,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = brazilian_territory
@@ -2221,6 +2246,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -2390,6 +2416,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = brazilian_territory
@@ -2456,6 +2483,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -2516,6 +2544,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = brazilian_territory
@@ -2566,6 +2595,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = brazilianrevolutionleader
 		has_country_flag = brazilianrevolutionsuccess
@@ -2604,6 +2634,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_colonial_nation = yes
 		capital_scope = {
 			province_group = central_american_territory
@@ -2736,6 +2767,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		is_at_war = yes
 		capital_scope = {
@@ -2905,6 +2937,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = central_american_territory
@@ -2971,6 +3004,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		ai = yes
 		is_subject = no
 		capital_scope = {
@@ -3031,6 +3065,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		capital_scope = {
 			province_group = central_american_territory
@@ -3081,6 +3116,7 @@ country_event = {
 	picture = BIG_BOOK_eventPicture
 
 	trigger = {
+		NOT = { has_global_flag = dc_rev_system }	# events/dc_revolution.txt takes over
 		is_subject = no
 		has_country_flag = centralamericanrevolutionleader
 		has_country_flag = centralamericanrevolutionsuccess

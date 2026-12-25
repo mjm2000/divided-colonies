@@ -1,0 +1,10 @@
+government = tribal
+add_government_reform = polynesian_tribe
+government_rank = 1
+primary_culture = maori
+religion = animism
+technology_group = polynesian_tech
+capital = 1106 #Timaru
+
+# Later Start Dates Overhaul
+1453.5.29 = { capital = 2738 }

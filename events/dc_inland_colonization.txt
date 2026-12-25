@@ -1,0 +1,145 @@
+namespace = dc_inland
+
+# Once per game (also in old saves): attach the inland colonization modifiers
+# to every non-coastal province of the colonial regions. Their own triggers
+# stay while a colony grows; in 1750 the strong one gives way to the mild one.
+country_event = {
+	id = dc_inland.1
+	title = none
+	desc = none
+	picture = none
+	hidden = yes
+
+	trigger = {
+		NOT = { has_global_flag = dc_inland_modifiers_set }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	immediate = {
+		set_global_flag = dc_inland_modifiers_set
+		every_province = {
+			limit = {
+				has_port = no
+				OR = {
+					colonial_region = colonial_acadia
+					colonial_region = colonial_alaska
+					colonial_region = colonial_california
+					colonial_region = colonial_uppercanada
+					colonial_region = colonial_lowercanada
+					colonial_region = colonial_southcarolina
+					colonial_region = colonial_northcarolina
+					colonial_region = colonial_connecticut
+					colonial_region = colonial_delaware
+					colonial_region = colonial_florida
+					colonial_region = colonial_georgia
+					colonial_region = colonial_louisiana
+					colonial_region = colonial_maryland
+					colonial_region = colonial_maine
+					colonial_region = colonial_massachusetts
+					colonial_region = colonial_newbrunswick
+					colonial_region = colonial_newhampshire
+					colonial_region = colonial_jersey
+					colonial_region = colonial_new_mexico
+					colonial_region = colonial_newyork
+					colonial_region = colonial_vermont
+					colonial_region = colonial_newfoundland
+					colonial_region = colonial_ohio
+					colonial_region = colonial_oregon
+					colonial_region = colonial_pennsylvania
+					colonial_region = colonial_rhodeisland
+					colonial_region = colonial_ruperts_land
+					colonial_region = colonial_texas
+					colonial_region = colonial_virginia
+					colonial_region = colonial_mexico
+					colonial_region = colonial_guatemala
+					colonial_region = colonial_chiapas
+					colonial_region = colonial_honduras
+					colonial_region = colonial_nicaragua
+					colonial_region = colonial_costa_rica
+					colonial_region = colonial_san_salvador
+					colonial_region = colonial_newgalicia
+					colonial_region = colonial_newnavarra
+					colonial_region = colonial_newbiscay
+					colonial_region = colonial_nuevo_leon
+					colonial_region = colonial_nuevo_santander
+					colonial_region = colonial_nueva_extremadura
+					colonial_region = colonial_yucatan
+					colonial_region = colonial_cuba
+					colonial_region = colonial_hispaniola
+					colonial_region = colonial_guyana
+					colonial_region = colonial_tasmania
+					colonial_region = colonial_victoria
+					colonial_region = colonial_new_south_wales
+					colonial_region = colonial_queensland
+					colonial_region = colonial_northwest_territory
+					colonial_region = colonial_western_australia
+					colonial_region = colonial_south_australia
+					colonial_region = colonial_greenland
+					colonial_region = colonial_graopara
+					colonial_region = colonial_maranhao
+					colonial_region = colonial_pernambuco
+					colonial_region = colonial_bahia
+					colonial_region = colonial_goyaz
+					colonial_region = colonial_matogrosso
+					colonial_region = colonial_espirito_santo
+					colonial_region = colonial_sao_paulo
+					colonial_region = colonial_rio
+					colonial_region = colonial_riograndedosul
+					colonial_region = colonial_minasgerais
+					colonial_region = colonial_paraguay
+					colonial_region = colonial_uruguay
+					colonial_region = colonial_peru
+					colonial_region = colonial_upper_peru
+					colonial_region = colonial_chile
+					colonial_region = colonial_colombia
+					colonial_region = colonial_quito
+					colonial_region = colonial_venezuela
+					colonial_region = colonial_la_plata
+					colonial_region = colonial_new_zealand
+				}
+			}
+			if = {
+				limit = { NOT = { is_year = 1750 } }
+				add_permanent_province_modifier = { name = dc_inland_frontier duration = -1 }
+			}
+			else = {
+				add_permanent_province_modifier = { name = dc_inland_interior duration = -1 }
+			}
+		}
+	}
+
+	option = {
+		name = OK
+	}
+}
+
+# 1750: the interior opens up. The strong penalty becomes the mild one.
+country_event = {
+	id = dc_inland.2
+	title = none
+	desc = none
+	picture = none
+	hidden = yes
+
+	trigger = {
+		is_year = 1750
+		has_global_flag = dc_inland_modifiers_set
+		NOT = { has_global_flag = dc_inland_opened }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	immediate = {
+		set_global_flag = dc_inland_opened
+		every_province = {
+			limit = { has_province_modifier = dc_inland_frontier }
+			remove_province_modifier = dc_inland_frontier
+			add_permanent_province_modifier = { name = dc_inland_interior duration = -1 }
+		}
+	}
+
+	option = {
+		name = OK
+	}
+}

@@ -1,0 +1,25 @@
+sound = {
+	name = religion_baptist
+	file = "tab_religion_christian.wav"
+}
+
+sound = {
+	name = religion_quaker
+	file = "tab_religion_christian.wav"
+}
+
+sound = {
+	name = religion_methodist
+	file = "tab_religion_christian.wav"
+}
+
+sound = {
+	name = religion_unitarian
+	file = "tab_religion_christian.wav"
+}
+
+sound = {
+	name = religion_mormon
+	file = "tab_religion_christian.wav"
+}
+

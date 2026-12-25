@@ -1,0 +1,5 @@
+log = "GAX final"
+CAS = { every_subject_country = { country_event = { id = ga_jesuit.5 } } }
+956 = { owner = { country_event = { id = ga_identity.1 } } }
+968 = { owner = { country_event = { id = ga_identity.1 } } }
+CAS = { every_subject_country = { country_event = { id = ga_identity.1 } } }

@@ -1,0 +1,5 @@
+log = "GAX war test"
+968 = { owner = { save_global_event_target_as = ga_t } }
+event_target:ga_t = { grant_independence = yes }
+965 = { owner = { grant_independence = yes } }
+CAS = { every_subject_country = { country_event = { id = ga_jesuit.5 days = 2 } country_event = { id = ga_identity.2 days = 2 } } country_event = { id = ga_core.3 days = 4 } }

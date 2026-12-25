@@ -1,0 +1,12 @@
+# Divided Colonies: an independent nation of the New World: a former colonial
+# nation, or a state or union formed by this mod's decisions
+dc_new_world_state = {
+	is_subject = no
+	OR = {
+		is_former_colonial_nation = yes
+		has_country_flag = dc_regional_nation
+		has_country_flag = dc_rev_nation
+		has_country_flag = changed_from_colonial_nation
+		has_country_flag = dc_conf_central
+	}
+}

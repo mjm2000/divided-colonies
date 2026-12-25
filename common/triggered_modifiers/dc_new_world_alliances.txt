@@ -1,0 +1,163 @@
+# Divided Colonies: alliances between independent New World nations don't use
+# up diplomatic relations: each one gives a relation slot back (up to 10).
+# Tier N is active with at least N such allies, each adds one slot.
+
+dc_new_world_alliance_1 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 1
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 1
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_2 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 2
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 2
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_3 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 3
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 3
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_4 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 4
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 4
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_5 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 5
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 5
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_6 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 6
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 6
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_7 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 7
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 7
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_8 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 8
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 8
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_9 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 9
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 9
+		}
+	}
+	diplomatic_upkeep = 1
+}
+
+dc_new_world_alliance_10 = {
+	potential = {
+		dc_new_world_state = yes
+		num_of_allies = 10
+	}
+	trigger = {
+		calc_true_if = {
+			all_ally = {
+				dc_new_world_state = yes
+			}
+			amount = 10
+		}
+	}
+	diplomatic_upkeep = 1
+}

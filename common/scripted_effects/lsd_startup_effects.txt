@@ -1,0 +1,42 @@
+# Later Start Dates Overhaul: runs once per country from event lsd_startup.1. Nothing here applies to a 1444 start.
+lsd_startup_effect = {
+	# Reform progress a country would have earned by this date (vanilla starts everyone at zero)
+	if = {
+		limit = { has_global_flag = lsd_start_1492 NOT = { has_global_flag = lsd_start_1508 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 140
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1508 NOT = { has_global_flag = lsd_start_1579 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 180
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1579 NOT = { has_global_flag = lsd_start_1618 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 480
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1618 NOT = { has_global_flag = lsd_start_1701 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 760
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1701 NOT = { has_global_flag = lsd_start_1756 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 1100
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1756 NOT = { has_global_flag = lsd_start_1789 } NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 1500
+	}
+	if = {
+		limit = { has_global_flag = lsd_start_1789 NOT = { government = native } NOT = { government = tribal } is_colonial_nation = no }
+		change_government_reform_progress = 1900
+	}
+	# A few countries lose their history reform on load at some dates; give them a plain one
+	if = {
+		limit = { government = monarchy NOT = { OR = { has_reform = feudalism_reform has_reform = autocracy_reform has_reform = elective_monarchy_reform has_reform = plutocratic_reform has_reform = indian_sultanate_reform has_reform = nayankara_reform has_reform = misl_confederacy_reform has_reform = rajput_kingdom has_reform = negusa_nagast has_reform = solomonic_empire has_reform = chinese_warlord has_reform = grand_duchy_reform has_reform = daimyo has_reform = indep_daimyo has_reform = elective_monarchy has_reform = iqta has_reform = ottoman_government has_reform = prussian_monarchy has_reform = prussian_monarchy_base has_reform = austrian_dual_monarchy has_reform = principality has_reform = tsardom has_reform = mamluk_government has_reform = feudal_theocracy has_reform = celestial_empire has_reform = shogunate has_reform = english_monarchy has_reform = mandala_reform has_reform = revolutionary_empire_reform has_reform = holy_state_reform has_reform = austrian_archduchy_reform has_reform = siamese_absolutism has_reform = confucian_bureaucracy has_reform = musa_rule has_reform = mossi_federal_kingdom has_reform = kalmar_union has_reform = danish_archkingdom has_reform = norwegian_parliamentary_monarchy has_reform = livonian_military_monarchy has_reform = livonian_naval_monarchy has_reform = livonian_trade_monarchy has_reform = livonian_constitutional_monarchy has_reform = livonian_theocratic_monarchy has_reform = livonian_elective_monarchy has_reform = livonian_monarchy has_reform = livonian_diplomatic_monarchy has_reform = livonian_administrative_monarchy has_reform = livonian_mercenary_monarchy has_reform = livonian_admiral_monarchy has_reform = livonian_naval_controlled_monarchy has_reform = livonian_general_controlled_monarchy has_reform = livonian_absolute_monarchy has_reform = livonian_enlightened_monarchy has_reform = polish_great_sejm has_reform = polish_elective_monarchy has_reform = polish_autocratic_monarchy has_reform = lithuanian_grand_kingdom has_reform = lithuanian_grand_empire has_reform = eyalet_government has_reform = barbary_eyalet_government has_reform = sultanate_of_rum_reform has_reform = modernized_ottoman_government has_reform = reorganized_ottoman_government has_reform = feudal_france_reform has_reform = absolutist_france_reform has_reform = appanage_reform has_reform = ruthenian_tsardom has_reform = russian_empire_reform has_reform = korean_monarchy has_reform = beylik_government has_reform = al_andalusia_government has_reform = absolute_shogunate_reform has_reform = japanese_divine_empire has_reform = land_christian_sun_reform has_reform = british_monarchy has_reform = angevin_monarchy has_reform = absolute_british_monarchy has_reform = byzantine_autocracy_reform has_reform = reformed_byzantine_monarchy_reform has_reform = margraviate_reform has_reform = serbian_despotate_reform has_reform = bulgarian_tsardom_reform has_reform = tanistry_reform has_reform = irish_highkingdom_reform has_reform = scottish_monarchy_reform has_reform = sharifate_reform has_reform = caliphate_reform has_reform = barbary_sultanate_reform has_reform = roman_empire_reform has_reform = persian_government_reform has_reform = zoroastrian_persian_government_reform has_reform = portuguese_monarchy_reform has_reform = holy_imperial_monarchy_reform has_reform = burgundian_state_reform has_reform = bohemian_elective_kingdom_reform has_reform = stadthalter_monarchy_reform has_reform = janissary_autocracy_reform has_reform = admiralty_regime_reform has_reform = system_of_councils_reform has_reform = courts_of_navarra has_reform = league_of_lezhe_reform has_reform = tibetan_dual_government_reform has_reform = turkoman_ottoman_institutions has_reform = pronoiar_monarchy_reform has_reform = egyptian_government_reform has_reform = ayyubid_dynasty has_reform = arabic_plutocracy_reform has_reform = apostolic_kingdom has_reform = imperial_hungarian_government has_reform = andean_empire_reform has_reform = aztec_empire_reform has_reform = maya_confederation_reform has_reform = divine_kingship_reform has_reform = nahuatl_monarchy_reform has_reform = empire_of_trebizond has_reform = austrian_absolute_monarchy has_reform = merchant_aristocracy_reform has_reform = gothic_monarchy_reform } } }
+		add_government_reform = feudalism_reform
+	}
+	if = {
+		limit = { government = republic NOT = { OR = { has_reform = oligarchy_reform has_reform = signoria_reform has_reform = merchants_reform has_reform = venice_merchants_reform has_reform = civic_republicanism_government has_reform = pirate_republic_reform has_reform = noble_elite_reform has_reform = free_city has_reform = trading_city has_reform = ambrosian_republic has_reform = veche_republic has_reform = great_veche_republic has_reform = american_republic has_reform = federal_republic has_reform = colonial_government has_reform = crown_colony_government has_reform = private_enterprise_colony_government has_reform = self_governing_colony_government has_reform = dutch_republic has_reform = peasants_republic has_reform = ikko_ikki_republic_reform has_reform = revolutionary_republic_reform has_reform = junior_revolutionary_republic_reform has_reform = presidential_despot_reform has_reform = cossacks_reform has_reform = military_dictatorship_reform has_reform = protectorate_parliament_reform has_reform = prussian_republic_reform has_reform = united_cantons_reform has_reform = kongsi_federation has_reform = millenarian_theocracy_reform has_reform = great_russian_republic_reform has_reform = trade_company_government has_reform = english_parliamentary_republic_government has_reform = roman_republic_government has_reform = calvinist_republic_government has_reform = parliamentary_republic_reform has_reform = absolute_shogunate_reform has_reform = japanese_divine_empire has_reform = egyptian_government_reform has_reform = city_alliance_reform has_reform = turkoman_ottoman_institutions } } }
+		if = { limit = { culture_group = latin } add_government_reform = signoria_reform }
+		else = { add_government_reform = oligarchy_reform }
+	}
+}

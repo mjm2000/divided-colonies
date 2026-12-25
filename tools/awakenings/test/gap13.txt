@@ -1,0 +1,2 @@
+log = "GAX probe 13"
+956 = { owner = { every_owned_province = { change_culture = english } change_primary_culture = english country_event = { id = ga_probe.13 } } }

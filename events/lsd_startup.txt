@@ -1,0 +1,15 @@
+namespace = lsd_startup
+country_event = {
+	id = lsd_startup.1
+	title = "x"
+	desc = "x"
+	picture = ADVISOR_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { has_global_flag = lsd_start_1453 NOT = { has_country_flag = lsd_startup_done } }
+	immediate = {
+		set_country_flag = lsd_startup_done
+		lsd_startup_effect = yes
+	}
+	option = { name = "x" }
+}

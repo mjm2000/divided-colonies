@@ -1,0 +1,6 @@
+log = "GAX fire latin"
+every_country = { limit = { is_colonial_nation = yes religion = catholic } country_event = { id = ga_jesuit.1 } country_event = { id = ga_jesuit.2 } country_event = { id = ga_jesuit.3 } country_event = { id = ga_jesuit.5 } country_event = { id = ga_jesuit.6 } }
+CAS = { country_event = { id = ga_jesuit.4 } }
+PAP = { country_event = { id = ga_jesuit.7 } }
+PRU = { country_event = { id = ga_jesuit.8 } }
+RUS = { country_event = { id = ga_jesuit.8 } }

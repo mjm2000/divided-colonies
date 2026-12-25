@@ -1,0 +1,442 @@
+./common/church_aspects/ga_church_aspects.txt
+./common/event_modifiers/ga_event_modifiers.txt
+./common/on_actions/ga_on_actions.txt
+./common/on_actions/lsd_on_actions.txt
+./common/opinion_modifiers/ga_opinion_modifiers.txt
+./common/rebel_types/ga_baptist.txt
+./common/rebel_types/ga_methodist.txt
+./common/rebel_types/ga_mormon.txt
+./common/rebel_types/ga_quaker.txt
+./common/rebel_types/ga_unitarian.txt
+./common/religions/00_religion.txt
+./common/scripted_effects/ga_scripted_effects.txt
+./common/scripted_effects/lsd_startup_effects.txt
+./common/scripted_triggers/ga_scripted_triggers.txt
+./decisions/ga_decisions.txt
+./events/EuropeanLeagues.txt
+./events/flavorAIMARA.txt
+./events/flavorAYU.txt
+./events/flavorBAV.txt
+./events/flavorBNG.txt
+./events/flavorBOH.txt
+./events/flavorBRAPRU.txt
+./events/flavorBYZ.txt
+./events/flavorCAB.txt
+./events/flavorCHE.txt
+./events/flavorCYP.txt
+./events/flavorDAI.txt
+./events/flavorDAN.txt
+./events/flavorDLH.txt
+./events/FlavorENG.txt
+./events/flavorETH.txt
+./events/FlavorFRA.txt
+./events/FlavorGEO.txt
+./events/FlavorHAB.txt
+./events/flavorHOL.txt
+./events/flavorHUN.txt
+./events/flavorJAP.txt
+./events/flavorKOR.txt
+./events/flavorMAI.txt
+./events/flavorMAL.txt
+./events/flavorMAM.txt
+./events/flavorMCA.txt
+./events/flavorMUG.txt
+./events/FlavorPER.txt
+./events/FlavorPirates.txt
+./events/FlavorPOR.txt
+./events/flavorPOW.txt
+./events/FlavorRUS.txt
+./events/flavorSAX.txt
+./events/FlavorSPA.txt
+./events/FlavorSWE.txt
+./events/flavorTIM.txt
+./events/flavorTurkoman.txt
+./events/FlavorTUR.txt
+./events/FlavorVEN.txt
+./events/ga_anglican.txt
+./events/ga_core.txt
+./events/ga_dissent.txt
+./events/ga_identity.txt
+./events/ga_jesuit.txt
+./events/ga_reform.txt
+./events/ga_revival.txt
+./events/ga_second.txt
+./events/Incident_Great_Peasants_War.txt
+./events/lsd_startup.txt
+./events/ThePapacy.txt
+./events/TYWEvents.txt
+./events/WestAfrican.txt
+./gfx/interface/country_icon_religion.dds
+./gfx/interface/icon_religion.dds
+./gfx/interface/icon_religion_small.dds
+./gfx/interface/province_view_religion.dds
+./gfx/interface/religion_icons/baptist.dds
+./gfx/interface/religion_icons/methodist.dds
+./gfx/interface/religion_icons/mormon.dds
+./gfx/interface/religion_icons/quaker.dds
+./gfx/interface/religion_icons/unitarian.dds
+./history/countries/ADE - Aden.txt
+./history/countries/AHM - Ahmadnagar.txt
+./history/countries/AIR - Air.txt
+./history/countries/AJU - Ajuuraan.txt
+./history/countries/ALE - Alencon.txt
+./history/countries/ALG - Algiers.txt
+./history/countries/AMG - Armangnac.txt
+./history/countries/ANH - Anhalt.txt
+./history/countries/ANN - Annam.txt
+./history/countries/ARA - Aragon.txt
+./history/countries/ARL - Ardabil.txt
+./history/countries/AUV - Auvergne.txt
+./history/countries/AYU - Ayutthaya.txt
+./history/countries/BAL - Baluchistan.txt
+./history/countries/BEJ - Beja.txt
+./history/countries/BOH - Bohemia.txt
+./history/countries/BOU - Bourbonnais.txt
+./history/countries/BRE - Bremen.txt
+./history/countries/BRI - Brittany.txt
+./history/countries/BUR - Burgundy.txt
+./history/countries/CAO - Cahokia.txt
+./history/countries/CAS - Castile.txt
+./history/countries/CCA - Chisca.txt
+./history/countries/CHA - Champa.txt
+./history/countries/CHE - Cherokee.txt
+./history/countries/CHK - Champassak.txt
+./history/countries/CHP - Champagne.txt
+./history/countries/CHY - Cheyenne.txt
+./history/countries/COL - Colombia.txt
+./history/countries/COM - Comanche.txt
+./history/countries/COR - Corsica.txt
+./history/countries/CRE - Creek.txt
+./history/countries/DAI - Dai Viet.txt
+./history/countries/DAN - Denmark.txt
+./history/countries/DAU - Dauphine .txt
+./history/countries/DNZ - Danzig.txt
+./history/countries/EJZ - East Jianzhou.txt
+./history/countries/ENG - England.txt
+./history/countries/FOI - Foix.txt
+./history/countries/FOX - Fox.txt
+./history/countries/FRA - France.txt
+./history/countries/FRN - Frankfurt.txt
+./history/countries/GAZ - Gazikumukh.txt
+./history/countries/GBR - Great Britain.txt
+./history/countries/GDW - Gondwana.txt
+./history/countries/GEN - Genoa.txt
+./history/countries/GEO - Georgia.txt
+./history/countries/GER - Germany.txt
+./history/countries/GHD - Djerid.txt
+./history/countries/GLG - Glogau.txt
+./history/countries/GNV - Geneva.txt
+./history/countries/GOL - Great Horde.txt
+./history/countries/GOS - Goslar.txt
+./history/countries/GRA - Granada.txt
+./history/countries/GUJ - Gujarat.txt
+./history/countries/GUY - Gascony.txt
+./history/countries/GWA - Gwalior.txt
+./history/countries/HAB - Austria.txt
+./history/countries/HAM - Hamburg.txt
+./history/countries/HAN - Hannover.txt
+./history/countries/HAU - Hausa.txt
+./history/countries/HES - Hessen.txt
+./history/countries/HLR - Holy Roman Empire.txt
+./history/countries/HMI - Kara Del.txt
+./history/countries/HOL - Holland.txt
+./history/countries/HRZ - Herzegovina.txt
+./history/countries/HST - Huastec.txt
+./history/countries/HUR - Huron.txt
+./history/countries/IME - Imereti.txt
+./history/countries/IRO - Iroqouis.txt
+./history/countries/ITA - Italy.txt
+./history/countries/JNP - Jaunpur.txt
+./history/countries/JOL - Jolof.txt
+./history/countries/KAF - Kaffa.txt
+./history/countries/KGR - Kangra.txt
+./history/countries/KHM - Khmer.txt
+./history/countries/KHO - Khorasan.txt
+./history/countries/KIK - Kikondja.txt
+./history/countries/KIO - Kiowa.txt
+./history/countries/KLN - Keladi.txt
+./history/countries/KLP - Kalpi.txt
+./history/countries/KOL - Cologne.txt
+./history/countries/KRA - Krakow.txt
+./history/countries/LAK - Lakota.txt
+./history/countries/LAP - La Plata.txt
+./history/countries/LAU - Lauenburg.txt
+./history/countries/LEI - Leinster.txt
+./history/countries/LEN - Lenape.txt
+./history/countries/LOR - Lorraine.txt
+./history/countries/LUC - Lucca.txt
+./history/countries/MAL - Mali.txt
+./history/countries/MAR - Marathas.txt
+./history/countries/MEM - Memmingen.txt
+./history/countries/MEX - Mexico.txt
+./history/countries/MFL - Mikhlaf.txt
+./history/countries/MKL - Mecklenburg.txt
+./history/countries/MKP - Makwanpur.txt
+./history/countries/MLO - Milan.txt
+./history/countries/MNS - Munster.txt
+./history/countries/MOD - Modena.txt
+./history/countries/MOH - Mohawk.txt
+./history/countries/MOR - Morocco.txt
+./history/countries/MRE - Marehan.txt
+./history/countries/MRI - Mori.txt
+./history/countries/MYR - Yeren.txt
+./history/countries/NAK - Nakawe.txt
+./history/countries/NAP - Naples.txt
+./history/countries/NAV - Navarra.txt
+./history/countries/NDO - Ndongo.txt
+./history/countries/NED - Netherlands.txt
+./history/countries/NEV - Nevers.txt
+./history/countries/NHX - North Haixi.txt
+./history/countries/NOG - Nogai.txt
+./history/countries/NPL - Nepal.txt
+./history/countries/NRM - Normandy.txt
+./history/countries/NSA - Nassau.txt
+./history/countries/NUM - Nuremberg.txt
+./history/countries/NUP - nupe.txt
+./history/countries/OEO - Oneota.txt
+./history/countries/OIR - OiratHorde.txt
+./history/countries/ORL - Orleans.txt
+./history/countries/OSA - Osage.txt
+./history/countries/OTO - Otomi.txt
+./history/countries/PAL - Palatinate.txt
+./history/countries/PAR - Parma.txt
+./history/countries/PAT - Pattani.txt
+./history/countries/PEO - Peoria.txt
+./history/countries/PIM - Pima.txt
+./history/countries/POR - Portugal.txt
+./history/countries/PRO - Provence.txt
+./history/countries/REG - Regensburg.txt
+./history/countries/RIG - Riga.txt
+./history/countries/RJK - Rajkot.txt
+./history/countries/SER - Serbia.txt
+./history/countries/SFA - Sofala.txt
+./history/countries/SHL - Holstein.txt
+./history/countries/SHY - Shaybanid.txt
+./history/countries/SIC - Sicily.txt
+./history/countries/SMB - Sambas.txt
+./history/countries/SON - Songhai.txt
+./history/countries/SPA - Spain.txt
+./history/countries/SPI - SardiniaPiedmont.txt
+./history/countries/STK - Satake.txt
+./history/countries/SUK - Sukhothai.txt
+./history/countries/SWE - Sweden.txt
+./history/countries/SWI - Switzerland.txt
+./history/countries/TAU - Taungu.txt
+./history/countries/TEU - Teutonic Order.txt
+./history/countries/THU - Thuringia.txt
+./history/countries/TLA - Tlapanec.txt
+./history/countries/TMB - Timbuktu.txt
+./history/countries/TOU - Toulouse.txt
+./history/countries/TPQ - Tupiniquim.txt
+./history/countries/TRP - Tripoli.txt
+./history/countries/TTL - Three Leagues.txt
+./history/countries/TUN - Tunisia.txt
+./history/countries/TUS - Tuscany.txt
+./history/countries/TYR - Tyrone.txt
+./history/countries/ULM - Ulm.txt
+./history/countries/USA - United States.txt
+./history/countries/VER - Verden.txt
+./history/countries/WAI - Waitaha.txt
+./history/countries/WAM - Wampanoag.txt
+./history/countries/WCY - Wichiyena.txt
+./history/countries/WES - Westfalia.txt
+./history/countries/YOK - Yokot'an.txt
+./history/countries/ZAF - Zafunu.txt
+./history/countries/ZAN - Zwahili.txt
+./history/countries/ZAP - Zapotec.txt
+./history/countries/ZIM - Mutapa.txt
+./history/countries/ZUN - Zunghar.txt
+./history/provinces/1000 - Cree.txt
+./history/provinces/1001 - Sault.txt
+./history/provinces/1003 - Moose Cree.txt
+./history/provinces/1004 - Attawapiskat.txt
+./history/provinces/1005 - Swampy Cree.txt
+./history/provinces/1006 - Chipewyan.txt
+./history/provinces/1007 - Ojibwa.txt
+./history/provinces/1008 - Winnipeg.txt
+./history/provinces/1009 - Atikaki.txt
+./history/provinces/1010 - Manitoba.txt
+./history/provinces/1011 - Woods Cree.txt
+./history/provinces/1090 - Eora.txt
+./history/provinces/1095 - Falklands.txt
+./history/provinces/1098 - St. Helena.txt
+./history/provinces/1102 - Mauritius.txt
+./history/provinces/1757 - Oberpfalz.txt
+./history/provinces/1761 - Pfalz.txt
+./history/provinces/1762 - Kassel.txt
+./history/provinces/1813 - Saskatchewan.txt
+./history/provinces/1860 - Norfolk.txt
+./history/provinces/1861 - Derby.txt
+./history/provinces/1872 - Ulm.txt
+./history/provinces/1874 - Bremen.txt
+./history/provinces/1876 - Frankfurt.txt
+./history/provinces/2003 - Ktunaxa.txt
+./history/provinces/2011 - Shenandoah.txt
+./history/provinces/2012 - Arsigantegok.txt
+./history/provinces/2013 - Kennebec.txt
+./history/provinces/2015 - Nipigon.txt
+./history/provinces/2016 - Bungi.txt
+./history/provinces/2023 - Munsee.txt
+./history/provinces/233 - Cornwall.txt
+./history/provinces/234 - Hampshire.txt
+./history/provinces/235 - Kent.txt
+./history/provinces/236 - London.txt
+./history/provinces/237 - Oxfordshire.txt
+./history/provinces/238 - Essex.txt
+./history/provinces/239 - Gloucestershire.txt
+./history/provinces/240 - Shrewsbury.txt
+./history/provinces/241 - Glamorgan.txt
+./history/provinces/242 - Gwynedd.txt
+./history/provinces/243 - Lincoln.txt
+./history/provinces/244 - Lancashire.txt
+./history/provinces/245 - Yorkshire.txt
+./history/provinces/246 - Northumberland.txt
+./history/provinces/247 - Cumbria.txt
+./history/provinces/2482 - Kalapuya.txt
+./history/provinces/2486- Yakima.txt
+./history/provinces/2487 - Spokane.txt
+./history/provinces/2520 - Mengkonkia.txt
+./history/provinces/2526 - Shatteras.txt
+./history/provinces/2530 - Biloxi.txt
+./history/provinces/2533 - Chatot.txt
+./history/provinces/2541 - Saluda.txt
+./history/provinces/2542 - Cusabo.txt
+./history/provinces/2543 - Waccamaw.txt
+./history/provinces/2544 - Yadkin.txt
+./history/provinces/2545 - Waxhaw.txt
+./history/provinces/2546 - Chicora.txt
+./history/provinces/2547 - Roanoke.txt
+./history/provinces/2548 - Tutelo.txt
+./history/provinces/2549 - Moratok.txt
+./history/provinces/2550 - Doeg.txt
+./history/provinces/2551 - Monongahela.txt
+./history/provinces/2552 - Manahoac.txt
+./history/provinces/2553 - Potomac.txt
+./history/provinces/2558 - Espachomy.txt
+./history/provinces/2559 - Adirondack.txt
+./history/provinces/2562 - Pennacook.txt
+./history/provinces/2564 - Sokoki.txt
+./history/provinces/2565 - Kennebec.txt
+./history/provinces/2566 - Passamaquoddy.txt
+./history/provinces/2568 - Kespukwitk.txt
+./history/provinces/2569 - Eskikewakik.txt
+./history/provinces/2570 - Wolystoq.txt
+./history/provinces/2573 - Placentia.txt
+./history/provinces/2574 - Sikumiut.txt
+./history/provinces/2592 - Omushkego.txt
+./history/provinces/2593 - Wappus.txt
+./history/provinces/2594 - Quenebigon.txt
+./history/provinces/2595 - Kesyehotinne.txt
+./history/provinces/2599 - Athabasca.txt
+./history/provinces/2600 - Nihithawak.txt
+./history/provinces/2601 - Danezaa.txt
+./history/provinces/2603 - Sekani.txt
+./history/provinces/2604 - Dakelh.txt
+./history/provinces/2605 - Secwepemc.txt
+./history/provinces/2606 - Tsilhoqotin.txt
+./history/provinces/2607 - Okanagan.txt
+./history/provinces/2639 - Raritan.txt
+./history/provinces/2670 - Tkaronto.txt
+./history/provinces/372 - Tyrone.txt
+./history/provinces/4121 - Ulster.txt
+./history/provinces/4130 - Somerset.txt
+./history/provinces/4361 - East March.txt
+./history/provinces/4365 - Mann.txt
+./history/provinces/4366 - Montgomery.txt
+./history/provinces/4367 - Hull.txt
+./history/provinces/4368 - Scarborough.txt
+./history/provinces/4369 - Carmarthen.txt
+./history/provinces/4370 - Cambridgeshire.txt
+./history/provinces/4371 - Sussex.txt
+./history/provinces/4372 - Coventry.txt
+./history/provinces/4373 - Devon.txt
+./history/provinces/4374 - Dorset.txt
+./history/provinces/4375 - Chester.txt
+./history/provinces/4376 - Leicester.txt
+./history/provinces/4380 - Donegal.txt
+./history/provinces/4589 - Moran.txt
+./history/provinces/4625 - Mayaca.txt
+./history/provinces/4626 - Potano.txt
+./history/provinces/4718 - Aschaffenburg.txt
+./history/provinces/4785 - Sheffield.txt
+./history/provinces/481 - Bermuda.txt
+./history/provinces/482 - Bahamas.txt
+./history/provinces/483 - Turks Islands.txt
+./history/provinces/4871 - Cowasuk.txt
+./history/provinces/4872 - Wenrohonon.txt
+./history/provinces/4873 - Pegwaki.txt
+./history/provinces/4877 - Nottoway.txt
+./history/provinces/4878 - Eno.txt
+./history/provinces/487 - Jamaica.txt
+./history/provinces/4880 - Combahee.txt
+./history/provinces/4888 - Tatteroa.txt
+./history/provinces/4889 - Mohetan.txt
+./history/provinces/4890 - Kichessipirini.txt
+./history/provinces/4892 - Iroquet.txt
+./history/provinces/4902 - Makandwewin.txt
+./history/provinces/4904 - Espeminkia.txt
+./history/provinces/4921 - Kuttawa.txt
+./history/provinces/494 - St. Kitts.txt
+./history/provinces/495 - Antigua.txt
+./history/provinces/501 - Barbados.txt
+./history/provinces/58 - Anhalt.txt
+./history/provinces/77 - Heidelberg.txt
+./history/provinces/78 - Mainz.txt
+./history/provinces/81 - Hessen.txt
+./history/provinces/838 - Mosquito.txt
+./history/provinces/83 - Nassau.txt
+./history/provinces/843 - Belize.txt
+./history/provinces/873 - Chinook.txt
+./history/provinces/910 - Chippewa.txt
+./history/provinces/911 - Menominee.txt
+./history/provinces/914 - Winnebago.txt
+./history/provinces/915 - Illinois.txt
+./history/provinces/921 - Bayougoula.txt
+./history/provinces/922 - Mobile.txt
+./history/provinces/923 - Pensacola.txt
+./history/provinces/927 - Timucua.txt
+./history/provinces/928 - Apalachee.txt
+./history/provinces/929 - Muskogee.txt
+./history/provinces/932 - Santee.txt
+./history/provinces/933 - Catawba.txt
+./history/provinces/936 - Cheraw.txt
+./history/provinces/937 - Tuscarora.txt
+./history/provinces/938 - Pamlico.txt
+./history/provinces/940 - Kentucky.txt
+./history/provinces/941 - Cumberland.txt
+./history/provinces/944 - Potawatomi.txt
+./history/provinces/945 - Michigan.txt
+./history/provinces/946 - Wyandot.txt
+./history/provinces/947 - Erie.txt
+./history/provinces/949 - Monacan.txt
+./history/provinces/950 - Powhatan.txt
+./history/provinces/951 - Kanawha.txt
+./history/provinces/952 - Powhatan.txt
+./history/provinces/953 - Conoy.txt
+./history/provinces/954 - Allegheny.txt
+./history/provinces/963 - Mahican.txt
+./history/provinces/965 - Manhattan.txt
+./history/provinces/969 - Pocumtuk.txt
+./history/provinces/971 - Abnaki.txt
+./history/provinces/980 - Beothuk.txt
+./history/provinces/981 - Taqamkuk.txt
+./history/provinces/982 - Unamakik.txt
+./history/provinces/983 - Epekwitk.txt
+./history/provinces/984 - Acadia.txt
+./history/provinces/985 - Micmac.txt
+./history/provinces/987 - Niagara.txt
+./history/provinces/989 - Ontario.txt
+./history/provinces/991 - Ottawa.txt
+./history/wars/Cliveswar.txt
+./history/wars/CrusadeOfVarna.txt
+./history/wars/DanishSwedishWar.txt
+./history/wars/HundredYearsWarFinalPhase.txt
+./history/wars/SecondInterTimuridWar.txt
+./interface/countryview.gfx
+./interface/ledger.gfx
+./interface/provinceview.gfx
+./localisation/great_awakenings_l_english.yml
+./localisation/great_awakenings_l_french.yml
+./localisation/great_awakenings_l_german.yml
+./localisation/great_awakenings_l_spanish.yml
+./sound/ga_sounds.asset

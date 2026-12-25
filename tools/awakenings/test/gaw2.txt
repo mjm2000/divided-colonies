@@ -1,0 +1,5 @@
+log = "GAX war test 2"
+event_target:ga_t = { declare_war_with_cb = { who = ENG casus_belli = cb_conquest } }
+event_target:ga_t = { if = { limit = { is_at_war = yes } log = "GAX at war" } if = { limit = { ga_free_colony = yes } log = "GAX free colony" } country_event = { id = ga_anglican.5 } country_event = { id = ga_anglican.6 days = 1 } }
+965 = { owner = { log = "GAX NY [This.GetName]" country_event = { id = ga_anglican.5 } set_country_flag = ga_f_ga_anglican_5 country_event = { id = ga_anglican.6 days = 1 } } }
+ENG = { country_event = { id = ga_anglican.7 days = 1 } country_event = { id = ga_core.3 days = 2 } }

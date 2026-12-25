@@ -4,6 +4,7 @@ country_decisions = {
 	dc_acadia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -85,6 +86,7 @@ country_decisions = {
 	dc_newbrunswick_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -166,6 +168,7 @@ country_decisions = {
 	dc_newfoundland_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -247,6 +250,7 @@ country_decisions = {
 	dc_lowercanada_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -328,6 +332,7 @@ country_decisions = {
 	dc_uppercanada_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -409,6 +414,7 @@ country_decisions = {
 	dc_ruperts_land_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -490,6 +496,7 @@ country_decisions = {
 	dc_greenland_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -571,6 +578,7 @@ country_decisions = {
 	dc_maine_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -652,6 +660,7 @@ country_decisions = {
 	dc_newhampshire_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -733,6 +742,7 @@ country_decisions = {
 	dc_vermont_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -814,6 +824,7 @@ country_decisions = {
 	dc_massachusetts_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -895,6 +906,7 @@ country_decisions = {
 	dc_rhodeisland_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -976,6 +988,7 @@ country_decisions = {
 	dc_connecticut_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1057,6 +1070,7 @@ country_decisions = {
 	dc_newyork_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1138,6 +1152,7 @@ country_decisions = {
 	dc_jersey_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1219,6 +1234,7 @@ country_decisions = {
 	dc_pennsylvania_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1300,6 +1316,7 @@ country_decisions = {
 	dc_delaware_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1381,6 +1398,7 @@ country_decisions = {
 	dc_maryland_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1462,6 +1480,7 @@ country_decisions = {
 	dc_virginia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1543,6 +1562,7 @@ country_decisions = {
 	dc_northcarolina_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1624,6 +1644,7 @@ country_decisions = {
 	dc_southcarolina_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1705,6 +1726,7 @@ country_decisions = {
 	dc_georgia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1786,6 +1808,7 @@ country_decisions = {
 	dc_florida_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1867,6 +1890,7 @@ country_decisions = {
 	dc_ohio_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -1948,6 +1972,7 @@ country_decisions = {
 	dc_louisiana_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2029,6 +2054,7 @@ country_decisions = {
 	dc_texas_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2110,6 +2136,7 @@ country_decisions = {
 	dc_new_mexico_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2191,6 +2218,7 @@ country_decisions = {
 	dc_california_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2272,6 +2300,7 @@ country_decisions = {
 	dc_oregon_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2353,6 +2382,7 @@ country_decisions = {
 	dc_alaska_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2434,6 +2464,7 @@ country_decisions = {
 	dc_mexico_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2515,6 +2546,7 @@ country_decisions = {
 	dc_newgalicia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2596,6 +2628,7 @@ country_decisions = {
 	dc_newnavarra_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2677,6 +2710,7 @@ country_decisions = {
 	dc_newbiscay_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2758,6 +2792,7 @@ country_decisions = {
 	dc_nuevo_leon_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2839,6 +2874,7 @@ country_decisions = {
 	dc_nuevo_santander_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -2920,6 +2956,7 @@ country_decisions = {
 	dc_nueva_extremadura_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3001,6 +3038,7 @@ country_decisions = {
 	dc_yucatan_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3082,6 +3120,7 @@ country_decisions = {
 	dc_guatemala_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3163,6 +3202,7 @@ country_decisions = {
 	dc_chiapas_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3244,6 +3284,7 @@ country_decisions = {
 	dc_honduras_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3325,6 +3366,7 @@ country_decisions = {
 	dc_san_salvador_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3406,6 +3448,7 @@ country_decisions = {
 	dc_nicaragua_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3487,6 +3530,7 @@ country_decisions = {
 	dc_costa_rica_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3568,6 +3612,7 @@ country_decisions = {
 	dc_cuba_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3649,6 +3694,7 @@ country_decisions = {
 	dc_hispaniola_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3730,6 +3776,7 @@ country_decisions = {
 	dc_colombia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3811,6 +3858,7 @@ country_decisions = {
 	dc_venezuela_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3892,6 +3940,7 @@ country_decisions = {
 	dc_quito_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -3973,6 +4022,7 @@ country_decisions = {
 	dc_peru_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4054,6 +4104,7 @@ country_decisions = {
 	dc_upper_peru_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4135,6 +4186,7 @@ country_decisions = {
 	dc_chile_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4216,6 +4268,7 @@ country_decisions = {
 	dc_la_plata_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4297,6 +4350,7 @@ country_decisions = {
 	dc_paraguay_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4378,6 +4432,7 @@ country_decisions = {
 	dc_uruguay_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4459,6 +4514,7 @@ country_decisions = {
 	dc_guyana_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4540,6 +4596,7 @@ country_decisions = {
 	dc_graopara_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4621,6 +4678,7 @@ country_decisions = {
 	dc_maranhao_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4702,6 +4760,7 @@ country_decisions = {
 	dc_pernambuco_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4783,6 +4842,7 @@ country_decisions = {
 	dc_bahia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4864,6 +4924,7 @@ country_decisions = {
 	dc_goyaz_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -4945,6 +5006,7 @@ country_decisions = {
 	dc_matogrosso_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5026,6 +5088,7 @@ country_decisions = {
 	dc_espirito_santo_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5107,6 +5170,7 @@ country_decisions = {
 	dc_sao_paulo_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5188,6 +5252,7 @@ country_decisions = {
 	dc_rio_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5269,6 +5334,7 @@ country_decisions = {
 	dc_riograndedosul_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5350,6 +5416,7 @@ country_decisions = {
 	dc_minasgerais_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5431,6 +5498,7 @@ country_decisions = {
 	dc_new_south_wales_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5512,6 +5580,7 @@ country_decisions = {
 	dc_victoria_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5593,6 +5662,7 @@ country_decisions = {
 	dc_queensland_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5674,6 +5744,7 @@ country_decisions = {
 	dc_south_australia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5755,6 +5826,7 @@ country_decisions = {
 	dc_western_australia_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5836,6 +5908,7 @@ country_decisions = {
 	dc_northwest_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5917,6 +5990,7 @@ country_decisions = {
 	dc_tasmania_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -5998,6 +6072,7 @@ country_decisions = {
 	dc_new_zealand_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			NOT = { has_country_flag = dc_regional_nation }
 			OR = {
@@ -6079,6 +6154,7 @@ country_decisions = {
 	dc_american_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6184,6 +6260,7 @@ country_decisions = {
 	dc_canadian_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6277,6 +6354,7 @@ country_decisions = {
 	dc_gran_colombian_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6367,6 +6445,7 @@ country_decisions = {
 	dc_peruvian_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6456,6 +6535,7 @@ country_decisions = {
 	dc_venezuelan_guyana_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6540,6 +6620,7 @@ country_decisions = {
 	dc_brazilian_guyana_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6624,6 +6705,7 @@ country_decisions = {
 	dc_brazilian_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6722,6 +6804,7 @@ country_decisions = {
 	dc_central_american_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6815,6 +6898,7 @@ country_decisions = {
 	dc_australia_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6909,6 +6993,7 @@ country_decisions = {
 	dc_caribbean_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes
@@ -6998,6 +7083,7 @@ country_decisions = {
 	dc_mexican_territory_no_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {
 				is_former_colonial_nation = yes

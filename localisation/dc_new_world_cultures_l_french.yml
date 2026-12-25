@@ -1,0 +1,8 @@
+﻿l_french:
+ dc_culture.1.t: "New World Cultures"
+ dc_culture.1.d: "Colonial provinces take on the culture of their region."
+ dc_culture.1.a: "OK"
+ dc_culture.2.t: "Une culture du Nouveau Monde"
+ dc_culture.2.d: "Des générations sont nées à [dc_culture_province.GetName] et alentour sans jamais avoir vu le vieux pays. Le peuple de [Root.GetName] se voit de plus en plus comme quelque chose de nouveau."
+ dc_culture.2.a: "Accepter ce que nous sommes devenus"
+ dc_culture.2.b: "Rester fidèles aux anciennes coutumes"

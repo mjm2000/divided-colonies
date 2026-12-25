@@ -1,0 +1,5 @@
+on_startup = {
+	events = {
+		lsd_startup.1
+	}
+}

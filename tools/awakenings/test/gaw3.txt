@@ -1,0 +1,3 @@
+log = "GAX war test 3"
+968 = { owner = { log = "GAX [This.GetName] fights" declare_war_with_cb = { who = SCO casus_belli = cb_restore_personal_union } if = { limit = { is_at_war = no } declare_war = SCO } if = { limit = { is_at_war = no } declare_war_with_cb = { who = CAS casus_belli = cb_insult } } if = { limit = { is_at_war = yes } log = "GAX at war" } country_event = { id = ga_anglican.5 } country_event = { id = ga_anglican.6 days = 1 } } }
+ENG = { country_event = { id = ga_anglican.7 days = 1 } country_event = { id = ga_core.3 days = 2 } }

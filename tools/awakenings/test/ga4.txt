@@ -1,0 +1,2 @@
+log = "GAX awaken"
+every_country = { limit = { is_colonial_nation = yes } ga_add_identity = { amount = 100 } }

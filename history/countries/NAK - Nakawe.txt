@@ -1,0 +1,24 @@
+# No previous file for Nakawe
+
+government = native
+add_government_reform = native_clan_council_reform
+government_rank = 1
+primary_culture = bungi
+religion = totemism
+technology_group = north_american
+capital = 2593
+
+
+1444.11.11 = {
+	monarch = {
+		name = "Native Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+
+# Later Start Dates Overhaul
+1756.5.15 = { capital = 4902 }
+1776.7.4 = { capital = 2593 }

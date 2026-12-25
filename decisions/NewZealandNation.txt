@@ -3,6 +3,7 @@ country_decisions = {
 	newzealand_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			culture_group = british
 			NOT = { has_country_flag = changed_from_colonial_nation }
 			OR = {

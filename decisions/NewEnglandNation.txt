@@ -3,6 +3,7 @@ country_decisions = {
 	newengland_nation = {
 		major = yes
 		potential = {
+			dc_rev_settled = yes
 			OR = {
 				NOT = { has_country_flag = changed_from_colonial_nation }
 				tag = VRM

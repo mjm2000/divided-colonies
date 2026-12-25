@@ -1,0 +1,3 @@
+log = "GAX ui"
+every_country = { limit = { is_colonial_nation = yes religion = anglican } log = "GAX TAG [This.GetTag] [This.GetName]" }
+ENG = { add_church_power = 500 }

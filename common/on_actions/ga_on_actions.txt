@@ -1,0 +1,7 @@
+# These pulses are empty in the game and in Divided Colonies.
+on_yearly_pulse_2 = {
+	events = { ga_core.1 }
+}
+on_yearly_pulse_3 = {
+	events = { ga_core.2 }
+}

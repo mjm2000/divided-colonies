@@ -1,0 +1,13 @@
+# Divided Colonies: inland (non-coastal) land in the colonial regions is slow
+# to settle. Put on every inland colonial province by event dc_inland.1;
+# dc_inland.2 swaps the strong one for the mild one in 1750.
+
+dc_inland_frontier = {
+	local_colonial_growth = -30
+	local_colonist_placement_chance = -0.25
+}
+
+dc_inland_interior = {
+	local_colonial_growth = -10
+	local_colonist_placement_chance = -0.05
+}

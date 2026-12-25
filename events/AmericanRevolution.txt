@@ -8,6 +8,7 @@ country_event = {
 	picture = ANGRY_MOB_eventPicture
 	
 	trigger = {
+		always = no	# events/dc_revolution.txt replaces it: its cores would swell the congress
 		NOT = { exists = USA }
 		NOT = { has_country_flag = american_revolution }
 		capital_scope = { continent = europe }

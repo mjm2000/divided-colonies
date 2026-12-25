@@ -1,0 +1,13 @@
+log = "GAX report"
+every_country = { limit = { is_colonial_nation = yes } log = "GAX R [This.GetName] id [This.ga_identity.GetValue] culture [This.Culture.GetName] rel [This.Religion.GetName]" }
+every_province = { limit = { religion = baptist } log = "GAX P baptist [This.GetName] [This.Culture.GetName] / [This.Owner.GetName]" }
+every_province = { limit = { religion = quaker } log = "GAX P quaker [This.GetName] [This.Culture.GetName] / [This.Owner.GetName]" }
+every_province = { limit = { religion = methodist } log = "GAX P methodist [This.GetName] [This.Culture.GetName] / [This.Owner.GetName]" }
+every_province = { limit = { religion = unitarian } log = "GAX P unitarian [This.GetName] [This.Culture.GetName] / [This.Owner.GetName]" }
+every_province = { limit = { religion = mormon } log = "GAX P mormon [This.GetName] [This.Culture.GetName] / [This.Owner.GetName]" }
+every_country = { limit = { has_country_flag = ga_awakened } log = "GAX F ga_awakened [This.GetName]" }
+every_country = { limit = { has_country_flag = ga_holding_culture } log = "GAX F ga_holding_culture [This.GetName]" }
+every_country = { limit = { has_country_flag = rejected_new_colonial_culture } log = "GAX F rejected_new_colonial_culture [This.GetName]" }
+if = { limit = { has_global_flag = ga_first_awakening } log = "GAX G ga_first_awakening" }
+if = { limit = { has_global_flag = ga_second_awakening } log = "GAX G ga_second_awakening" }
+if = { limit = { has_global_flag = ga_jesuits_expelled } log = "GAX G ga_jesuits_expelled" }

@@ -1,0 +1,46 @@
+# New World cultures in provinces: a settled colonial province takes its
+# region's New World culture (common/scripted_*/dc_new_world_cultures.txt)
+# some twenty years after its owner, a nation in the New World, first
+# notices it. One province per country every two years.
+
+namespace = dc_culture
+
+country_event = {
+	id = dc_culture.1
+	title = dc_culture.1.t
+	desc = dc_culture.1.d
+	picture = COLONIZATION_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		capital_scope = { dc_in_colonial_region = yes }
+		any_owned_province = {
+			is_city = yes
+			dc_wrong_new_world_culture = yes
+		}
+	}
+
+	immediate = {
+		every_owned_province = {
+			limit = {
+				is_city = yes
+				dc_wrong_new_world_culture = yes
+				NOT = { has_province_flag = dc_settled }
+			}
+			set_province_flag = dc_settled
+		}
+		random_owned_province = {
+			limit = {
+				is_city = yes
+				dc_wrong_new_world_culture = yes
+				had_province_flag = { flag = dc_settled days = 7300 }
+			}
+			dc_set_new_world_culture = yes
+		}
+	}
+
+	option = {
+		name = dc_culture.1.a
+	}
+}

@@ -1,0 +1,2 @@
+log = "GAX one year"
+every_country = { limit = { religion_group = christian } country_event = { id = ga_core.1 } country_event = { id = ga_core.2 } }
