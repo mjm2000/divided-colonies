@@ -1,0 +1,8 @@
+common/scripted_triggers/dc_divergences.txt
+events/dc_divergences.txt
+common/event_modifiers/dc_divergences.txt
+common/opinion_modifiers/dc_divergences.txt
+localisation/dc_divergences_l_english.yml
+localisation/dc_divergences_l_french.yml
+localisation/dc_divergences_l_german.yml
+localisation/dc_divergences_l_spanish.yml

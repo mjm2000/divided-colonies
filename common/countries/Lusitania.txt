@@ -5,7 +5,7 @@ graphical_culture = westerngfx
 colonial_parent = POR
 random_nation_chance = 0
 
-color = { 6 79 82 }
+color = { 127 40 32 }
 
 historical_idea_groups = {
 	exploration_ideas

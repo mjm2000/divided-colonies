@@ -726,7 +726,8 @@ dc_conf_apply_constitution = {{
 		limit = {{ has_country_flag = dc_conf_struct_{x} }}
 		add_country_modifier = {{ name = dc_conf_struct_{x} duration = -1 }}
 	}}
-""" for x in STRUCTURES[1:])}{rulers}	hidden_effect = {{ log = "DCF constitution of [Root.GetName] in force" }}
+""" for x in STRUCTURES[1:])}{rulers}	set_country_flag = dc_army_ask	# the commander in chief may want a word: gen_army.py
+	hidden_effect = {{ log = "DCF constitution of [Root.GetName] in force" }}
 }}
 """)
     # the founder takes the union's name only when the convention is over

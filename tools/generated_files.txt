@@ -973,8 +973,8 @@ gfx/flags/POH.tga
 common/countries/Afonsia.txt
 history/countries/PLU - Afonsia.txt
 gfx/flags/PLU.tga
-common/countries/Nova Atenas.txt
-history/countries/PTX - Nova Atenas.txt
+common/countries/Lusitania.txt
+history/countries/PTX - Lusitania.txt
 gfx/flags/PTX.tga
 common/countries/Novo Mexico Lusitano.txt
 history/countries/PNM - Novo Mexico Lusitano.txt
@@ -2557,8 +2557,8 @@ gfx/flags/RSK.tga
 common/countries/Plantagenia.txt
 history/countries/PLG - Plantagenia.txt
 gfx/flags/PLG.tga
-common/countries/Lusitania.txt
-history/countries/LUS - Lusitania.txt
+common/countries/Grande Lusitania.txt
+history/countries/LUS - Grande Lusitania.txt
 gfx/flags/LUS.tga
 common/cultures/formable_cultures.txt
 common/scripted_triggers/dc_new_world_cultures.txt

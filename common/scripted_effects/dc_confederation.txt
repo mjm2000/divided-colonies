@@ -3836,6 +3836,7 @@ dc_conf_apply_constitution = {
 			mil = 2
 		}
 	}
+	set_country_flag = dc_army_ask	# the commander in chief may want a word: gen_army.py
 	hidden_effect = { log = "DCF constitution of in force" }
 }
 # after the convention: the union takes its name. A congress of its own

@@ -126,7 +126,7 @@ Hegoalde Berria|Lizarra Berria|Erreginaren Lurra|Hegoaldeko Lurra|Mendebalde Ber
 *Terra dos Fagundes|+Nova Diu|*Terra Nova dos Bacalhaus|*Terra dos Corte-Real|Alto Canadá Lusitano|+Novo Minho|*Terra do Lavrador
 +Nova Lisboa|+Novo Aveiro|Montes Verdes Lusitanos|+Nova Covilhã|Ilha de Rodes|Nova Braga|+Nova Bergantina|Nova Aveiro
 Nova Évora|Nova Setúbal|Terra de Maria|+Nova Bragança|Nova Sagres|Nova Lagos|+Nova Tessália|+Novo Porto
-Nova Coimbra|+Afonsia|+Nova Atenas|Novo México Lusitano|*Terra de Cabrilho|+Nova Esperança|Alasca Lusitana
+Nova Coimbra|+Afonsia|*Lusitania|Novo México Lusitano|*Terra de Cabrilho|+Nova Esperança|Alasca Lusitana
 +Nova Portugal|Nova Galiza|+Nova Galícia|Nova Biscaia|+Nova Nazaré|+Nova Olivença|Nova Estremadura|Iucatã
 +Nova Guarda|Nova Portalegre|Honduras Lusitana|São Salvador|+Nova Barbacena|Costa Rica Lusitana|+Caraíbas|Ilha Espanhola
 +Colombo|+Venezinha|Quito Lusitano|*Terra de Aleixo Garcia|+Nova Estremoz|Chile Lusitano|*Rio da Prata|*Guairá|*Colónia do Sacramento|*Cabo do Norte
@@ -442,7 +442,9 @@ NORTH_OF_MEXICO = "canadian_territory american_territory texas new_mexico califo
 
 # Nations for one culture over a wide area, after the Victoria 2 mod
 # Divergences of Darkness: Anglois colonists always become Plantagenians and
-# may form Plantagenia; Portuguese ones north of Mexico, Lusitania.
+# may form Plantagenia. Lusitania is the Portuguese nation of Texas, as in that mod
+# (a regional nation, see NAMES); grown over the lands north of Mexico it is Greater
+# Lusitania, the tag that was called Lusitania before.
 #   converts: this culture always takes the nation's culture, in any
 #   decision of the family; who: the cultures that may form it (default:
 #   the whole family)
@@ -451,6 +453,6 @@ SPECIALS = [
     dict(key="plantagenia", name="Plantagenia", adjective="Plantagenian", culture="plantagenian", family="fr",
          converts="anglois", who=["anglois", "plantagenian"], where="american_territory", masters="Plantagenet",
          flag=DOD + "PLA_monarchy.tga"),
-    dict(key="lusitania", name="Lusitania", adjective="Lusitanian", culture="lusitanian", family="pt",
+    dict(key="lusitania", name="Grande Lusitânia", adjective="Lusitanian", culture="lusitanian", family="pt",
          where="@north", masters="Portuguese", flag=DOD + "LST.tga"),
 ]
