@@ -694,6 +694,7 @@ dc_conf_apply_constitution = {{
 			change_government = republic
 		}}
 		add_government_reform = presidential_reform
+		add_government_reform = american_republic	# gen_congress.py
 	}}
 	else_if = {{
 		limit = {{ has_country_flag = dc_conf_exec_parliamentary }}
@@ -1744,7 +1745,8 @@ dc_nat_seceder_setup = {{
 	set_country_flag = dc_regional_nation
 	change_primary_culture = PREV
 	dc_set_new_world_primary_culture = yes
-	every_owned_province = {{ change_culture = ROOT }}
+	every_owned_province = {{ limit = {{ NOT = {{ culture = afro_american }} }} change_culture = ROOT }}
+	dc_slav_secede = yes
 	add_country_modifier = {{ name = dc_nat_secession duration = 3650 }}
 	capital_scope = {{ build_to_forcelimit = {{ infantry = 0.7 cavalry = 0.2 artillery = 0.1 }} }}
 	add_yearly_manpower = 2
@@ -1945,6 +1947,7 @@ if = { limit = { NOT = { check_variable = { which = dc_tension value = 0 } } } s
 			12 = {{ country_event = {{ id = {NN}.10 }} }}
 			10 = {{
 				modifier = {{ factor = 0 NOT = {{ num_of_cities = 12 }} }}
+				modifier = {{ factor = 0 has_country_flag = dc_slav_begun }}
 				country_event = {{ id = {NN}.11 }}
 			}}
 			10 = {{
@@ -2106,7 +2109,7 @@ option = {{ name = {NN}.1.a }}
     # 40: the civil war is over (ROOT: the union)
     E.append(nat_event(40, desc_variants(40, [("has_country_flag = dc_nat_won", f"{NN}.40.d_won"), ("", f"{NN}.40.d_lost")]),
         tick + union + "immediate = { clr_country_flag = dc_nat_civil_war }\n"
-        + option(f"{NN}.40.a", "trigger = { has_country_flag = dc_nat_won }\nclr_country_flag = dc_nat_won\nset_variable = { which = dc_tension value = 30 }\nchange_variable = { which = dc_central value = 1 }\nadd_prestige = 25\nremove_country_modifier = dc_nat_civil_war\n" + nlog("the union is preserved"), "")
+        + option(f"{NN}.40.a", "trigger = { has_country_flag = dc_nat_won }\nclr_country_flag = dc_nat_won\nset_variable = { which = dc_tension value = 30 }\nchange_variable = { which = dc_central value = 1 }\nadd_prestige = 25\nremove_country_modifier = dc_nat_civil_war\n" + nlog("the union is preserved") + "hidden_effect = { country_event = { id = dc_slav.21 days = 30 } }\n", "")
         + option(f"{NN}.40.b", "trigger = { NOT = { has_country_flag = dc_nat_won } }\nset_variable = { which = dc_tension value = 15 }\nadd_prestige = -25\nremove_country_modifier = dc_nat_civil_war\nevery_country = { limit = { has_country_flag = dc_nat_seceder is_neighbor_of = ROOT } clr_country_flag = dc_nat_seceder clr_country_flag = dc_nat_fights }\n" + nlog("the seceders are recognised"), ""),
         picture="CIVIL_WAR_eventPicture"))
     L((f"{NN}.40.t", "The War Between the States Ends"))

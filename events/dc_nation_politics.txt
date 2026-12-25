@@ -46,6 +46,7 @@ country_event = {
 				12 = { country_event = { id = dc_nat.10 } }
 				10 = {
 					modifier = { factor = 0 NOT = { num_of_cities = 12 } }
+					modifier = { factor = 0 has_country_flag = dc_slav_begun }
 					country_event = { id = dc_nat.11 }
 				}
 				10 = {
@@ -510,6 +511,7 @@ country_event = {
 		add_prestige = 25
 		remove_country_modifier = dc_nat_civil_war
 		hidden_effect = { log = "DCN the union is preserved" }
+		hidden_effect = { country_event = { id = dc_slav.21 days = 30 } }
 	}
 	option = {
 		name = dc_nat.40.b
