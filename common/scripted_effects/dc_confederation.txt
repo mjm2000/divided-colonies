@@ -6,6 +6,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = USA }
 		}
 		change_tag = USA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name USA for american_territory" }
 	}
@@ -15,6 +16,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = ABA }
 		}
 		change_tag = ABA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name ABA for american_territory" }
 	}
@@ -24,6 +26,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = QFM }
 		}
 		change_tag = QFM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFM for american_territory" }
 	}
@@ -33,6 +36,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = QSM }
 		}
 		change_tag = QSM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSM for american_territory" }
 	}
@@ -42,6 +46,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = QPM }
 		}
 		change_tag = QPM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPM for american_territory" }
 	}
@@ -51,6 +56,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = QNM }
 		}
 		change_tag = QNM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNM for american_territory" }
 	}
@@ -60,6 +66,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = NRF }
 		}
 		change_tag = NRF
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name NRF for american_territory" }
 	}
@@ -69,6 +76,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = DAS }
 		}
 		change_tag = DAS
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAS for american_territory" }
 	}
@@ -78,6 +86,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = STV }
 		}
 		change_tag = STV
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name STV for american_territory" }
 	}
@@ -87,6 +96,7 @@ dc_conf_take_name_american_territory = {
 			NOT = { exists = SOY }
 		}
 		change_tag = SOY
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SOY for american_territory" }
 	}
@@ -279,6 +289,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = CAN }
 		}
 		change_tag = CAN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CAN for canadian_territory" }
 	}
@@ -288,6 +299,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = DOO }
 		}
 		change_tag = DOO
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DOO for canadian_territory" }
 	}
@@ -297,6 +309,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = QFA }
 		}
 		change_tag = QFA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFA for canadian_territory" }
 	}
@@ -306,6 +319,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = QSA }
 		}
 		change_tag = QSA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSA for canadian_territory" }
 	}
@@ -315,6 +329,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = QPA }
 		}
 		change_tag = QPA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPA for canadian_territory" }
 	}
@@ -324,6 +339,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = QNA }
 		}
 		change_tag = QNA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNA for canadian_territory" }
 	}
@@ -333,6 +349,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = SVK }
 		}
 		change_tag = SVK
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVK for canadian_territory" }
 	}
@@ -342,6 +359,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = DAK }
 		}
 		change_tag = DAK
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAK for canadian_territory" }
 	}
@@ -351,6 +369,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = CNI }
 		}
 		change_tag = CNI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CNI for canadian_territory" }
 	}
@@ -360,6 +379,7 @@ dc_conf_take_name_canadian_territory = {
 			NOT = { exists = RUA }
 		}
 		change_tag = RUA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUA for canadian_territory" }
 	}
@@ -552,6 +572,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = QER }
 		}
 		change_tag = QER
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QER for gran_colombian_territory" }
 	}
@@ -561,6 +582,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = GRC }
 		}
 		change_tag = GRC
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name GRC for gran_colombian_territory" }
 	}
@@ -570,6 +592,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = QFR }
 		}
 		change_tag = QFR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFR for gran_colombian_territory" }
 	}
@@ -579,6 +602,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = GCL }
 		}
 		change_tag = GCL
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name GCL for gran_colombian_territory" }
 	}
@@ -588,6 +612,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = QPR }
 		}
 		change_tag = QPR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPR for gran_colombian_territory" }
 	}
@@ -597,6 +622,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = QNR }
 		}
 		change_tag = QNR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNR for gran_colombian_territory" }
 	}
@@ -606,6 +632,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = SVM }
 		}
 		change_tag = SVM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVM for gran_colombian_territory" }
 	}
@@ -615,6 +642,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = DAC }
 		}
 		change_tag = DAC
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAC for gran_colombian_territory" }
 	}
@@ -624,6 +652,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = GAC }
 		}
 		change_tag = GAC
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name GAC for gran_colombian_territory" }
 	}
@@ -633,6 +662,7 @@ dc_conf_take_name_gran_colombian_territory = {
 			NOT = { exists = RUO }
 		}
 		change_tag = RUO
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUO for gran_colombian_territory" }
 	}
@@ -825,6 +855,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = QEE }
 		}
 		change_tag = QEE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QEE for peruvian_territory" }
 	}
@@ -834,6 +865,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = CLE }
 		}
 		change_tag = CLE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CLE for peruvian_territory" }
 	}
@@ -843,6 +875,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = QFE }
 		}
 		change_tag = QFE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFE for peruvian_territory" }
 	}
@@ -852,6 +885,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = PBC }
 		}
 		change_tag = PBC
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name PBC for peruvian_territory" }
 	}
@@ -861,6 +895,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = QPE }
 		}
 		change_tag = QPE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPE for peruvian_territory" }
 	}
@@ -870,6 +905,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = QNE }
 		}
 		change_tag = QNE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNE for peruvian_territory" }
 	}
@@ -879,6 +915,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = SVR }
 		}
 		change_tag = SVR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVR for peruvian_territory" }
 	}
@@ -888,6 +925,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = DAP }
 		}
 		change_tag = DAP
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAP for peruvian_territory" }
 	}
@@ -897,6 +935,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = NRP }
 		}
 		change_tag = NRP
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name NRP for peruvian_territory" }
 	}
@@ -906,6 +945,7 @@ dc_conf_take_name_peruvian_territory = {
 			NOT = { exists = RUE }
 		}
 		change_tag = RUE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUE for peruvian_territory" }
 	}
@@ -1094,6 +1134,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = QEN }
 		}
 		change_tag = QEN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QEN for venezuelan_guyana" }
 	}
@@ -1103,6 +1144,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = SCT }
 		}
 		change_tag = SCT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SCT for venezuelan_guyana" }
 	}
@@ -1112,6 +1154,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = QFN }
 		}
 		change_tag = QFN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFN for venezuelan_guyana" }
 	}
@@ -1121,6 +1164,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = QSE }
 		}
 		change_tag = QSE
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSE for venezuelan_guyana" }
 	}
@@ -1130,6 +1174,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = QPN }
 		}
 		change_tag = QPN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPN for venezuelan_guyana" }
 	}
@@ -1139,6 +1184,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = QNN }
 		}
 		change_tag = QNN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNN for venezuelan_guyana" }
 	}
@@ -1148,6 +1194,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = SVG }
 		}
 		change_tag = SVG
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVG for venezuelan_guyana" }
 	}
@@ -1157,6 +1204,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = DAG }
 		}
 		change_tag = DAG
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAG for venezuelan_guyana" }
 	}
@@ -1166,6 +1214,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = NRY }
 		}
 		change_tag = NRY
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name NRY for venezuelan_guyana" }
 	}
@@ -1175,6 +1224,7 @@ dc_conf_take_name_venezuelan_guyana = {
 			NOT = { exists = RUV }
 		}
 		change_tag = RUV
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUV for venezuelan_guyana" }
 	}
@@ -1367,6 +1417,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = QEA }
 		}
 		change_tag = QEA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QEA for brazilian_guyana" }
 	}
@@ -1376,6 +1427,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = LES }
 		}
 		change_tag = LES
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name LES for brazilian_guyana" }
 	}
@@ -1385,6 +1437,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = QFZ }
 		}
 		change_tag = QFZ
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFZ for brazilian_guyana" }
 	}
@@ -1394,6 +1447,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = QSR }
 		}
 		change_tag = QSR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSR for brazilian_guyana" }
 	}
@@ -1403,6 +1457,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = QPZ }
 		}
 		change_tag = QPZ
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPZ for brazilian_guyana" }
 	}
@@ -1412,6 +1467,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = QNZ }
 		}
 		change_tag = QNZ
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNZ for brazilian_guyana" }
 	}
@@ -1421,6 +1477,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = LIA }
 		}
 		change_tag = LIA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name LIA for brazilian_guyana" }
 	}
@@ -1430,6 +1487,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = LIY }
 		}
 		change_tag = LIY
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name LIY for brazilian_guyana" }
 	}
@@ -1439,6 +1497,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = VEL }
 		}
 		change_tag = VEL
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name VEL for brazilian_guyana" }
 	}
@@ -1448,6 +1507,7 @@ dc_conf_take_name_brazilian_guyana = {
 			NOT = { exists = MYG }
 		}
 		change_tag = MYG
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name MYG for brazilian_guyana" }
 	}
@@ -1640,6 +1700,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = QEZ }
 		}
 		change_tag = QEZ
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QEZ for brazilian_territory" }
 	}
@@ -1649,6 +1710,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = SCB }
 		}
 		change_tag = SCB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SCB for brazilian_territory" }
 	}
@@ -1658,6 +1720,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = QFI }
 		}
 		change_tag = QFI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFI for brazilian_territory" }
 	}
@@ -1667,6 +1730,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = QSZ }
 		}
 		change_tag = QSZ
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSZ for brazilian_territory" }
 	}
@@ -1676,6 +1740,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = QPI }
 		}
 		change_tag = QPI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPI for brazilian_territory" }
 	}
@@ -1685,6 +1750,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = QNI }
 		}
 		change_tag = QNI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNI for brazilian_territory" }
 	}
@@ -1694,6 +1760,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = SVB }
 		}
 		change_tag = SVB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVB for brazilian_territory" }
 	}
@@ -1703,6 +1770,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = AMD }
 		}
 		change_tag = AMD
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name AMD for brazilian_territory" }
 	}
@@ -1712,6 +1780,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = BRN }
 		}
 		change_tag = BRN
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name BRN for brazilian_territory" }
 	}
@@ -1721,6 +1790,7 @@ dc_conf_take_name_brazilian_territory = {
 			NOT = { exists = RUB }
 		}
 		change_tag = RUB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUB for brazilian_territory" }
 	}
@@ -1909,6 +1979,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = QET }
 		}
 		change_tag = QET
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QET for central_american_territory" }
 	}
@@ -1918,6 +1989,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = ISH }
 		}
 		change_tag = ISH
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name ISH for central_american_territory" }
 	}
@@ -1927,6 +1999,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = QFT }
 		}
 		change_tag = QFT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFT for central_american_territory" }
 	}
@@ -1936,6 +2009,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = CAM }
 		}
 		change_tag = CAM
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CAM for central_american_territory" }
 	}
@@ -1945,6 +2019,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = QPT }
 		}
 		change_tag = QPT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPT for central_american_territory" }
 	}
@@ -1954,6 +2029,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = QNT }
 		}
 		change_tag = QNT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNT for central_american_territory" }
 	}
@@ -1963,6 +2039,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = SEK }
 		}
 		change_tag = SEK
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SEK for central_american_territory" }
 	}
@@ -1972,6 +2049,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = DNS }
 		}
 		change_tag = DNS
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DNS for central_american_territory" }
 	}
@@ -1981,6 +2059,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = NMK }
 		}
 		change_tag = NMK
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name NMK for central_american_territory" }
 	}
@@ -1990,6 +2069,7 @@ dc_conf_take_name_central_american_territory = {
 			NOT = { exists = RUT }
 		}
 		change_tag = RUT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUT for central_american_territory" }
 	}
@@ -2178,6 +2258,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = AUS }
 		}
 		change_tag = AUS
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name AUS for australia_territory" }
 	}
@@ -2187,6 +2268,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = SCR }
 		}
 		change_tag = SCR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SCR for australia_territory" }
 	}
@@ -2196,6 +2278,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = QFU }
 		}
 		change_tag = QFU
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFU for australia_territory" }
 	}
@@ -2205,6 +2288,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = QSU }
 		}
 		change_tag = QSU
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSU for australia_territory" }
 	}
@@ -2214,6 +2298,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = QPU }
 		}
 		change_tag = QPU
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPU for australia_territory" }
 	}
@@ -2223,6 +2308,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = QNU }
 		}
 		change_tag = QNU
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNU for australia_territory" }
 	}
@@ -2232,6 +2318,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = SEU }
 		}
 		change_tag = SEU
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SEU for australia_territory" }
 	}
@@ -2241,6 +2328,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = DAT }
 		}
 		change_tag = DAT
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAT for australia_territory" }
 	}
@@ -2250,6 +2338,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = AIA }
 		}
 		change_tag = AIA
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name AIA for australia_territory" }
 	}
@@ -2259,6 +2348,7 @@ dc_conf_take_name_australia_territory = {
 			NOT = { exists = RUR }
 		}
 		change_tag = RUR
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUR for australia_territory" }
 	}
@@ -2451,6 +2541,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = WSI }
 		}
 		change_tag = WSI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name WSI for caribbean_territory" }
 	}
@@ -2460,6 +2551,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = CLD }
 		}
 		change_tag = CLD
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CLD for caribbean_territory" }
 	}
@@ -2469,6 +2561,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = QFB }
 		}
 		change_tag = QFB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFB for caribbean_territory" }
 	}
@@ -2478,6 +2571,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = QSI }
 		}
 		change_tag = QSI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QSI for caribbean_territory" }
 	}
@@ -2487,6 +2581,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = QPB }
 		}
 		change_tag = QPB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPB for caribbean_territory" }
 	}
@@ -2496,6 +2591,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = QNB }
 		}
 		change_tag = QNB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNB for caribbean_territory" }
 	}
@@ -2505,6 +2601,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = SED }
 		}
 		change_tag = SED
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SED for caribbean_territory" }
 	}
@@ -2514,6 +2611,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = DAD }
 		}
 		change_tag = DAD
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAD for caribbean_territory" }
 	}
@@ -2523,6 +2621,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = CIB }
 		}
 		change_tag = CIB
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name CIB for caribbean_territory" }
 	}
@@ -2532,6 +2631,7 @@ dc_conf_take_name_caribbean_territory = {
 			NOT = { exists = RUI }
 		}
 		change_tag = RUI
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RUI for caribbean_territory" }
 	}
@@ -2724,6 +2824,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = QEX }
 		}
 		change_tag = QEX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QEX for mexican_territory" }
 	}
@@ -2733,6 +2834,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = SCX }
 		}
 		change_tag = SCX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SCX for mexican_territory" }
 	}
@@ -2742,6 +2844,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = QFX }
 		}
 		change_tag = QFX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QFX for mexican_territory" }
 	}
@@ -2751,6 +2854,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = MEX }
 		}
 		change_tag = MEX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name MEX for mexican_territory" }
 	}
@@ -2760,6 +2864,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = QPX }
 		}
 		change_tag = QPX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QPX for mexican_territory" }
 	}
@@ -2769,6 +2874,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = QNX }
 		}
 		change_tag = QNX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name QNX for mexican_territory" }
 	}
@@ -2778,6 +2884,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = SVX }
 		}
 		change_tag = SVX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name SVX for mexican_territory" }
 	}
@@ -2787,6 +2894,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = DAX }
 		}
 		change_tag = DAX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DAX for mexican_territory" }
 	}
@@ -2796,6 +2904,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = NOX }
 		}
 		change_tag = NOX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name NOX for mexican_territory" }
 	}
@@ -2805,6 +2914,7 @@ dc_conf_take_name_mexican_territory = {
 			NOT = { exists = RSK }
 		}
 		change_tag = RSK
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name RSK for mexican_territory" }
 	}
@@ -2993,6 +3103,7 @@ dc_conf_take_name_southern = {
 			NOT = { exists = DIX }
 		}
 		change_tag = DIX
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name DIX for southern" }
 	}
@@ -3077,6 +3188,7 @@ dc_conf_take_name_plata = {
 			NOT = { exists = LAP }
 		}
 		change_tag = LAP
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		hidden_effect = { log = "DCF took the name LAP for plata" }
 	}

@@ -96,6 +96,7 @@ country_decisions = {
 				}
 			}
 			change_tag = VRM
+			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			2563 = {
 				change_province_name = "Vermont"

@@ -451,6 +451,7 @@ def decision(name, tag, family, trigger, need, capital_trigger, rank, meta, step
 				set_government_rank = {rank}
 			}}
 			change_tag = {tag}
+			swap_non_generic_missions = yes
 		}}
 		ai_will_do = {{
 			factor = 1

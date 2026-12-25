@@ -94,6 +94,7 @@ country_decisions = {
 			}
 			change_primary_culture = mexican
 			change_tag = MEX
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1

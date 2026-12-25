@@ -82,6 +82,7 @@ country_decisions = {
 				}
 			}
 			change_tag = NZL
+			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			if = {
 				limit = {
@@ -192,6 +193,7 @@ country_decisions = {
 		}
 		effect = {
 			change_tag = AOT
+			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			if = {
 				limit = {

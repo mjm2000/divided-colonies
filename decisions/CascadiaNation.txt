@@ -74,6 +74,7 @@ country_decisions = {
 				}
 			}
 			change_tag = CSC
+			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			if = {
 				limit = {

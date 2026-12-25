@@ -77,6 +77,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ELS
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1

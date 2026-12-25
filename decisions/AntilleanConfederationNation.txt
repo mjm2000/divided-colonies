@@ -82,6 +82,7 @@ country_decisions = {
 			}
 		}
 		change_tag = ATC
+		swap_non_generic_missions = yes
 		
 	}
         ai_will_do = {

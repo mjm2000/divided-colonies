@@ -66,6 +66,7 @@ country_decisions = {
 				change_primary_culture = haitian
 			}
 			change_tag = HAT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1

@@ -99,6 +99,7 @@ country_decisions = {
 			}
 			change_primary_culture = american
 			change_tag = USA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1

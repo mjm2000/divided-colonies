@@ -463,6 +463,7 @@ def scripted_effects(T):
 			NOT = {{ exists = {t} }}
 		}}
 		change_tag = {t}
+		swap_non_generic_missions = yes
 		set_country_flag = changed_from_colonial_nation
 		{log(f"took the name {t} for {g}").strip()}
 	}}

@@ -76,6 +76,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = SAD
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -157,6 +158,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AEM
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -238,6 +240,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = EBC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -319,6 +322,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = CEA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -400,6 +404,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OVA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -481,6 +486,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -562,6 +568,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AAN
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -643,6 +650,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -724,6 +732,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = RIP
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -805,6 +814,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = MUT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -886,6 +896,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ADL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -967,6 +978,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1048,6 +1060,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AMR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1129,6 +1142,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AAM
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1210,6 +1224,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OVV
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1291,6 +1306,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ASE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1372,6 +1388,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = APE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1453,6 +1470,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = TED
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1534,6 +1552,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ARR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1615,6 +1634,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OVT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1696,6 +1716,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAG
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1777,6 +1798,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AAL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1858,6 +1880,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AME
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -1939,6 +1962,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = PEP
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2020,6 +2044,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = JAO
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2101,6 +2126,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ARG
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2182,6 +2208,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ONT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2263,6 +2290,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ALC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2344,6 +2372,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = POD
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2425,6 +2454,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = BOR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2506,6 +2536,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OUU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2587,6 +2618,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NVA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2668,6 +2700,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ALI
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2749,6 +2782,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOJ
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2830,6 +2864,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = APL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2911,6 +2946,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AMO
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -2992,6 +3028,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAD
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3073,6 +3110,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AEI
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3154,6 +3192,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ATO
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3235,6 +3274,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = APR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3316,6 +3356,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OVD
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3397,6 +3438,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = SAS
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3478,6 +3520,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAM
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3559,6 +3602,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = CST
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3640,6 +3684,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAI
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3721,6 +3766,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = MLL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3802,6 +3848,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = TAA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3883,6 +3930,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ARC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -3964,6 +4012,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NTS
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4045,6 +4094,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = TEE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4126,6 +4176,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AMN
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4207,6 +4258,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ATL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4288,6 +4340,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NON
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4369,6 +4422,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAX
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4450,6 +4504,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOI
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4531,6 +4586,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOB
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4612,6 +4668,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AMI
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4693,6 +4750,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = CSE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4774,6 +4832,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ACE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4855,6 +4914,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = BAT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -4936,6 +4996,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ASO
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5017,6 +5078,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = GRN
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5098,6 +5160,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = ESE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5179,6 +5242,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NOF
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5260,6 +5324,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = OVR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5341,6 +5406,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = RIU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5422,6 +5488,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NST
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5503,6 +5570,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = CTA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5584,6 +5652,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = NVV
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5665,6 +5734,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = TEL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5746,6 +5816,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AUT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5827,6 +5898,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AUR
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5908,6 +5980,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = VAU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -5989,6 +6062,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = AAU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6070,6 +6144,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = CTL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6175,6 +6250,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = NCY
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6268,6 +6344,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = CNA
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6358,6 +6435,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = GRG
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6447,6 +6525,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = ANC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6531,6 +6610,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = GUC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6615,6 +6695,7 @@ country_decisions = {
 				set_government_rank = 2
 			}
 			change_tag = PTU
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6713,6 +6794,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = BRC
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6806,6 +6888,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = AER
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6900,6 +6983,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = AAT
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -6989,6 +7073,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = ATE
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
@@ -7087,6 +7172,7 @@ country_decisions = {
 				set_government_rank = 3
 			}
 			change_tag = MEL
+			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
 			factor = 1
