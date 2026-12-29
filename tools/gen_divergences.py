@@ -35,7 +35,7 @@ since = lambda f, days: f"had_country_flag = {{ flag = {f} days = {days} }}"
 has = lambda f: f"has_country_flag = {f}"
 
 SCAND = ("se", "dk", "no", "fi")
-CROPS = "OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee }"
+CROPS = "OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee }"
 NATIVES = "capital_scope = { OR = { continent = north_america continent = south_america } } NOT = { technology_group = western } is_neighbor_of = ROOT"
 
 def triggers():

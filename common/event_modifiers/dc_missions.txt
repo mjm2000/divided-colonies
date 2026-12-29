@@ -256,6 +256,12 @@ dc_m_own_azl_5_mod = {
 	republican_tradition = 0.25
 	development_cost = -0.05
 }
+dc_m_own_fst_5_mod = {
+	legitimacy = 0.5
+	republican_tradition = 0.25
+	global_unrest = -1
+	global_manpower_modifier = 0.1
+}
 dc_m_own_acd_5_mod = {
 	diplomatic_reputation = 1
 	naval_morale = 0.1

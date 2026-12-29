@@ -1,0 +1,69 @@
+#Country Name: Please see filename.
+
+graphical_culture = westerngfx
+
+color = { 92  132  196 }
+
+historical_idea_groups = {
+	plutocracy_ideas
+	quantity_ideas
+	economic_ideas
+	innovativeness_ideas
+	trade_ideas
+	administrative_ideas
+	offensive_ideas
+	maritime_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	chevauchee
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_carabinier
+	french_bluecoat
+	french_cuirassier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"William #0" = 30
+	"John #0" = 30
+	"Charles #0" = 20
+	"Horace #0" = 10
+	"Thaddeus #0" = 10
+	"Wendell #0" = 10
+	"Josiah #0" = 10
+	"Salmon #0" = 5
+	"Elijah #0" = 10
+	"Abraham #0" = 5
+	"Lydia #0" = -5
+	"Harriet #0" = -5
+	"Lucretia #0" = -5
+	"Abigail #0" = -5
+}
+
+leader_names = {
+	Garrison Phillips Sumner Stevens Lovejoy Giddings Hale Greeley Wade Chase Seward Beecher Tappan Whittier
+	Parker Higginson Birney Weld Gay Quincy Adams Otis Pickering Cabot Lowell Brown Chandler Fessenden
+}
+
+ship_names = {
+	Liberty Liberator "North Star" Emancipator Perseverance Concord Lexington Plymouth "New Bedford" Philadelphia
+	Constitution Freedom Union Amistad Penn Nantucket Harmony "Free Soil" "Mount Holly" Oberlin
+}
+
+army_names = {
+	"Free State Militia" "Army of the Hudson" "Army of the Delaware" "Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Free State Squadron" "Lake Squadron" "Atlantic Squadron"
+}

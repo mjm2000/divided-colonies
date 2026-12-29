@@ -76,7 +76,7 @@ country_event = {
 			dc_rev_calm = yes
 		}
 		if = {
-			limit = { has_global_flag = dc_rev_always NOT = { has_global_flag = dc_rev_system } NOT = { has_global_flag = dc_rev_forced } is_year = 1765 OR = { num_of_cities = 6 is_year = 1785 } }
+			limit = { has_global_flag = dc_rev_always NOT = { has_global_flag = dc_rev_system } NOT = { has_global_flag = dc_rev_forced } is_year = 1765 NOT = { dc_rail_reserved = yes } OR = { num_of_cities = 6 is_year = 1785 } }
 			if = {
 				limit = { is_year = 1785 }
 				set_country_flag = dc_rev_chosen
@@ -1130,7 +1130,7 @@ country_event = {
 	mean_time_to_happen = { days = 1 }
 	immediate = {
 		set_global_flag = dc_rev_asked
-		country_event = { id = dc_rev.60 }
+		country_event = { id = dc_rail.3 }	# gen_railroad.py: one question for both
 	}
 	option = { name = dc_rev.1.t }
 }
@@ -1191,6 +1191,8 @@ country_event = {
 		dc_rev_join = yes
 		ai_chance = {
 			factor = 30
+			modifier = { factor = 100 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
+			modifier = { factor = 0.1 has_global_flag = dc_rail_war NOT = { dc_rail_thirteen = yes } }
 			modifier = { factor = 3 dc_rev_same_region = yes }
 			modifier = { factor = 0.35 NOT = { dc_rev_same_region = yes } }
 			modifier = { factor = 1.5 culture_group = FROM }
@@ -1212,6 +1214,7 @@ country_event = {
 		hidden_effect = { log = "DCR a colony stays out" }
 		ai_chance = {
 			factor = 25
+			modifier = { factor = 0.02 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
 		}
 	}
 	option = {
@@ -1223,6 +1226,7 @@ country_event = {
 		hidden_effect = { log = "DCR a colony stays loyal" }
 		ai_chance = {
 			factor = 25
+			modifier = { factor = 0.02 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
 			modifier = { factor = 2 NOT = { culture_group = FROM } }
 			modifier = { factor = 1.5 NOT = { dc_rev_same_region = yes } }
 			modifier = { factor = 0.2 liberty_desire = 60 }
@@ -1296,6 +1300,7 @@ country_event = {
 		hidden_effect = { log = "DCR a rival joins the war" }
 		ai_chance = {
 			factor = 15
+			modifier = { factor = 0 has_global_flag = dc_rail_war NOT = { is_year = 1778 } }
 			modifier = { factor = 0 is_at_war = yes }
 			modifier = { factor = 0 num_of_loans = 3 }
 			modifier = { factor = 2 is_great_power = yes }
@@ -1388,6 +1393,7 @@ country_event = {
 		dc_rev_recognise = yes
 		ai_chance = {
 			factor = 15
+			modifier = { factor = 0 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } NOT = { is_year = 1782 } }
 			modifier = { factor = 1.7 check_variable = { which = dc_rev_years value = 4 } }
 			modifier = { factor = 1.7 check_variable = { which = dc_rev_years value = 6 } }
 			modifier = { factor = 2 any_war_enemy_country = { NOT = { has_country_flag = dc_rev_rebel } is_great_power = yes } }

@@ -800,6 +800,7 @@ dc_m_economy_farms = {
 			tag = FJE
 			tag = FOH
 			tag = FPE
+			tag = FST
 			tag = FSU
 			tag = FVE
 			tag = GRB

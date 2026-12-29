@@ -57,8 +57,6 @@ on_bi_yearly_pulse_4 = {
 		colonial_border_cleanup_core.55
 		colonial_border_cleanup_core.56
 
-		colonial_border_cleanup_core.58
-		colonial_border_cleanup_core.59
 		colonial_border_cleanup_core.60
 		colonial_border_cleanup_core.61
 		colonial_border_cleanup_core.62

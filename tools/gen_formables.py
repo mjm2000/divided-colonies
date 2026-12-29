@@ -258,9 +258,9 @@ def colonial_regions():
     return regions
 
 def province_groups():
-    # colonial_*: vanilla's colonial regions rebuilt for old missions, not ours
+    # colonial_*: vanilla's colonial regions rebuilt for old missions, not ours; dc_front_*: gen_frontier.py
     return {k: [int(x) for x in v.split()] for k, v in top_blocks(read(os.path.join(MOD, "map/provincegroup.txt"))).items()
-            if not k.startswith("colonial_")}
+            if not k.startswith(("colonial_", "dc_front_"))}
 
 # what the last run wrote, relative to the mod folder
 OUTPUT_LIST = os.path.join(HERE, f"generated_files{_ALL}.txt")

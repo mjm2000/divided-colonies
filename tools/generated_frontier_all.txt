@@ -1,0 +1,9 @@
+common/scripted_triggers/dc_frontier.txt
+events/dc_frontier.txt
+decisions/dc_frontier.txt
+common/event_modifiers/dc_frontier.txt
+common/on_actions/dc_frontier_on_actions.txt
+localisation/dc_frontier_l_english.yml
+localisation/dc_frontier_l_french.yml
+localisation/dc_frontier_l_german.yml
+localisation/dc_frontier_l_spanish.yml

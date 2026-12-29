@@ -7,6 +7,8 @@ country_decisions = {
 			# once a revolution has broken out there is nothing left to choose
 			NOT = { has_global_flag = dc_rev_system }
 			any_subject_country = { is_colonial_nation = yes }
+			# until then gen_railroad.py asks the wider question
+			OR = { is_year = 1783 has_global_flag = dc_rail_over }
 		}
 		allow = { }
 		effect = { country_event = { id = dc_rev.60 } }

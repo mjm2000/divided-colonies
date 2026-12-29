@@ -1,6 +1,12 @@
 """Mission texts of gen_missions.py: the hand-made nations of the mod, each with a column
 of its own. Same form as mission_lands.py and mission_peoples.py."""
 NATIONS = {
+"FST": """
+The Hall in Philadelphia|The same room, the same bell with the same crack. This time the sentence about all men gets its missing footnote struck out.|free|pr.15 L
+Printers and Preachers|Their presses have been thrown into the river three times. They have bought a fourth.|adm.18 stab.1|A.150 I
+The Railway Nobody Sees|It has stations and conductors but no rails, and it runs only north, and only at night.|z20|col D.75
+Boots, Rifles, Locomotives|The other side has the better generals. We have the better stationmasters.|bprod.2 army.30|gold.200 M.100
+Free Soil, Free Labour, Free Men|Nobody here owns anybody. It sounds like very little, until you have seen the alternative.|stab.3|KLUM""",
 "ACD": """
 Those Who Stayed|They came with orders, ships, and a list of names. This time nobody opened the door.|free k3|pr.15 L
 The Scattered Families|Some went to the bayous, some to France, and some walked home along the coast with a cart. Write to all of them.|stab.1|col D.50

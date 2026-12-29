@@ -57,6 +57,7 @@ dc_rev_ripe = {
 	}
 	NOT = { has_country_flag = dc_rev_crisis }
 	NOT = { dc_rev_region_busy = yes }
+	NOT = { dc_rail_reserved = yes }	# gen_railroad.py
 	OR = {
 		NOT = { has_country_flag = dc_rev_calmed }
 		had_country_flag = { flag = dc_rev_calmed days = 2920 }

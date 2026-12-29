@@ -15,8 +15,9 @@ dc_slav_make_slave = {
 
 # province: its state is what its land has made of it
 dc_slav_by_nature = {
+	# in the north a field of tobacco doesn't make a slave state
 	if = {
-		limit = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } culture = afro_american } } }
+		limit = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } culture = afro_american AND = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } NOT = { province_group = american_territory } } } } }
 		dc_slav_make_slave = yes
 	}
 	else = {
@@ -66,9 +67,13 @@ dc_slav_count = {
 # seceders keep what they left the union for (ROOT: they)
 dc_slav_secede = {
 	if = {
+		limit = { has_country_flag = dc_sec_free_nation }
+		dc_slav_abolish = yes
+	}
+	else_if = {
 		limit = { dc_conf_british = yes }
 		every_owned_province = {
-			limit = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } }
+			limit = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } }
 			set_province_flag = dc_slave_state
 			clr_province_flag = dc_free_state
 		}
@@ -77,6 +82,12 @@ dc_slav_secede = {
 
 # the end of slavery (ROOT: the country)
 dc_slav_abolish = {
+	# the states that had slaves may leave over it: gen_secession.py
+	if = {
+		limit = { any_owned_province = { has_province_flag = dc_slave_state } }
+		set_country_flag = dc_sec_south_cause
+	}
+	every_owned_province = { limit = { has_province_flag = dc_slave_state } set_province_flag = dc_sec_was_slave }
 	add_country_modifier = { name = the_abolish_slavery_act duration = -1 }
 	set_country_flag = dc_slav_abolished
 	clr_country_flag = dc_slav_next_free

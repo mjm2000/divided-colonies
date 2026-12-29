@@ -254,7 +254,7 @@ Timber for the Shafts|The mountain gives nothing for nothing. It wants props, pu
 A Mint of Our Own|Why send it over the ocean, to have it come back with somebody else's face on it?|Bprod.3 adm.12|gold.200 pr.5
 The Miners' Guild|They work in the dark for the comfort of others, and they'd like to say something about the ventilation.|stab.1 inc.8|A.75 L
 Deeper|The easy ore has gone. What's left needs steam, mathematics, and nerve.|Bprod.5 adm.18|KPXI"""),
-"plantations": ("sugar cotton tobacco coffee cocoa indigo tea", """
+"plantations": ("sugar cotton tobacco coffee cocoa dyes tea", """
 The First Cash Crop|Food one can always buy, the planters say, and plant right up to the doorstep.|inc.3|gold.75
 Wharves and Warehouses|The harvest can't wait for the ship, nor the ship for the harvest. There has to be a roof between them.|Btrade.1 Bdock.1|gold.100 D.50
 Debts to Distant Merchants|The house has a portico, and the portico has a mortgage.|noloan tr.200|gold.150 D.50

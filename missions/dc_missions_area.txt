@@ -64,6 +64,7 @@ dc_m_area_american_territory = {
 			tag = FPE
 			tag = FRH
 			tag = FSO
+			tag = FST
 			tag = FVE
 			tag = FVI
 			tag = GEG

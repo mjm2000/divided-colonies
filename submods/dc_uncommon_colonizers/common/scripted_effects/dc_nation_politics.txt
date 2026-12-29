@@ -23547,7 +23547,7 @@ dc_nat_seceder_setup = {
 	set_country_flag = dc_regional_nation
 	change_primary_culture = PREV
 	dc_set_new_world_primary_culture = yes
-	every_owned_province = { limit = { NOT = { culture = afro_american } } change_culture = ROOT }
+	every_owned_province = { limit = { NOT = { culture = afro_american } } change_culture = PREV }
 	dc_slav_secede = yes
 	add_country_modifier = { name = dc_nat_secession duration = 3650 }
 	capital_scope = { build_to_forcelimit = { infantry = 0.7 cavalry = 0.2 artillery = 0.1 } }

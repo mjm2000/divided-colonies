@@ -190,7 +190,7 @@ def events(loc):
     ev(2, "A Commander in Chief", "The militias have come in with their own muskets, their own officers and their own ideas of discipline. If they are to be an army and not a crowd, one man must command them all, and answer for them to the government. Three names are before us.\\n\\n"
         "§Y[Root.GetArmyManA]§! owns land, speaks little, and says he does not think himself equal to the honour. §Y[Root.GetArmyManB]§! has served in the wars of Europe, knows more of the trade than anyone here, and says so. §Y[Root.GetArmyManC]§! left the plough in the furrow at the first shot, and the men would follow him anywhere.",
         "is_subject = no", [
-        ("a", "[Root.GetArmyManA]: the steady hand.", take("a"), 50, "NOT = { has_country_flag = dc_army_sacked_a }"),
+        ("a", "[Root.GetArmyManA]: the steady hand.", take("a"), 50, "NOT = { has_country_flag = dc_army_sacked_a }", [(50, "has_global_flag = dc_rail_war has_country_flag = dc_rev_leader")]),
         ("b", "[Root.GetArmyManB]: the professional.", take("b"), 25, "NOT = { has_country_flag = dc_army_sacked_b }"),
         ("c", "[Root.GetArmyManC]: the people's man.", take("c"), 25, "NOT = { has_country_flag = dc_army_sacked_c }")])
     L("dc_army_man_a_tt", "A sound general who §Gwants little for himself§!.")

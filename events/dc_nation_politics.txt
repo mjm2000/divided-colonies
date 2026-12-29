@@ -38,7 +38,9 @@ country_event = {
 				is_at_war = no
 				NOT = { has_country_flag = dc_nat_civil_war }
 			}
-			country_event = { id = dc_nat.30 }
+			# over slavery: gen_secession.py. Otherwise a bloc of regions leaves
+			if = { limit = { dc_sec_ready = yes } country_event = { id = dc_sec.3 } }
+			else = { country_event = { id = dc_nat.30 } }
 		}
 		else_if = {
 			limit = { dc_nat_tense = yes }
@@ -77,11 +79,11 @@ country_event = {
 		desc = dc_nat.10.d_us
 	}
 	desc = {
-		trigger = { dc_conf_iberian = yes NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } }
+		trigger = { dc_conf_iberian = yes NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } }
 		desc = dc_nat.10.d_iberian
 	}
 	desc = {
-		trigger = { NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } NOT = { dc_conf_iberian = yes } }
+		trigger = { NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_nat.10.d
 	}
 	picture = MERCHANTS_TALKING_eventPicture
@@ -130,11 +132,11 @@ country_event = {
 		desc = dc_nat.11.d_us
 	}
 	desc = {
-		trigger = { dc_conf_iberian = yes NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } }
+		trigger = { dc_conf_iberian = yes NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } }
 		desc = dc_nat.11.d_iberian
 	}
 	desc = {
-		trigger = { NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } NOT = { dc_conf_iberian = yes } }
+		trigger = { NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_nat.11.d
 	}
 	picture = COLONIZATION_eventPicture
@@ -180,7 +182,7 @@ country_event = {
 		desc = dc_nat.12.d_iberian
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_iberian = yes } }
+		trigger = { NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_nat.12.d
 	}
 	picture = ANGRY_MOB_eventPicture
@@ -260,23 +262,23 @@ country_event = {
 		desc = dc_nat.20.d_mx_central
 	}
 	desc = {
-		trigger = { has_country_flag = dc_nat_g_mexican_territory NOT = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } }
+		trigger = { has_country_flag = dc_nat_g_mexican_territory NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } } }
 		desc = dc_nat.20.d_mx_federal
 	}
 	desc = {
-		trigger = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } NOT = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_mexican_territory } }
+		trigger = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory } } }
 		desc = dc_nat.20.d_pl_central
 	}
 	desc = {
-		trigger = { has_country_flag = dc_nat_g_plata NOT = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_mexican_territory } NOT = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } }
+		trigger = { has_country_flag = dc_nat_g_plata NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory } } NOT = { AND = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } } }
 		desc = dc_nat.20.d_pl_federal
 	}
 	desc = {
-		trigger = { check_variable = { which = dc_central value = 4 } NOT = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_mexican_territory } NOT = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_plata } }
+		trigger = { check_variable = { which = dc_central value = 4 } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory } } NOT = { AND = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_plata } } }
 		desc = dc_nat.20.d_central
 	}
 	desc = {
-		trigger = { NOT = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_mexican_territory } NOT = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } NOT = { has_country_flag = dc_nat_g_plata } NOT = { check_variable = { which = dc_central value = 4 } } }
+		trigger = { NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_mexican_territory } } NOT = { AND = { has_country_flag = dc_nat_g_plata check_variable = { which = dc_central value = 4 } } } NOT = { AND = { has_country_flag = dc_nat_g_plata } } NOT = { AND = { check_variable = { which = dc_central value = 4 } } } }
 		desc = dc_nat.20.d
 	}
 	picture = REVOLUTION_eventPicture
@@ -343,7 +345,8 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		every_country = {
-			limit = { has_country_flag = dc_nat_new is_neighbor_of = ROOT }
+			# Dixie and the Free States (gen_secession.py) may lie apart from what is left
+			limit = { has_country_flag = dc_nat_new OR = { is_neighbor_of = ROOT has_country_flag = dc_sec_dixie has_country_flag = dc_sec_free_nation } }
 			clr_country_flag = dc_nat_new
 			country_event = { id = dc_nat.35 }
 			if = {
@@ -368,15 +371,15 @@ country_event = {
 		desc = dc_nat.30.d_us
 	}
 	desc = {
-		trigger = { check_variable = { which = dc_central value = 5 } NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } }
+		trigger = { check_variable = { which = dc_central value = 5 } NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } }
 		desc = dc_nat.30.d_central
 	}
 	desc = {
-		trigger = { NOT = { check_variable = { which = dc_central value = 2 } } NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } NOT = { check_variable = { which = dc_central value = 5 } } }
+		trigger = { NOT = { check_variable = { which = dc_central value = 2 } } NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } NOT = { AND = { check_variable = { which = dc_central value = 5 } } } }
 		desc = dc_nat.30.d_loose
 	}
 	desc = {
-		trigger = { NOT = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } NOT = { check_variable = { which = dc_central value = 5 } } NOT = { NOT = { check_variable = { which = dc_central value = 2 } } } }
+		trigger = { NOT = { AND = { has_country_flag = dc_nat_g_american_territory dc_conf_british = yes } } NOT = { AND = { check_variable = { which = dc_central value = 5 } } } NOT = { AND = { NOT = { check_variable = { which = dc_central value = 2 } } } } }
 		desc = dc_nat.30.d
 	}
 	picture = CIVIL_WAR_eventPicture
@@ -428,11 +431,15 @@ country_event = {
 	id = dc_nat.35
 	title = dc_nat.35.t
 	desc = {
-		trigger = { dc_conf_fam_en = yes capital_scope = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } } }
+		trigger = { has_country_flag = dc_sec_free_nation }
+		desc = dc_nat.35.d_free
+	}
+	desc = {
+		trigger = { OR = { has_country_flag = dc_sec_dixie AND = { dc_conf_fam_en = yes capital_scope = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } } } } NOT = { AND = { has_country_flag = dc_sec_free_nation } } }
 		desc = dc_nat.35.d_south
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_fam_en = yes capital_scope = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } } } }
+		trigger = { NOT = { AND = { has_country_flag = dc_sec_free_nation } } NOT = { AND = { OR = { has_country_flag = dc_sec_dixie AND = { dc_conf_fam_en = yes capital_scope = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } } } } } } }
 		desc = dc_nat.35.d
 	}
 	picture = BIG_BOOK_eventPicture
@@ -495,7 +502,7 @@ country_event = {
 		desc = dc_nat.40.d_won
 	}
 	desc = {
-		trigger = { NOT = { has_country_flag = dc_nat_won } }
+		trigger = { NOT = { AND = { has_country_flag = dc_nat_won } } }
 		desc = dc_nat.40.d_lost
 	}
 	picture = CIVIL_WAR_eventPicture
@@ -511,7 +518,11 @@ country_event = {
 		add_prestige = 25
 		remove_country_modifier = dc_nat_civil_war
 		hidden_effect = { log = "DCN the union is preserved" }
-		hidden_effect = { country_event = { id = dc_slav.21 days = 30 } }
+		hidden_effect = {
+			if = { limit = { has_country_flag = dc_sec_war_north } country_event = { id = dc_sec.43 days = 15 } }
+			else = { country_event = { id = dc_slav.21 days = 30 } }
+			if = { limit = { has_country_flag = dc_sec_war_south } country_event = { id = dc_sec.42 days = 60 } }
+		}
 	}
 	option = {
 		name = dc_nat.40.b
@@ -521,6 +532,7 @@ country_event = {
 		remove_country_modifier = dc_nat_civil_war
 		every_country = { limit = { has_country_flag = dc_nat_seceder is_neighbor_of = ROOT } clr_country_flag = dc_nat_seceder clr_country_flag = dc_nat_fights }
 		hidden_effect = { log = "DCN the seceders are recognised" }
+		hidden_effect = { if = { limit = { OR = { has_country_flag = dc_sec_war_south has_country_flag = dc_sec_war_north } } country_event = { id = dc_sec.41 days = 15 } } }
 	}
 }
 

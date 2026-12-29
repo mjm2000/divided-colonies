@@ -7,7 +7,7 @@ country_event = {
 	desc = dc_dod.1.d
 	picture = NOBLE_ESTATE_eventPicture
 	trigger = {
-		dc_dod_french = yes is_at_war = no any_owned_province = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } }
+		dc_dod_french = yes is_at_war = no any_owned_province = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } }
 		NOT = { has_country_flag = dc_dod_1 }
 	}
 	mean_time_to_happen = {
@@ -108,15 +108,15 @@ country_event = {
 		name = dc_dod.3.a
 		add_stability = -1
 		random_owned_province = {
-			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } }
+			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } }
 			spawn_rebels = { type = noble_rebels size = 2 }
 		}
 		random_owned_province = {
-			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } }
+			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } }
 			spawn_rebels = { type = noble_rebels size = 2 }
 		}
 		random_owned_province = {
-			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } }
+			limit = { is_capital = no OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } }
 			spawn_rebels = { type = noble_rebels size = 2 }
 		}
 		random_owned_province = {
@@ -166,7 +166,7 @@ country_event = {
 		add_stability = 1
 		add_country_modifier = { name = dc_dod_new_country duration = 9125 }
 		every_owned_province = {
-			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } }
+			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } }
 			add_base_production = 1
 		}
 		hidden_effect = { log = "DCD reconstruction succeeds" }
@@ -338,7 +338,7 @@ country_event = {
 	desc = dc_dod.9.d
 	picture = RELIGIOUS_TURMOIL_eventPicture
 	trigger = {
-		dc_dod_french = yes is_at_war = no any_owned_province = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } OR = { has_country_flag = dc_slav_abolished has_country_modifier = the_abolish_slavery_act has_country_flag = dc_dod_4 }
+		dc_dod_french = yes is_at_war = no any_owned_province = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } OR = { has_country_flag = dc_slav_abolished has_country_modifier = the_abolish_slavery_act has_country_flag = dc_dod_4 }
 		NOT = { has_country_flag = dc_dod_9 }
 	}
 	mean_time_to_happen = {
@@ -355,11 +355,11 @@ country_event = {
 		add_mil_power = -75
 		add_adm_power = -50
 		random_owned_province = {
-			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } is_capital = no }
+			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } is_capital = no }
 			spawn_rebels = { type = noble_rebels size = 1 }
 		}
 		random_owned_province = {
-			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } is_capital = no }
+			limit = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } is_capital = no }
 			spawn_rebels = { type = noble_rebels size = 1 }
 		}
 		add_country_modifier = { name = dc_dod_justice duration = 5475 }

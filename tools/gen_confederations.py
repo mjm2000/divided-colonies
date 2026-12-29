@@ -334,7 +334,8 @@ def desc_variants(event, keys):
     """keys: [(trigger, key)], first that applies; made exclusive here"""
     out, before = [], []
     for trig, key in keys:
-        cond = trig + "".join(f" NOT = {{ {b} }}" for b in before)
+        # NOT = { A B } is "neither", so a condition of several parts needs its own AND
+        cond = trig + "".join(f" NOT = {{ AND = {{ {b} }} }}" for b in before)
         out.append(f"\tdesc = {{\n\t\ttrigger = {{ {cond.strip()} }}\n\t\tdesc = {key}\n\t}}\n")
         if trig:
             before.append(trig)
@@ -1747,7 +1748,7 @@ dc_nat_seceder_setup = {{
 	set_country_flag = dc_regional_nation
 	change_primary_culture = PREV
 	dc_set_new_world_primary_culture = yes
-	every_owned_province = {{ limit = {{ NOT = {{ culture = afro_american }} }} change_culture = ROOT }}
+	every_owned_province = {{ limit = {{ NOT = {{ culture = afro_american }} }} change_culture = PREV }}
 	dc_slav_secede = yes
 	add_country_modifier = {{ name = dc_nat_secession duration = 3650 }}
 	capital_scope = {{ build_to_forcelimit = {{ infantry = 0.7 cavalry = 0.2 artillery = 0.1 }} }}
@@ -1941,7 +1942,9 @@ if = { limit = { NOT = { check_variable = { which = dc_tension value = 0 } } } s
 			is_at_war = no
 			NOT = {{ has_country_flag = dc_nat_civil_war }}
 		}}
-		country_event = {{ id = {NN}.30 }}
+		# over slavery: gen_secession.py. Otherwise a bloc of regions leaves
+		if = {{ limit = {{ dc_sec_ready = yes }} country_event = {{ id = dc_sec.3 }} }}
+		else = {{ country_event = {{ id = {NN}.30 }} }}
 	}}
 	else_if = {{
 		limit = {{ dc_nat_tense = yes }}
@@ -2056,7 +2059,8 @@ option = {{ name = {NN}.1.a }}
     # 3: the day after secession (ROOT: the union)
     E.append(nat_event(3, "", tick + f"""immediate = {{
 	every_country = {{
-		limit = {{ has_country_flag = dc_nat_new is_neighbor_of = ROOT }}
+		# Dixie and the Free States (gen_secession.py) may lie apart from what is left
+		limit = {{ has_country_flag = dc_nat_new OR = {{ is_neighbor_of = ROOT has_country_flag = dc_sec_dixie has_country_flag = dc_sec_free_nation }} }}
 		clr_country_flag = dc_nat_new
 		country_event = {{ id = {NN}.35 }}
 		if = {{
@@ -2096,7 +2100,8 @@ option = {{ name = {NN}.1.a }}
         "".join(f"if = {{ limit = {{ capital_scope = {{ {in_group(g)} }} }} set_country_flag = dc_conf_g_{g} }}\n" for g in ("southern", "plata")) + \
         "dc_conf_apply_constitution = yes\ndc_nat_begin = yes\n"
     d, l = variants(35, [
-        ("dc_conf_fam_en = yes capital_scope = { " + in_group("southern") + " }", "south", R["southern"]["compromise"] + " Its preamble speaks of each state acting in its sovereign and independent character."),
+        ("has_country_flag = dc_sec_free_nation", "free", "The delegates meet in the hall where the first declaration was signed, and need only a morning for the first article: neither slavery nor involuntary servitude shall exist in the Free States. The rest, who shall govern and how, takes longer."),
+        ("OR = { has_country_flag = dc_sec_dixie AND = { dc_conf_fam_en = yes capital_scope = { " + in_group("southern") + " } } }", "south", R["southern"]["compromise"] + " Its preamble speaks of each state acting in its sovereign and independent character."),
         ("", "", "Our convention meets to give the new nation a constitution. We left the union to be free of its government; what kind of government will we have instead?")])
     E.append(nat_event(35, d, tick + "trigger = { has_country_flag = dc_nat_seceder }\n"
         + option(f"{NN}.35.a", sets("presidential", 1) + nlog("seceders choose a president and states' rights"), ai(10, [(3, "dc_conf_british = yes")]))
@@ -2111,8 +2116,8 @@ option = {{ name = {NN}.1.a }}
     # 40: the civil war is over (ROOT: the union)
     E.append(nat_event(40, desc_variants(40, [("has_country_flag = dc_nat_won", f"{NN}.40.d_won"), ("", f"{NN}.40.d_lost")]),
         tick + union + "immediate = { clr_country_flag = dc_nat_civil_war }\n"
-        + option(f"{NN}.40.a", "trigger = { has_country_flag = dc_nat_won }\nclr_country_flag = dc_nat_won\nset_variable = { which = dc_tension value = 30 }\nchange_variable = { which = dc_central value = 1 }\nadd_prestige = 25\nremove_country_modifier = dc_nat_civil_war\n" + nlog("the union is preserved") + "hidden_effect = { country_event = { id = dc_slav.21 days = 30 } }\n", "")
-        + option(f"{NN}.40.b", "trigger = { NOT = { has_country_flag = dc_nat_won } }\nset_variable = { which = dc_tension value = 15 }\nadd_prestige = -25\nremove_country_modifier = dc_nat_civil_war\nevery_country = { limit = { has_country_flag = dc_nat_seceder is_neighbor_of = ROOT } clr_country_flag = dc_nat_seceder clr_country_flag = dc_nat_fights }\n" + nlog("the seceders are recognised"), ""),
+        + option(f"{NN}.40.a", "trigger = { has_country_flag = dc_nat_won }\nclr_country_flag = dc_nat_won\nset_variable = { which = dc_tension value = 30 }\nchange_variable = { which = dc_central value = 1 }\nadd_prestige = 25\nremove_country_modifier = dc_nat_civil_war\n" + nlog("the union is preserved") + "hidden_effect = {\n\tif = { limit = { has_country_flag = dc_sec_war_north } country_event = { id = dc_sec.43 days = 15 } }\n\telse = { country_event = { id = dc_slav.21 days = 30 } }\n\tif = { limit = { has_country_flag = dc_sec_war_south } country_event = { id = dc_sec.42 days = 60 } }\n}\n", "")
+        + option(f"{NN}.40.b", "trigger = { NOT = { has_country_flag = dc_nat_won } }\nset_variable = { which = dc_tension value = 15 }\nadd_prestige = -25\nremove_country_modifier = dc_nat_civil_war\nevery_country = { limit = { has_country_flag = dc_nat_seceder is_neighbor_of = ROOT } clr_country_flag = dc_nat_seceder clr_country_flag = dc_nat_fights }\n" + nlog("the seceders are recognised") + "hidden_effect = { if = { limit = { OR = { has_country_flag = dc_sec_war_south has_country_flag = dc_sec_war_north } } country_event = { id = dc_sec.41 days = 15 } } }\n", ""),
         picture="CIVIL_WAR_eventPicture"))
     L((f"{NN}.40.t", "The War Between the States Ends"))
     L((f"{NN}.40.d_won", "The rebellion is over. The seceded states are back in the union, their armies disbanded and their leaders in prison or in exile. Now comes the harder work of reconstruction, and of deciding what the war has changed."))

@@ -5,10 +5,10 @@ country_event = {
 	id = dc_slav.1
 	hidden = yes
 	is_triggered_only = yes
-	trigger = { is_year = 1660 dc_conf_british = yes NOT = { OR = { has_country_flag = dc_slav_abolished has_country_modifier = the_abolish_slavery_act } } any_owned_province = { is_city = yes is_capital = no NOT = { culture = afro_american } OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } trade_goods = grain trade_goods = naval_supplies } NOT = { has_province_flag = dc_free_state } NOT = { any_province_in_state = { culture = afro_american } } } }
+	trigger = { is_year = 1660 dc_conf_british = yes NOT = { OR = { has_country_flag = dc_slav_abolished has_country_modifier = the_abolish_slavery_act } } any_owned_province = { is_city = yes is_capital = no NOT = { culture = afro_american } OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } trade_goods = grain trade_goods = naval_supplies } NOT = { has_province_flag = dc_free_state } NOT = { any_province_in_state = { culture = afro_american } } } }
 	immediate = {
 		random_owned_province = {
-			limit = { is_city = yes is_capital = no NOT = { culture = afro_american } OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } trade_goods = grain trade_goods = naval_supplies } NOT = { has_province_flag = dc_free_state } NOT = { any_province_in_state = { culture = afro_american } } }
+			limit = { is_city = yes is_capital = no NOT = { culture = afro_american } OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } trade_goods = grain trade_goods = naval_supplies } NOT = { has_province_flag = dc_free_state } NOT = { any_province_in_state = { culture = afro_american } } }
 			random = {
 				chance = 12
 				change_culture = afro_american
@@ -152,7 +152,7 @@ country_event = {
 		hidden_effect = { log = "DCS a free state is admitted" }
 		ai_chance = {
 			factor = 10
-			modifier = { factor = 0.2 event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } } } }
+			modifier = { factor = 0.2 event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } } } }
 			modifier = { factor = 2 check_variable = { which = dc_slav_slave which = dc_slav_free } NOT = { check_variable = { which = dc_slav_free which = dc_slav_slave } } }
 			modifier = { factor = 0.5 check_variable = { which = dc_slav_free which = dc_slav_slave } NOT = { check_variable = { which = dc_slav_slave which = dc_slav_free } } }
 		}
@@ -196,7 +196,7 @@ country_event = {
 		hidden_effect = { log = "DCS a slave state is admitted" }
 		ai_chance = {
 			factor = 10
-			modifier = { factor = 0.1 NOT = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } } } } }
+			modifier = { factor = 0.1 NOT = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } } } } }
 			modifier = { factor = 2 check_variable = { which = dc_slav_free which = dc_slav_slave } NOT = { check_variable = { which = dc_slav_slave which = dc_slav_free } } }
 			modifier = { factor = 0.5 check_variable = { which = dc_slav_slave which = dc_slav_free } NOT = { check_variable = { which = dc_slav_free which = dc_slav_slave } } }
 		}
@@ -212,7 +212,7 @@ country_event = {
 		}
 		hidden_effect = {
 			if = {
-				limit = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } } } }
+				limit = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } } } }
 				event_target:dc_slav_state = { dc_slav_make_slave = yes }
 				set_country_flag = dc_slav_next_free
 			}
@@ -244,7 +244,7 @@ country_event = {
 		}
 		hidden_effect = {
 			if = {
-				limit = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = indigo trade_goods = coffee } } } } }
+				limit = { event_target:dc_slav_state = { any_province_in_state = { OR = { OR = { colonial_region = colonial_maryland colonial_region = colonial_virginia colonial_region = colonial_northcarolina colonial_region = colonial_southcarolina colonial_region = colonial_georgia colonial_region = colonial_florida colonial_region = colonial_louisiana colonial_region = colonial_texas } OR = { trade_goods = cotton trade_goods = tobacco trade_goods = sugar trade_goods = dyes trade_goods = coffee } } } } }
 				random_list = {
 					75 = { event_target:dc_slav_state = { dc_slav_make_slave = yes } }
 					25 = { event_target:dc_slav_state = { dc_slav_make_free = yes } }

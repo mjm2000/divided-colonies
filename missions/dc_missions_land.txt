@@ -1969,6 +1969,7 @@ dc_m_land_pennsylvania = {
 		OR = {
 			tag = EPE
 			tag = FPE
+			tag = FST
 			tag = NPE
 			tag = NTN
 			tag = NYG

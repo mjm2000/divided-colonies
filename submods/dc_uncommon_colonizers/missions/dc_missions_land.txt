@@ -2230,6 +2230,7 @@ dc_m_land_pennsylvania = {
 			tag = DEI
 			tag = EPE
 			tag = FPE
+			tag = FST
 			tag = MUE
 			tag = NAD
 			tag = NFA

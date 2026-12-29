@@ -116,6 +116,7 @@ dc_rev_ripe = {
 	}
 	NOT = { has_country_flag = dc_rev_crisis }
 	NOT = { dc_rev_region_busy = yes }
+	NOT = { dc_rail_reserved = yes }	# gen_railroad.py
 	OR = {
 		NOT = { has_country_flag = dc_rev_calmed }
 		had_country_flag = { flag = dc_rev_calmed days = 2920 }
@@ -398,6 +399,8 @@ def trig(t):
 # yearly chance in percent that one colony somewhere enters a crisis: after 1750, 1700-1750, before.
 # Doubled once a colony has won its freedom. About one crisis in six ends in independence.
 ODDS = (2, 1, 1)
+# one of the thirteen colonies in the war gen_railroad.py begins
+RAIL13 = "has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes"
 
 def events():
     E = [f"namespace = {NS}\n\n" + HEAD + "# dc_griev (0-100) lives on the colony. In the crisis, FROM is always the other side.\n\n"]
@@ -423,7 +426,7 @@ def events():
         when("had_country_flag = { flag = dc_rev_crisis days = 1825 }", "dc_rev_calm = yes\n"),
         # the player asked for a revolution in every game: if none has come by
         # itself, one large colony (after 1785 any colony) rises
-        when("has_global_flag = dc_rev_always NOT = { has_global_flag = dc_rev_system } NOT = { has_global_flag = dc_rev_forced } is_year = 1765 "
+        when("has_global_flag = dc_rev_always NOT = { has_global_flag = dc_rev_system } NOT = { has_global_flag = dc_rev_forced } is_year = 1765 NOT = { dc_rail_reserved = yes } "
              "OR = { num_of_cities = 6 is_year = 1785 }",
              when("is_year = 1785", "set_country_flag = dc_rev_chosen\n")
              + when("NOT = { is_year = 1785 }", "random = { chance = 5 set_country_flag = dc_rev_chosen }\n")
@@ -527,7 +530,7 @@ def events():
     a(ev(60, "The Fate of the New World", ask,
          opt(60, "a", "Let history run free.", pick("dc_rev_natural"), "")
          + opt(60, "b", "There will always be a revolution.", pick("dc_rev_always"), ""), "COLONIZATION_eventPicture"))
-    a(hidden(61, "once, on the first day: ask the player", "set_global_flag = dc_rev_asked\n" + send(60),
+    a(hidden(61, "once, on the first day: ask the player", "set_global_flag = dc_rev_asked\ncountry_event = { id = dc_rail.3 }\t# gen_railroad.py: one question for both\n",
         "\ttrigger = {\n\t\tai = no\n\t\tNOT = { has_global_flag = dc_rev_asked }\n\t}\n\tmean_time_to_happen = { days = 1 }\n"))
     # ---- 21-24: the appeal
     a(hidden(21, "the first rebel calls on the other colonies and on its mother country's enemies", """colonial_parent = {
@@ -547,13 +550,13 @@ def events():
 """ + log("the appeal goes out"), trig("has_country_flag = dc_rev_leader is_at_war = yes")))
     a(ev(22, "[From.GetName] Calls for Help", variants(22, APPEAL),
          opt(22, "a", "Their cause is ours.", "dc_rev_join = yes\n",
-             ai(30, [(3, "dc_rev_same_region = yes"), (0.35, "NOT = { dc_rev_same_region = yes }"), (1.5, "culture_group = FROM"), (0.4, "NOT = { culture_group = FROM }"),
+             ai(30, [(100, RAIL13), (0.1, "has_global_flag = dc_rail_war NOT = { dc_rail_thirteen = yes }"), (3, "dc_rev_same_region = yes"), (0.35, "NOT = { dc_rev_same_region = yes }"), (1.5, "culture_group = FROM"), (0.4, "NOT = { culture_group = FROM }"),
                      (0.5, "overlord = { NOT = { culture_group = ROOT } } NOT = { liberty_desire = 60 }"),
                      (2, "liberty_desire = 50"), (0.3, "NOT = { liberty_desire = 25 }"), (1.7, "check_variable = { which = dc_griev value = 50 }"),
                      (0.5, "capital_scope = { province_group = caribbean_territory }"), (0.6, "capital_scope = { province_group = peruvian_territory }"), (0.7, "NOT = { religion = FROM }")]))
-         + opt(22, "b", "We wish them well, no more.", "FROM = { white_peace = ROOT }\n" + grow(8, 12) + log("a colony stays out"), ai(25, []))
+         + opt(22, "b", "We wish them well, no more.", "FROM = { white_peace = ROOT }\n" + grow(8, 12) + log("a colony stays out"), ai(25, [(0.02, RAIL13)]))
          + opt(22, "c", "We stand with the mother country.", grow(-20, -20) + "add_country_modifier = { name = dc_rev_loyalist duration = 5475 }\noverlord = { add_yearly_manpower = 0.25 }\n" + log("a colony stays loyal"),
-               ai(25, [(2, "NOT = { culture_group = FROM }"), (1.5, "NOT = { dc_rev_same_region = yes }"), (0.2, "liberty_desire = 60")])),
+               ai(25, [(0.02, RAIL13), (2, "NOT = { culture_group = FROM }"), (1.5, "NOT = { dc_rev_same_region = yes }"), (0.2, "liberty_desire = 60")])),
          "GENERALS_DISCUSSING_eventPicture", trig("dc_rev_colony = yes FROM = { has_country_flag = dc_rev_leader is_at_war = yes }")))
     a(ev(23, "Revolution in [From.GetName]", "[From.GetName] has declared itself free of our rule. Its assembly has raised an army, and its agents ride to our other colonies to ask them to do the same. An ocean lies between us and the rebels: every regiment, every barrel of powder must cross it.",
          opt(23, "a", "Put down this rebellion.", "add_yearly_manpower = 0.5\n", ai(80, []))
@@ -563,7 +566,7 @@ def events():
          ("", "early", "Rebels from a colony across the ocean ask our help against our rival. They call themselves [From.GetName]. Few at court know where it lies.")]),
          opt(24, "a", "Money and muskets, quietly.", "add_years_of_income = -0.15\nFROM = {\n\tadd_treasury = 250\n\tadd_yearly_manpower = 1\n\tadd_opinion = { who = ROOT modifier = dc_rev_brothers }\n}\n" + log("a rival sends help"), ai(45, [(0.2, "num_of_loans = 5")]))
          + opt(24, "b", "Our fleet will sail. To war!", "create_alliance = FROM\njoin_all_offensive_wars_of = FROM\nadd_prestige = 10\n" + log("a rival joins the war"),
-               ai(15, [(0, "is_at_war = yes"), (0, "num_of_loans = 3"), (2, "is_great_power = yes"), (2, "dc_rev_french = yes"), (0.3, "NOT = { is_year = 1750 }")]), "is_at_war = no")
+               ai(15, [(0, "has_global_flag = dc_rail_war NOT = { is_year = 1778 }"), (0, "is_at_war = yes"), (0, "num_of_loans = 3"), (2, "is_great_power = yes"), (2, "dc_rev_french = yes"), (0.3, "NOT = { is_year = 1750 }")]), "is_at_war = no")
          + opt(24, "c", "It is no quarrel of ours.", "", ai(40, [(2, "any_subject_country = { is_colonial_nation = yes }")])),
          "DIPLOMACY_eventPicture", trig("FROM = { has_country_flag = dc_rev_leader is_at_war = yes }")))
     # ---- 25-27: the war drags on (ROOT: the mother country)
@@ -575,7 +578,7 @@ def events():
          opt(27, "a", "The rebels must be broken first.", "add_war_exhaustion = 1\n" + log("the war goes on"),
              ai(60, [(2, "any_country = { has_country_flag = dc_rev_leader war_with = ROOT capital_scope = { controlled_by = ROOT } }"), (0.5, "war_exhaustion = 5"), (0.4, "war_exhaustion = 10"), (0.5, "dc_rev_capital_lost = yes")]))
          + opt(27, "b", "Let them go.", "add_prestige = -25\nadd_stability = -1\ndc_rev_recognise = yes\n",
-               ai(15, [(1.7, "check_variable = { which = dc_rev_years value = 4 }"), (1.7, "check_variable = { which = dc_rev_years value = 6 }"), (2, "any_war_enemy_country = { NOT = { has_country_flag = dc_rev_rebel } is_great_power = yes }"),
+               ai(15, [(0, "has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } NOT = { is_year = 1782 }"), (1.7, "check_variable = { which = dc_rev_years value = 4 }"), (1.7, "check_variable = { which = dc_rev_years value = 6 }"), (2, "any_war_enemy_country = { NOT = { has_country_flag = dc_rev_rebel } is_great_power = yes }"),
                        (1.5, "num_of_loans = 10"), (0.1, "any_country = { has_country_flag = dc_rev_leader war_with = ROOT capital_scope = { controlled_by = ROOT } }")])),
          "WOUNDED_SOLDIERS_eventPicture", trig("any_country = { has_country_flag = dc_rev_rebel war_with = ROOT }")))
     # ---- 28: each rebel watches for its own peace
@@ -682,6 +685,8 @@ def decisions():
 			# once a revolution has broken out there is nothing left to choose
 			NOT = {{ has_global_flag = dc_rev_system }}
 			any_subject_country = {{ is_colonial_nation = yes }}
+			# until then gen_railroad.py asks the wider question
+			OR = {{ is_year = 1783 has_global_flag = dc_rail_over }}
 		}}
 		allow = {{ }}
 		effect = {{ country_event = {{ id = {NS}.60 }} }}

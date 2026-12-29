@@ -248,7 +248,10 @@ country_event = {
 		add_country_modifier = { name = dc_army_continental duration = 3650 }
 		hidden_effect = { dc_army_appoint_a = yes }
 		hidden_effect = { log = "DCA commander a appointed" }
-		ai_chance = { factor = 50 }
+		ai_chance = {
+			factor = 50
+			modifier = { factor = 50 has_global_flag = dc_rail_war has_country_flag = dc_rev_leader }
+		}
 	}
 	option = {
 		name = dc_army.2.b

@@ -44,6 +44,7 @@ BLV upper_peru peruvian_territory
 CHS maryland american_territory
 CTR costa_rica central_american_territory
 DIX southcarolina southern
+FST pennsylvania american_territory
 DOM hispaniola caribbean_territory
 ECU quito gran_colombian_territory
 ELS san_salvador central_american_territory

@@ -544,63 +544,63 @@ country_event = {
 		desc = dc_conf.1.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.1.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.1.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.1.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.1.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.1.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.1.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.1.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.1.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.1.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.1.d_plata
 	}
 	desc = {
-		trigger = { dc_conf_british = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { dc_conf_british = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.1.d_british
 	}
 	desc = {
-		trigger = { dc_conf_iberian = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } }
+		trigger = { dc_conf_iberian = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } }
 		desc = dc_conf.1.d_iberian
 	}
 	desc = {
-		trigger = { dc_conf_autocratic = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } }
+		trigger = { dc_conf_autocratic = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_conf.1.d_autocratic
 	}
 	desc = {
-		trigger = { dc_conf_french = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } }
+		trigger = { dc_conf_french = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } }
 		desc = dc_conf.1.d_french
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } NOT = { dc_conf_french = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } NOT = { AND = { dc_conf_french = yes } } }
 		desc = dc_conf.1.d_other
 	}
 	picture = DIPLOMACY_eventPicture
@@ -662,7 +662,7 @@ country_event = {
 		desc = dc_conf.3.d
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_has_states = yes } }
+		trigger = { NOT = { AND = { dc_conf_has_states = yes } } }
 		desc = dc_conf.3.d_none
 	}
 	picture = BIG_BOOK_eventPicture
@@ -690,63 +690,63 @@ country_event = {
 		desc = dc_conf.10.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.10.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.10.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.10.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.10.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.10.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.10.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.10.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.10.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.10.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.10.d_plata
 	}
 	desc = {
-		trigger = { dc_conf_british = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { dc_conf_british = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.10.d_british
 	}
 	desc = {
-		trigger = { dc_conf_iberian = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } }
+		trigger = { dc_conf_iberian = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } }
 		desc = dc_conf.10.d_iberian
 	}
 	desc = {
-		trigger = { dc_conf_autocratic = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } }
+		trigger = { dc_conf_autocratic = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_conf.10.d_autocratic
 	}
 	desc = {
-		trigger = { dc_conf_french = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } }
+		trigger = { dc_conf_french = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } }
 		desc = dc_conf.10.d_french
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } NOT = { dc_conf_french = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } NOT = { AND = { dc_conf_french = yes } } }
 		desc = dc_conf.10.d_other
 	}
 	picture = PARLIAMENT_eventPicture
@@ -831,63 +831,63 @@ country_event = {
 		desc = dc_conf.11.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.11.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.11.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.11.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.11.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.11.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.11.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.11.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.11.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.11.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.11.d_plata
 	}
 	desc = {
-		trigger = { dc_conf_british = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { dc_conf_british = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.11.d_british
 	}
 	desc = {
-		trigger = { dc_conf_iberian = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } }
+		trigger = { dc_conf_iberian = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } }
 		desc = dc_conf.11.d_iberian
 	}
 	desc = {
-		trigger = { dc_conf_autocratic = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } }
+		trigger = { dc_conf_autocratic = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } }
 		desc = dc_conf.11.d_autocratic
 	}
 	desc = {
-		trigger = { dc_conf_french = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } }
+		trigger = { dc_conf_french = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } }
 		desc = dc_conf.11.d_french
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } NOT = { dc_conf_british = yes } NOT = { dc_conf_iberian = yes } NOT = { dc_conf_autocratic = yes } NOT = { dc_conf_french = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } NOT = { AND = { dc_conf_british = yes } } NOT = { AND = { dc_conf_iberian = yes } } NOT = { AND = { dc_conf_autocratic = yes } } NOT = { AND = { dc_conf_french = yes } } }
 		desc = dc_conf.11.d_other
 	}
 	picture = PARLIAMENT_eventPicture
@@ -954,47 +954,47 @@ country_event = {
 		desc = dc_conf.12.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.12.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.12.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.12.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.12.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.12.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.12.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.12.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.12.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.12.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.12.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.12.d
 	}
 	picture = PARLIAMENT_eventPicture
@@ -1073,11 +1073,11 @@ country_event = {
 		desc = dc_conf.20.d_central
 	}
 	desc = {
-		trigger = { FROM = { dc_conf_loose = yes } NOT = { FROM = { dc_conf_overcentral = yes } } }
+		trigger = { FROM = { dc_conf_loose = yes } NOT = { AND = { FROM = { dc_conf_overcentral = yes } } } }
 		desc = dc_conf.20.d_loose
 	}
 	desc = {
-		trigger = { NOT = { FROM = { dc_conf_overcentral = yes } } NOT = { FROM = { dc_conf_loose = yes } } }
+		trigger = { NOT = { AND = { FROM = { dc_conf_overcentral = yes } } } NOT = { AND = { FROM = { dc_conf_loose = yes } } } }
 		desc = dc_conf.20.d
 	}
 	picture = DIPLOMACY_SIGNING_eventPicture
@@ -1155,47 +1155,47 @@ country_event = {
 		desc = dc_conf.22.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.22.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.22.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.22.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.22.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.22.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.22.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.22.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.22.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.22.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.22.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.22.d
 	}
 	picture = CONSTITUTION_eventPicture
@@ -1242,47 +1242,47 @@ country_event = {
 		desc = dc_conf.23.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.23.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.23.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.23.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.23.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.23.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.23.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.23.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.23.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.23.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.23.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.23.d
 	}
 	picture = FAILED_REVOLUTION_eventPicture
@@ -1324,47 +1324,47 @@ country_event = {
 		desc = dc_conf.25.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.25.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.25.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.25.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.25.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.25.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.25.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.25.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.25.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.25.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.25.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.25.d
 	}
 	picture = CIVIL_WAR_eventPicture
@@ -1548,47 +1548,47 @@ country_event = {
 		desc = dc_conf.40.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.40.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.40.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.40.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.40.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.40.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.40.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.40.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.40.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.40.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.40.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.40.d
 	}
 	picture = CIVIL_WAR_eventPicture
@@ -1685,47 +1685,47 @@ country_event = {
 		desc = dc_conf.50.d_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_canadian_territory = yes NOT = { dc_conf_hist_american_territory = yes } }
+		trigger = { dc_conf_hist_canadian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } }
 		desc = dc_conf.50.d_canadian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } }
+		trigger = { dc_conf_hist_gran_colombian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } }
 		desc = dc_conf.50.d_gran_colombian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } }
+		trigger = { dc_conf_hist_peruvian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } }
 		desc = dc_conf.50.d_peruvian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } }
+		trigger = { dc_conf_hist_brazilian_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } }
 		desc = dc_conf.50.d_brazilian_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_central_american_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } }
+		trigger = { dc_conf_hist_central_american_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } }
 		desc = dc_conf.50.d_central_american_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_australia_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } }
+		trigger = { dc_conf_hist_australia_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } }
 		desc = dc_conf.50.d_australia_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } }
+		trigger = { dc_conf_hist_caribbean_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } }
 		desc = dc_conf.50.d_caribbean_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_mexican_territory = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } }
+		trigger = { dc_conf_hist_mexican_territory = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } }
 		desc = dc_conf.50.d_mexican_territory
 	}
 	desc = {
-		trigger = { dc_conf_hist_southern = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } }
+		trigger = { dc_conf_hist_southern = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } }
 		desc = dc_conf.50.d_southern
 	}
 	desc = {
-		trigger = { dc_conf_hist_plata = yes NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } }
+		trigger = { dc_conf_hist_plata = yes NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } }
 		desc = dc_conf.50.d_plata
 	}
 	desc = {
-		trigger = { NOT = { dc_conf_hist_american_territory = yes } NOT = { dc_conf_hist_canadian_territory = yes } NOT = { dc_conf_hist_gran_colombian_territory = yes } NOT = { dc_conf_hist_peruvian_territory = yes } NOT = { dc_conf_hist_brazilian_territory = yes } NOT = { dc_conf_hist_central_american_territory = yes } NOT = { dc_conf_hist_australia_territory = yes } NOT = { dc_conf_hist_caribbean_territory = yes } NOT = { dc_conf_hist_mexican_territory = yes } NOT = { dc_conf_hist_southern = yes } NOT = { dc_conf_hist_plata = yes } }
+		trigger = { NOT = { AND = { dc_conf_hist_american_territory = yes } } NOT = { AND = { dc_conf_hist_canadian_territory = yes } } NOT = { AND = { dc_conf_hist_gran_colombian_territory = yes } } NOT = { AND = { dc_conf_hist_peruvian_territory = yes } } NOT = { AND = { dc_conf_hist_brazilian_territory = yes } } NOT = { AND = { dc_conf_hist_central_american_territory = yes } } NOT = { AND = { dc_conf_hist_australia_territory = yes } } NOT = { AND = { dc_conf_hist_caribbean_territory = yes } } NOT = { AND = { dc_conf_hist_mexican_territory = yes } } NOT = { AND = { dc_conf_hist_southern = yes } } NOT = { AND = { dc_conf_hist_plata = yes } } }
 		desc = dc_conf.50.d
 	}
 	picture = CIVIL_WAR_eventPicture
