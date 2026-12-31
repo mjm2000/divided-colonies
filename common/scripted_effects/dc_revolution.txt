@@ -143,6 +143,17 @@ dc_rev_arm = {
 }
 # ROOT, a colony, takes up arms first
 dc_rev_declare = {
+	# the game can bring sister colonies into the war at once, as our allies: remember who they are
+	every_country = {
+		limit = { has_country_flag = dc_rev_kin }
+		clr_country_flag = dc_rev_kin
+	}
+	overlord = {
+		every_subject_country = {
+			limit = { is_colonial_nation = yes NOT = { tag = ROOT } }
+			set_country_flag = dc_rev_kin
+		}
+	}
 	dc_rev_arm = yes
 	dc_rev_mark_busy = yes
 	set_country_flag = dc_rev_leader

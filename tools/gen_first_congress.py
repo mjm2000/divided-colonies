@@ -183,9 +183,12 @@ dc_first_congress = {
 	NOT = { has_global_flag = dc_conf_american_territory_active }
 	any_subject_country = { is_subject_of_type = dc_confederated_state }
 }
-# a colony in arms that would send delegates
+# a colony in arms that would send delegates; kin: the game brought it into the war as an ally
 dc_first_delegates = {
-	has_country_flag = dc_rev_rebel
+	OR = {
+		has_country_flag = dc_rev_rebel
+		has_country_flag = dc_rev_kin
+	}
 	is_subject = no
 	is_at_war = yes
 	capital_scope = { province_group = american_territory }
@@ -289,6 +292,7 @@ dc_first_take_war = {
 	every_country = {
 		limit = { has_country_flag = dc_first_delegate }
 		clr_country_flag = dc_first_delegate
+		clr_country_flag = dc_rev_kin
 		clr_country_flag = dc_rev_rebel
 		clr_country_flag = dc_rev_leader
 		set_country_flag = dc_rev_nation

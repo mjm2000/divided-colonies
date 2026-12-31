@@ -67,6 +67,7 @@ dc_first_take_war = {
 	every_country = {
 		limit = { has_country_flag = dc_first_delegate }
 		clr_country_flag = dc_first_delegate
+		clr_country_flag = dc_rev_kin
 		clr_country_flag = dc_rev_rebel
 		clr_country_flag = dc_rev_leader
 		set_country_flag = dc_rev_nation

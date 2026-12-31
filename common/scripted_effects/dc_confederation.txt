@@ -3959,6 +3959,27 @@ dc_conf_integrate = {
 	hidden_effect = { log = "DCF is integrated into the union" }
 	overlord = { inherit = PREV }
 }
+# every state that ratified becomes part of the union at once (ROOT: the central
+# country). A player's state is not annexed under them: they are asked first
+# and lead the union from then on
+dc_conf_unite = {
+	every_subject_country = {
+		limit = {
+			is_subject_of_type = dc_confederated_state
+			has_country_flag = dc_conf_ratified
+			ai = no
+		}
+		country_event = { id = dc_conf.26 }
+	}
+	every_subject_country = {
+		limit = {
+			is_subject_of_type = dc_confederated_state
+			has_country_flag = dc_conf_ratified
+			ai = yes
+		}
+		dc_conf_integrate = yes
+	}
+}
 # the end of it all (ROOT: the central country); result = done or collapsed
 dc_conf_end = {
 	if = {

@@ -690,6 +690,27 @@ dc_conf_integrate = {{
 	hidden_effect = {{ log = "DCF [Root.GetName] is integrated into the union" }}
 	overlord = {{ inherit = PREV }}
 }}
+# every state that ratified becomes part of the union at once (ROOT: the central
+# country). A player's state is not annexed under them: they are asked first
+# and lead the union from then on
+dc_conf_unite = {{
+	every_subject_country = {{
+		limit = {{
+			is_subject_of_type = {SUBJECT}
+			has_country_flag = dc_conf_ratified
+			ai = no
+		}}
+		country_event = {{ id = {NS}.26 }}
+	}}
+	every_subject_country = {{
+		limit = {{
+			is_subject_of_type = {SUBJECT}
+			has_country_flag = dc_conf_ratified
+			ai = yes
+		}}
+		dc_conf_integrate = yes
+	}}
+}}
 # the end of it all (ROOT: the central country); result = done or collapsed
 dc_conf_end = {{
 {ends}	clr_country_flag = dc_conf_central
@@ -1276,18 +1297,12 @@ remove_country_modifier = dc_conf_articles
 dc_conf_apply_constitution = yes
 dc_conf_take_name = yes
 dc_nat_begin = yes
-if = {{
-	limit = {{ has_country_flag = dc_conf_struct_unitary }}
-	every_subject_country = {{
-		limit = {{ is_subject_of_type = {SUBJECT} }}
-		dc_conf_integrate = yes
-	}}
-}}
+dc_conf_unite = yes
 """
     E.append(event(22, None, flavoured(22, "union"), option(f"{NS}.22.a", unite + "add_prestige = 20\nchange_variable = { which = dc_unity value = 10 }\n", ""),
                    picture="CONSTITUTION_eventPicture"))
     L((f"{NS}.22.t", "The Constitution is Ratified"))
-    loc += flavour_loc(22, "union", outro="\\n\\nThe states that refused it are no longer part of the union. Under a federal constitution the others will join the national government one by one; under a unitary one, at once.")
+    loc += flavour_loc(22, "union", outro="\\n\\nThe states that refused it are no longer part of the union. The others give up their seats in the old congress: from today they are one country. Their lands come in as territories: make them states to govern them in full.")
     L((f"{NS}.22.a", "A more perfect union."))
 
     E.append(event(23, None, flavoured(23, "failure"), option(f"{NS}.23.a", """subtract_variable = { which = dc_unity value = 15 }
@@ -1319,6 +1334,26 @@ set_country_flag = dc_conf_stage_confederation
     loc += flavour_loc(25, "crisis", intro="Too many states have refused the constitution, and they will not stay in a union that would rule them from the capital. ", outro="\\n\\nThe states that ratified will unite under the constitution; the others are gone.")
     L((f"{NS}.25.a", "Then we will unite without them."))
 
+    # 26: a player's state joins the union and the player goes with it (ROOT: the state)
+    E.append(event(26, None, f"{NS}.26.d", f"""immediate = {{
+	hidden_effect = {{ overlord = {{ save_event_target_as = dc_conf_home }} }}
+}}
+option = {{
+	name = {NS}.26.a
+	hidden_effect = {{
+		event_target:dc_conf_home = {{ country_event = {{ id = {NS}.27 days = 1 }} }}
+		log = "DCF the player's state joins the union"
+	}}
+	# last: switch_tag moves ROOT with the player
+	switch_tag = event_target:dc_conf_home
+}}
+""", picture="CONSTITUTION_eventPicture", extra=f"\ttrigger = {{\n\t\tis_subject_of_type = {SUBJECT}\n\t\toverlord = {{ has_country_flag = dc_conf_stage_union }}\n\t}}\n"))
+    L((f"{NS}.26.t", "Our State Joins the Union"))
+    L((f"{NS}.26.d", "The constitution is in force, and our state is part of one country with all the others. Our delegates take their seats in the national legislature, and what was decided here will now be decided there, with us."))
+    L((f"{NS}.26.a", "We are one nation now."))
+    # 27: (hidden) the day after, that state comes in like the rest
+    E.append(event(27, None, "", f"immediate = {{ dc_conf_unite = yes }}\noption = {{ name = {NS}.27.a }}\n", hidden=True))
+
     # 30: yearly, for the central country
     E.append(event(30, None, "", f"""trigger = {{ has_country_flag = dc_conf_central }}
 immediate = {{
@@ -1348,17 +1383,8 @@ immediate = {{
 	}}
 	else_if = {{
 		limit = {{ has_country_flag = dc_conf_stage_union }}
-		# a federal union takes in one state a year while it holds together
-		if = {{
-			limit = {{ check_variable = {{ which = dc_unity value = 40 }} }}
-			random_subject_country = {{
-				limit = {{
-					is_subject_of_type = {SUBJECT}
-					has_country_flag = dc_conf_ratified
-				}}
-				dc_conf_integrate = yes
-			}}
-		}}
+		# the states came in with the constitution; this is for any still outside
+		dc_conf_unite = yes
 		if = {{
 			limit = {{ dc_conf_loose = yes }}
 			subtract_variable = {{ which = dc_unity value = 2 }}

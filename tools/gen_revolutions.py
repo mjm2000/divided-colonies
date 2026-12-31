@@ -251,7 +251,18 @@ add_treasury = 150
 add_yearly_manpower = 2
 capital_scope = { build_to_forcelimit = { infantry = 0.7 cavalry = 0.1 artillery = 0.2 } }
 """))
-    o.append("# ROOT, a colony, takes up arms first\n" + scope("dc_rev_declare", """dc_rev_arm = yes
+    o.append("# ROOT, a colony, takes up arms first\n" + scope("dc_rev_declare", """# the game can bring sister colonies into the war at once, as our allies: remember who they are
+every_country = {
+	limit = { has_country_flag = dc_rev_kin }
+	clr_country_flag = dc_rev_kin
+}
+overlord = {
+	every_subject_country = {
+		limit = { is_colonial_nation = yes NOT = { tag = ROOT } }
+		set_country_flag = dc_rev_kin
+	}
+}
+dc_rev_arm = yes
 dc_rev_mark_busy = yes
 set_country_flag = dc_rev_leader
 add_liberty_desire = 100
@@ -664,6 +675,17 @@ def events():
         "\ttrigger = {\n\t\tai = no\n\t\tNOT = { has_global_flag = dc_rev_asked }\n\t}\n\tmean_time_to_happen = { days = 1 }\n"))
     # ---- 21-24: the appeal
     a(hidden(21, "the first rebel calls on the other colonies and on its mother country's enemies", """colonial_parent = {
+	# already in the war on our side: nobody needs to ask them, but they are rebels like the others
+	every_country = {
+		limit = {
+			has_country_flag = dc_rev_kin
+			NOT = { has_country_flag = dc_rev_rebel }
+			is_subject = no
+			war_with = PREV
+		}
+		dc_rev_arm = yes
+		hidden_effect = { log = "DCR a colony was in the war from the first day" }
+	}
 	every_subject_country = {
 		limit = { is_colonial_nation = yes }
 		country_event = { id = dc_rev.22 }
@@ -684,9 +706,9 @@ def events():
                      (0.5, "overlord = { NOT = { culture_group = ROOT } } NOT = { liberty_desire = 60 }"),
                      (2, "liberty_desire = 50"), (0.3, "NOT = { liberty_desire = 25 }"), (1.7, "check_variable = { which = dc_griev value = 50 }"),
                      (0.5, "capital_scope = { province_group = caribbean_territory }"), (0.6, "capital_scope = { province_group = peruvian_territory }"), (0.7, "NOT = { religion = FROM }")]))
-         + opt(22, "b", "We wish them well, no more.", "FROM = { white_peace = ROOT }\n" + grow(8, 12) + log("a colony stays out"), ai(25, [(0.02, RAIL13)]))
+         + opt(22, "b", "We wish them well, no more.", "FROM = { white_peace = ROOT }\n" + grow(8, 12) + log("a colony stays out"), ai(25, [(0, RAIL13)]))
          + opt(22, "c", "We stand with the mother country.", grow(-20, -20) + "add_country_modifier = { name = dc_rev_loyalist duration = 5475 }\noverlord = { add_yearly_manpower = 0.25 }\n" + log("a colony stays loyal"),
-               ai(25, [(0.02, RAIL13), (2, "NOT = { culture_group = FROM }"), (1.5, "NOT = { dc_rev_same_region = yes }"), (0.2, "liberty_desire = 60")])),
+               ai(25, [(0, RAIL13), (2, "NOT = { culture_group = FROM }"), (1.5, "NOT = { dc_rev_same_region = yes }"), (0.2, "liberty_desire = 60")])),
          "GENERALS_DISCUSSING_eventPicture", trig("dc_rev_colony = yes FROM = { has_country_flag = dc_rev_leader is_at_war = yes }")))
     a(ev(23, "Revolution in [From.GetName]", "[From.GetName] has declared itself free of our rule. Its assembly has raised an army, and its agents ride to our other colonies to ask them to do the same. An ocean lies between us and the rebels: every regiment, every barrel of powder must cross it.",
          opt(23, "a", "Put down this rebellion.", "add_yearly_manpower = 0.5\n", ai(80, []))

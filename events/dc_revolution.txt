@@ -1146,6 +1146,17 @@ country_event = {
 	trigger = { has_country_flag = dc_rev_leader is_at_war = yes }
 	immediate = {
 		colonial_parent = {
+			# already in the war on our side: nobody needs to ask them, but they are rebels like the others
+			every_country = {
+				limit = {
+					has_country_flag = dc_rev_kin
+					NOT = { has_country_flag = dc_rev_rebel }
+					is_subject = no
+					war_with = PREV
+				}
+				dc_rev_arm = yes
+				hidden_effect = { log = "DCR a colony was in the war from the first day" }
+			}
 			every_subject_country = {
 				limit = { is_colonial_nation = yes }
 				country_event = { id = dc_rev.22 }
@@ -1214,7 +1225,7 @@ country_event = {
 		hidden_effect = { log = "DCR a colony stays out" }
 		ai_chance = {
 			factor = 25
-			modifier = { factor = 0.02 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
+			modifier = { factor = 0 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
 		}
 	}
 	option = {
@@ -1226,7 +1237,7 @@ country_event = {
 		hidden_effect = { log = "DCR a colony stays loyal" }
 		ai_chance = {
 			factor = 25
-			modifier = { factor = 0.02 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
+			modifier = { factor = 0 has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } dc_rail_thirteen = yes }
 			modifier = { factor = 2 NOT = { culture_group = FROM } }
 			modifier = { factor = 1.5 NOT = { dc_rev_same_region = yes } }
 			modifier = { factor = 0.2 liberty_desire = 60 }
