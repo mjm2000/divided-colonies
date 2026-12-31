@@ -8,8 +8,9 @@ dc_first_seat = {
 	set_country_flag = changed_from_colonial_nation
 	override_country_name = dc_conf_congress_american_territory
 	dc_conf_setup_american_territory = yes
-	every_subject_country = {
-		limit = { is_subject_of_type = dc_confederated_state }
+	every_country = {
+		limit = { dc_first_state = yes is_subject = no }
+		ROOT = { create_subject = { subject_type = dc_confederated_state subject = PREV } }
 		set_country_flag = dc_conf_member
 		add_country_modifier = { name = dc_conf_member_state duration = -1 }
 		add_country_modifier = { name = dc_first_common_cause duration = -1 }

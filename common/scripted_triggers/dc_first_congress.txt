@@ -7,7 +7,11 @@ dc_first_congress = {
 	NOT = { has_country_flag = dc_first_done }
 	NOT = { has_country_flag = dc_conf_central }
 	NOT = { has_global_flag = dc_conf_american_territory_active }
-	any_subject_country = { is_subject_of_type = dc_confederated_state }
+	any_country = { dc_first_state = yes is_subject = no }
+}
+# the thirteen of the history files
+dc_first_state = {
+	OR = { tag = ENW tag = EMS tag = ERH tag = ECO tag = ENY tag = EJE tag = EPE tag = EDE tag = EMA tag = EVI tag = ENO tag = ESO tag = EGE }
 }
 # a colony in arms that would send delegates; kin: the game brought it into the war as an ally
 dc_first_delegates = {

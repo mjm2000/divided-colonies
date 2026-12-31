@@ -1,5 +1,4 @@
 events/000_dc_first_congress.txt
-history/diplomacy/dc_first_congress.txt
 history/wars/AmericanWarOfIndependence.txt
 common/bookmarks/american_war_of_independence.txt
 common/on_actions/dc_first_congress_on_actions.txt

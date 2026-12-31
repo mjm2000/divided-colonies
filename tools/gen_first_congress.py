@@ -3,7 +3,8 @@
 
 In the game's own history the USA owns all thirteen colonies from the day of the Declaration. Here
 each colony is a nation of its own and a state (dc_confederated_state, a kind of vassal) of the
-Congress, which is the USA, sits in Philadelphia and is at war with Great Britain. On 4 March 1789,
+Congress, which is the USA, sits in Philadelphia and is at war with Great Britain. (In history/ the
+states are independent; they join the Congress on the first day of the game, dc_first.1.) On 4 March 1789,
 when the Constitution comes into force, the states go into the USA: starts from then on, and all
 those before 1776, are the same as without this file.
 
@@ -152,12 +153,13 @@ def main():
     n = sum(province(i, tag) for tag, c in COLONIES.items() for i in c[5])
     m = sum(country(tag, *c[:5]) for tag, c in COLONIES.items())
     country(*PRESIDENT)
-    states = "".join(f"\n{MARK if not k else ''}\ndependency = {{\n\tsubject_type = \"dc_confederated_state\"\n\tfirst = USA\n\tsecond = {tag}\n"
-                     f"\tstart_date = {START}\n\tend_date = {UNION}\n}}\n" for k, tag in enumerate(COLONIES))
+    # The states are independent in history/ and become subjects on the first day (dc_first_seat). A subject in a colonial
+    # region in history/diplomacy counts as a colony: when the start date is moved on the start screen the game gives
+    # its land back to Britain, or crashes
+    states = " ".join(f"tag = {tag}" for tag in COLONIES)
     # no [This.GetName] in a scripted effect: a [ there is the game's syntax for parameters, and it crashes while loading
     files = {
         "events/000_dc_first_congress.txt": reintegration(),
-        "history/diplomacy/dc_first_congress.txt": HEAD + states,
         "history/wars/AmericanWarOfIndependence.txt": war(),
         "common/bookmarks/american_war_of_independence.txt": HEAD + "bookmark =\n{\n\tname = \"USA_NAME\"\n\tdesc = \"USA_DESC\"\n\tdate = " + START
             + "\n\n\tcountry = USA\n\tcountry = GBR\n\tcountry = FRA\n\tcountry = EVI\n\tcountry = EMS\n\tcountry = EPE\n}\n",
@@ -180,7 +182,11 @@ dc_first_congress = {
 	NOT = { has_country_flag = dc_first_done }
 	NOT = { has_country_flag = dc_conf_central }
 	NOT = { has_global_flag = dc_conf_american_territory_active }
-	any_subject_country = { is_subject_of_type = dc_confederated_state }
+	any_country = { dc_first_state = yes is_subject = no }
+}
+# the thirteen of the history files
+dc_first_state = {
+	OR = { %(states)s }
 }
 # a colony in arms that would send delegates; kin: the game brought it into the war as an ally
 dc_first_delegates = {
@@ -222,7 +228,7 @@ dc_first_can_meet = {
 		dc_first_philadelphia = yes
 	}
 }
-""" % {"SEAT": SEAT},
+""" % {"SEAT": SEAT, "states": states},
         "common/scripted_effects/dc_first_congress.txt": HEAD + """# the USA of the history files becomes a congress of gen_confederations.py, the colonies its states
 dc_first_seat = {
 	set_country_flag = dc_first_done
@@ -232,8 +238,9 @@ dc_first_seat = {
 	set_country_flag = changed_from_colonial_nation
 	override_country_name = dc_conf_congress_american_territory
 	dc_conf_setup_american_territory = yes
-	every_subject_country = {
-		limit = { is_subject_of_type = dc_confederated_state }
+	every_country = {
+		limit = { dc_first_state = yes is_subject = no }
+		ROOT = { create_subject = { subject_type = dc_confederated_state subject = PREV } }
 		set_country_flag = dc_conf_member
 		add_country_modifier = { name = dc_conf_member_state duration = -1 }
 		add_country_modifier = { name = dc_first_common_cause duration = -1 }
