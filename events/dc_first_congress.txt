@@ -39,3 +39,92 @@ country_event = {
 	}
 	option = { name = dc_rail.54.a }
 }
+
+# May 1775: the congress meets while the colonies fight
+country_event = {
+	id = dc_first.3
+	title = dc_first.6.t
+	desc = dc_first.6.d
+	picture = BIG_BOOK_eventPicture
+	hidden = yes
+	trigger = { dc_first_can_meet = yes }
+	mean_time_to_happen = { days = 1 }
+	immediate = { dc_first_meet = yes }
+	option = { name = dc_first.6.a }
+}
+
+country_event = {
+	id = dc_first.4
+	title = dc_first.6.t
+	desc = dc_first.6.d
+	picture = BIG_BOOK_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { dc_first_take_war = yes }
+	option = { name = dc_first.6.a }
+}
+
+# its war is over: free, or beaten? (dc_rev.28 asks the same of a colony)
+country_event = {
+	id = dc_first.5
+	title = dc_first.6.t
+	desc = dc_first.6.d
+	picture = BIG_BOOK_eventPicture
+	hidden = yes
+	trigger = {
+		has_country_flag = dc_first_war
+		has_country_flag = dc_rev_rebel
+		had_country_flag = { flag = dc_rev_rebel days = 60 }
+		OR = {
+			is_subject = yes
+			NOT = { war_with = event_target:dc_first_crown }
+		}
+	}
+	mean_time_to_happen = { days = 15 }
+	immediate = {
+		clr_country_flag = dc_first_war
+		if = {
+			limit = { is_subject = yes }
+			dc_rev_beaten = yes
+			hidden_effect = { log = "DCI the Congress is beaten" }
+		}
+		else = {
+			clr_country_flag = dc_rev_leader
+			dc_rev_free = yes
+			country_event = { id = dc_rev.30 }
+			hidden_effect = { log = "DCI the Congress is free" }
+		}
+	}
+	option = { name = dc_first.6.a }
+}
+
+# a player among the states
+country_event = {
+	id = dc_first.6
+	title = dc_first.6.t
+	desc = dc_first.6.d
+	picture = BIG_BOOK_eventPicture
+	trigger = {
+		ai = no
+		has_country_flag = dc_conf_member
+		NOT = { has_country_flag = dc_first_asked }
+		overlord = { has_country_flag = dc_first_war has_country_flag = dc_first_done }
+	}
+	mean_time_to_happen = { days = 1 }
+	immediate = {
+		hidden_effect = {
+			set_country_flag = dc_first_asked
+			overlord = { save_event_target_as = dc_first_seat_of }
+		}
+	}
+	option = {
+		name = dc_first.6.a
+		hidden_effect = { log = "DCI the player leads the Congress" }
+		switch_tag = event_target:dc_first_seat_of
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = dc_first.6.b
+		ai_chance = { factor = 0 }
+	}
+}

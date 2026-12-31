@@ -9,3 +9,40 @@ dc_first_congress = {
 	NOT = { has_global_flag = dc_conf_american_territory_active }
 	any_subject_country = { is_subject_of_type = dc_confederated_state }
 }
+# a colony in arms that would send delegates
+dc_first_delegates = {
+	has_country_flag = dc_rev_rebel
+	is_subject = no
+	is_at_war = yes
+	capital_scope = { province_group = american_territory }
+}
+dc_first_philadelphia = {
+	956 = {
+		is_city = yes
+		owner = {
+			dc_first_delegates = yes
+			num_of_cities = 2
+			controls = 956
+		}
+	}
+}
+# the rebels of Lexington can call their congress (scope: the first of them)
+dc_first_can_meet = {
+	has_global_flag = dc_rail_war
+	has_country_flag = dc_rev_leader
+	had_country_flag = { flag = dc_rev_leader days = 14 }
+	dc_first_delegates = yes
+	dc_conf_fam_en = yes
+	NOT = { exists = USA }
+	NOT = { has_global_flag = dc_conf_american_territory_active }
+	NOT = { has_global_flag = dc_conf_american_territory_done }
+	colonial_parent = { war_with = ROOT }
+	any_country = {
+		NOT = { tag = ROOT }
+		dc_first_delegates = yes
+	}
+	OR = {
+		num_of_cities = 2
+		dc_first_philadelphia = yes
+	}
+}

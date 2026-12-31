@@ -718,7 +718,7 @@ def events():
         # a state of a congress is a subject too, but not a colony again
         when("is_subject = yes NOT = { has_country_flag = dc_conf_member }", "dc_rev_beaten = yes\n" + send(31) + log("a rebel is beaten"))
         + scope("else", "dc_rev_free = yes\n" + send(30) + log("a rebel is free")),
-        "\ttrigger = {\n\t\thas_country_flag = dc_rev_rebel\n\t\thad_country_flag = { flag = dc_rev_rebel days = 60 }\n\t\tOR = {\n\t\t\tis_subject = yes\n\t\t\tNOT = { colonial_parent = { war_with = ROOT } }\n\t\t}\n\t}\n\tmean_time_to_happen = { days = 15 }\n"))
+        "\ttrigger = {\n\t\thas_country_flag = dc_rev_rebel\n\t\thad_country_flag = { flag = dc_rev_rebel days = 60 }\n\t\tNOT = { has_country_flag = dc_first_war }\n\t\tOR = {\n\t\t\tis_subject = yes\n\t\t\tNOT = { colonial_parent = { war_with = ROOT } }\n\t\t}\n\t}\n\tmean_time_to_happen = { days = 15 }\n"))
     # a colony that rose on its own, without our crisis, is part of this too
     a(hidden(29, "a colony that declared its own independence war leads a revolution as well",
         "dc_rev_arm = yes\ndc_rev_mark_busy = yes\nset_country_flag = dc_rev_leader\ncolonial_parent = {\n\tset_variable = { which = dc_rev_years value = 0 }\n}\n" + send(21, 5) + log("a revolution without a crisis"),

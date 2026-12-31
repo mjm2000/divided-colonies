@@ -1179,6 +1179,7 @@ country_event = {
 			add_country_modifier = { name = dc_rail_resolve duration = 3650 }
 		}
 		dc_rev_declare = yes
+		country_event = { id = dc_first.3 days = 15 }
 		hidden_effect = { log = "DCX Lexington and Concord" }
 		ai_chance = {
 			factor = 98
@@ -1232,7 +1233,7 @@ country_event = {
 		add_prestige = 20
 		add_stability = 1
 		every_country = {
-			limit = { dc_rail_rebel = yes }
+			limit = { OR = { dc_rail_rebel = yes AND = { has_country_flag = dc_conf_member is_at_war = yes overlord = { dc_rail_rebel = yes } } } }
 			add_country_modifier = { name = dc_rail_declared duration = 3650 }
 			add_yearly_manpower = 0.5
 		}

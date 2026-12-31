@@ -1413,6 +1413,7 @@ country_event = {
 	trigger = {
 		has_country_flag = dc_rev_rebel
 		had_country_flag = { flag = dc_rev_rebel days = 60 }
+		NOT = { has_country_flag = dc_first_war }
 		OR = {
 			is_subject = yes
 			NOT = { colonial_parent = { war_with = ROOT } }
