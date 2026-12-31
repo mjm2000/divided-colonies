@@ -1,13 +1,12 @@
 government = republic
 technology_group = western
-primary_culture = american
+primary_culture = yankee
 religion = protestant
 capital = 958
 
 # The Continental Congress (tools/gen_first_congress.py)
 1776.7.4 = {
 	capital = 965
-	add_accepted_culture = american
 	monarch = {
 		name = "Nathaniel Woodhull"
 		adm = 2
@@ -15,3 +14,6 @@ capital = 958
 		mil = 3
 	}
 }
+
+# Yankees and Dixie (tools/gen_minutemen.py)
+1776.7.4 = { unit_type = dc_american }

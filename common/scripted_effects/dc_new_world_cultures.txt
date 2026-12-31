@@ -324,8 +324,7 @@ dc_set_new_world_culture = {
 	}
 	if = {
 		limit = { colonial_region = colonial_delaware }
-		if = { limit = { OR = { culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole culture = yankee } } change_culture = american owner = { if = { limit = { NOT = { primary_culture = american } NOT = { accepted_culture = american } } add_accepted_culture = american } } }
-		else_if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
+		if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
 		else_if = { limit = { OR = { culture = amerikanuak culture = andalucian culture = aragonese culture = basque culture = californio culture = caribeno culture = castillian culture = catalan culture = centroamericano culture = chileno culture = criollo culture = galician culture = granadan culture = leonese culture = mexican culture = nou_catala culture = nuevomexicano culture = peruano culture = platinean culture = spanish_american culture = spanish_mestizo culture = tejano } } change_culture = chicano owner = { if = { limit = { NOT = { primary_culture = chicano } NOT = { accepted_culture = chicano } } add_accepted_culture = chicano } } }
 		else_if = { limit = { OR = { culture = austrian culture = baltic_german culture = bavarian culture = colonial_german culture = franconian culture = gothic_ger culture = hannoverian culture = hessian culture = lower_saxon culture = pommeranian culture = prussian culture = saxon culture = swabian culture = swiss culture = teuto_brazilian } } change_culture = deitsch owner = { if = { limit = { NOT = { primary_culture = deitsch } NOT = { accepted_culture = deitsch } } add_accepted_culture = deitsch } } }
 		else_if = { limit = { OR = { culture = korean culture = korean_new } } change_culture = gyopo owner = { if = { limit = { NOT = { primary_culture = gyopo } NOT = { accepted_culture = gyopo } } add_accepted_culture = gyopo } } }
@@ -352,6 +351,7 @@ dc_set_new_world_culture = {
 		else_if = { limit = { OR = { culture = finnish culture = ingrian culture = karelian culture = sapmi } } change_culture = uusisuomi owner = { if = { limit = { NOT = { primary_culture = uusisuomi } NOT = { accepted_culture = uusisuomi } } add_accepted_culture = uusisuomi } } }
 		else_if = { limit = { OR = { culture = icelandic culture = norse culture = norwegian } } change_culture = vinlander owner = { if = { limit = { NOT = { primary_culture = vinlander } NOT = { accepted_culture = vinlander } } add_accepted_culture = vinlander } } }
 		else_if = { limit = { OR = { culture = welsh } } change_culture = wladfan owner = { if = { limit = { NOT = { primary_culture = wladfan } NOT = { accepted_culture = wladfan } } add_accepted_culture = wladfan } } }
+		else_if = { limit = { OR = { culture = american culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole } } change_culture = yankee owner = { if = { limit = { NOT = { primary_culture = yankee } NOT = { accepted_culture = yankee } } add_accepted_culture = yankee } } }
 	}
 	if = {
 		limit = { colonial_region = colonial_espirito_santo }
@@ -681,8 +681,7 @@ dc_set_new_world_culture = {
 	}
 	if = {
 		limit = { colonial_region = colonial_jersey }
-		if = { limit = { OR = { culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole culture = yankee } } change_culture = american owner = { if = { limit = { NOT = { primary_culture = american } NOT = { accepted_culture = american } } add_accepted_culture = american } } }
-		else_if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
+		if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
 		else_if = { limit = { OR = { culture = amerikanuak culture = andalucian culture = aragonese culture = basque culture = californio culture = caribeno culture = castillian culture = catalan culture = centroamericano culture = chileno culture = criollo culture = galician culture = granadan culture = leonese culture = mexican culture = nou_catala culture = nuevomexicano culture = peruano culture = platinean culture = spanish_american culture = spanish_mestizo culture = tejano } } change_culture = chicano owner = { if = { limit = { NOT = { primary_culture = chicano } NOT = { accepted_culture = chicano } } add_accepted_culture = chicano } } }
 		else_if = { limit = { OR = { culture = austrian culture = baltic_german culture = bavarian culture = colonial_german culture = franconian culture = gothic_ger culture = hannoverian culture = hessian culture = lower_saxon culture = pommeranian culture = prussian culture = saxon culture = swabian culture = swiss culture = teuto_brazilian } } change_culture = deitsch owner = { if = { limit = { NOT = { primary_culture = deitsch } NOT = { accepted_culture = deitsch } } add_accepted_culture = deitsch } } }
 		else_if = { limit = { OR = { culture = korean culture = korean_new } } change_culture = gyopo owner = { if = { limit = { NOT = { primary_culture = gyopo } NOT = { accepted_culture = gyopo } } add_accepted_culture = gyopo } } }
@@ -709,6 +708,7 @@ dc_set_new_world_culture = {
 		else_if = { limit = { OR = { culture = finnish culture = ingrian culture = karelian culture = sapmi } } change_culture = uusisuomi owner = { if = { limit = { NOT = { primary_culture = uusisuomi } NOT = { accepted_culture = uusisuomi } } add_accepted_culture = uusisuomi } } }
 		else_if = { limit = { OR = { culture = icelandic culture = norse culture = norwegian } } change_culture = vinlander owner = { if = { limit = { NOT = { primary_culture = vinlander } NOT = { accepted_culture = vinlander } } add_accepted_culture = vinlander } } }
 		else_if = { limit = { OR = { culture = welsh } } change_culture = wladfan owner = { if = { limit = { NOT = { primary_culture = wladfan } NOT = { accepted_culture = wladfan } } add_accepted_culture = wladfan } } }
+		else_if = { limit = { OR = { culture = american culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole } } change_culture = yankee owner = { if = { limit = { NOT = { primary_culture = yankee } NOT = { accepted_culture = yankee } } add_accepted_culture = yankee } } }
 	}
 	if = {
 		limit = { colonial_region = colonial_la_plata }
@@ -1313,8 +1313,7 @@ dc_set_new_world_culture = {
 	}
 	if = {
 		limit = { colonial_region = colonial_newyork }
-		if = { limit = { OR = { culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole culture = yankee } } change_culture = american owner = { if = { limit = { NOT = { primary_culture = american } NOT = { accepted_culture = american } } add_accepted_culture = american } } }
-		else_if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
+		if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
 		else_if = { limit = { OR = { culture = amerikanuak culture = andalucian culture = aragonese culture = basque culture = californio culture = caribeno culture = castillian culture = catalan culture = centroamericano culture = chileno culture = criollo culture = galician culture = granadan culture = leonese culture = mexican culture = nou_catala culture = nuevomexicano culture = peruano culture = platinean culture = spanish_american culture = spanish_mestizo culture = tejano } } change_culture = chicano owner = { if = { limit = { NOT = { primary_culture = chicano } NOT = { accepted_culture = chicano } } add_accepted_culture = chicano } } }
 		else_if = { limit = { OR = { culture = austrian culture = baltic_german culture = bavarian culture = colonial_german culture = franconian culture = gothic_ger culture = hannoverian culture = hessian culture = lower_saxon culture = pommeranian culture = prussian culture = saxon culture = swabian culture = swiss culture = teuto_brazilian } } change_culture = deitsch owner = { if = { limit = { NOT = { primary_culture = deitsch } NOT = { accepted_culture = deitsch } } add_accepted_culture = deitsch } } }
 		else_if = { limit = { OR = { culture = korean culture = korean_new } } change_culture = gyopo owner = { if = { limit = { NOT = { primary_culture = gyopo } NOT = { accepted_culture = gyopo } } add_accepted_culture = gyopo } } }
@@ -1341,6 +1340,7 @@ dc_set_new_world_culture = {
 		else_if = { limit = { OR = { culture = finnish culture = ingrian culture = karelian culture = sapmi } } change_culture = uusisuomi owner = { if = { limit = { NOT = { primary_culture = uusisuomi } NOT = { accepted_culture = uusisuomi } } add_accepted_culture = uusisuomi } } }
 		else_if = { limit = { OR = { culture = icelandic culture = norse culture = norwegian } } change_culture = vinlander owner = { if = { limit = { NOT = { primary_culture = vinlander } NOT = { accepted_culture = vinlander } } add_accepted_culture = vinlander } } }
 		else_if = { limit = { OR = { culture = welsh } } change_culture = wladfan owner = { if = { limit = { NOT = { primary_culture = wladfan } NOT = { accepted_culture = wladfan } } add_accepted_culture = wladfan } } }
+		else_if = { limit = { OR = { culture = american culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole } } change_culture = yankee owner = { if = { limit = { NOT = { primary_culture = yankee } NOT = { accepted_culture = yankee } } add_accepted_culture = yankee } } }
 	}
 	if = {
 		limit = { colonial_region = colonial_nicaragua }
@@ -1540,8 +1540,7 @@ dc_set_new_world_culture = {
 	}
 	if = {
 		limit = { colonial_region = colonial_ohio }
-		if = { limit = { OR = { culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole culture = yankee } } change_culture = american owner = { if = { limit = { NOT = { primary_culture = american } NOT = { accepted_culture = american } } add_accepted_culture = american } } }
-		else_if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
+		if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
 		else_if = { limit = { OR = { culture = amerikanuak culture = andalucian culture = aragonese culture = basque culture = californio culture = caribeno culture = castillian culture = catalan culture = centroamericano culture = chileno culture = criollo culture = galician culture = granadan culture = leonese culture = mexican culture = nou_catala culture = nuevomexicano culture = peruano culture = platinean culture = spanish_american culture = spanish_mestizo culture = tejano } } change_culture = chicano owner = { if = { limit = { NOT = { primary_culture = chicano } NOT = { accepted_culture = chicano } } add_accepted_culture = chicano } } }
 		else_if = { limit = { OR = { culture = austrian culture = baltic_german culture = bavarian culture = colonial_german culture = franconian culture = gothic_ger culture = hannoverian culture = hessian culture = lower_saxon culture = pommeranian culture = prussian culture = saxon culture = swabian culture = swiss culture = teuto_brazilian } } change_culture = deitsch owner = { if = { limit = { NOT = { primary_culture = deitsch } NOT = { accepted_culture = deitsch } } add_accepted_culture = deitsch } } }
 		else_if = { limit = { OR = { culture = korean culture = korean_new } } change_culture = gyopo owner = { if = { limit = { NOT = { primary_culture = gyopo } NOT = { accepted_culture = gyopo } } add_accepted_culture = gyopo } } }
@@ -1568,6 +1567,7 @@ dc_set_new_world_culture = {
 		else_if = { limit = { OR = { culture = finnish culture = ingrian culture = karelian culture = sapmi } } change_culture = uusisuomi owner = { if = { limit = { NOT = { primary_culture = uusisuomi } NOT = { accepted_culture = uusisuomi } } add_accepted_culture = uusisuomi } } }
 		else_if = { limit = { OR = { culture = icelandic culture = norse culture = norwegian } } change_culture = vinlander owner = { if = { limit = { NOT = { primary_culture = vinlander } NOT = { accepted_culture = vinlander } } add_accepted_culture = vinlander } } }
 		else_if = { limit = { OR = { culture = welsh } } change_culture = wladfan owner = { if = { limit = { NOT = { primary_culture = wladfan } NOT = { accepted_culture = wladfan } } add_accepted_culture = wladfan } } }
+		else_if = { limit = { OR = { culture = american culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole } } change_culture = yankee owner = { if = { limit = { NOT = { primary_culture = yankee } NOT = { accepted_culture = yankee } } add_accepted_culture = yankee } } }
 	}
 	if = {
 		limit = { colonial_region = colonial_oregon }
@@ -1635,8 +1635,7 @@ dc_set_new_world_culture = {
 	}
 	if = {
 		limit = { colonial_region = colonial_pennsylvania }
-		if = { limit = { OR = { culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole culture = yankee } } change_culture = american owner = { if = { limit = { NOT = { primary_culture = american } NOT = { accepted_culture = american } } add_accepted_culture = american } } }
-		else_if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
+		if = { limit = { OR = { culture = highland_scottish culture = scottish } } change_culture = caledonian owner = { if = { limit = { NOT = { primary_culture = caledonian } NOT = { accepted_culture = caledonian } } add_accepted_culture = caledonian } } }
 		else_if = { limit = { OR = { culture = amerikanuak culture = andalucian culture = aragonese culture = basque culture = californio culture = caribeno culture = castillian culture = catalan culture = centroamericano culture = chileno culture = criollo culture = galician culture = granadan culture = leonese culture = mexican culture = nou_catala culture = nuevomexicano culture = peruano culture = platinean culture = spanish_american culture = spanish_mestizo culture = tejano } } change_culture = chicano owner = { if = { limit = { NOT = { primary_culture = chicano } NOT = { accepted_culture = chicano } } add_accepted_culture = chicano } } }
 		else_if = { limit = { OR = { culture = austrian culture = baltic_german culture = bavarian culture = colonial_german culture = franconian culture = gothic_ger culture = hannoverian culture = hessian culture = lower_saxon culture = pommeranian culture = prussian culture = saxon culture = swabian culture = swiss culture = teuto_brazilian } } change_culture = deitsch owner = { if = { limit = { NOT = { primary_culture = deitsch } NOT = { accepted_culture = deitsch } } add_accepted_culture = deitsch } } }
 		else_if = { limit = { OR = { culture = korean culture = korean_new } } change_culture = gyopo owner = { if = { limit = { NOT = { primary_culture = gyopo } NOT = { accepted_culture = gyopo } } add_accepted_culture = gyopo } } }
@@ -1663,6 +1662,7 @@ dc_set_new_world_culture = {
 		else_if = { limit = { OR = { culture = finnish culture = ingrian culture = karelian culture = sapmi } } change_culture = uusisuomi owner = { if = { limit = { NOT = { primary_culture = uusisuomi } NOT = { accepted_culture = uusisuomi } } add_accepted_culture = uusisuomi } } }
 		else_if = { limit = { OR = { culture = icelandic culture = norse culture = norwegian } } change_culture = vinlander owner = { if = { limit = { NOT = { primary_culture = vinlander } NOT = { accepted_culture = vinlander } } add_accepted_culture = vinlander } } }
 		else_if = { limit = { OR = { culture = welsh } } change_culture = wladfan owner = { if = { limit = { NOT = { primary_culture = wladfan } NOT = { accepted_culture = wladfan } } add_accepted_culture = wladfan } } }
+		else_if = { limit = { OR = { culture = american culture = anglo_canadian culture = anglosaxon culture = australian culture = cornish culture = dixie culture = english culture = english_creole } } change_culture = yankee owner = { if = { limit = { NOT = { primary_culture = yankee } NOT = { accepted_culture = yankee } } add_accepted_culture = yankee } } }
 	}
 	if = {
 		limit = { colonial_region = colonial_pernambuco }
@@ -2730,8 +2730,7 @@ dc_set_new_world_primary_culture = {
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_delaware } }
-		if = { limit = { OR = { primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole primary_culture = yankee } } change_primary_culture = american }
-		else_if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
+		if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
 		else_if = { limit = { OR = { primary_culture = amerikanuak primary_culture = andalucian primary_culture = aragonese primary_culture = basque primary_culture = californio primary_culture = caribeno primary_culture = castillian primary_culture = catalan primary_culture = centroamericano primary_culture = chileno primary_culture = criollo primary_culture = galician primary_culture = granadan primary_culture = leonese primary_culture = mexican primary_culture = nou_catala primary_culture = nuevomexicano primary_culture = peruano primary_culture = platinean primary_culture = spanish_american primary_culture = spanish_mestizo primary_culture = tejano } } change_primary_culture = chicano }
 		else_if = { limit = { OR = { primary_culture = austrian primary_culture = baltic_german primary_culture = bavarian primary_culture = colonial_german primary_culture = franconian primary_culture = gothic_ger primary_culture = hannoverian primary_culture = hessian primary_culture = lower_saxon primary_culture = pommeranian primary_culture = prussian primary_culture = saxon primary_culture = swabian primary_culture = swiss primary_culture = teuto_brazilian } } change_primary_culture = deitsch }
 		else_if = { limit = { OR = { primary_culture = korean primary_culture = korean_new } } change_primary_culture = gyopo }
@@ -2758,6 +2757,7 @@ dc_set_new_world_primary_culture = {
 		else_if = { limit = { OR = { primary_culture = finnish primary_culture = ingrian primary_culture = karelian primary_culture = sapmi } } change_primary_culture = uusisuomi }
 		else_if = { limit = { OR = { primary_culture = icelandic primary_culture = norse primary_culture = norwegian } } change_primary_culture = vinlander }
 		else_if = { limit = { OR = { primary_culture = welsh } } change_primary_culture = wladfan }
+		else_if = { limit = { OR = { primary_culture = american primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole } } change_primary_culture = yankee }
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_espirito_santo } }
@@ -3087,8 +3087,7 @@ dc_set_new_world_primary_culture = {
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_jersey } }
-		if = { limit = { OR = { primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole primary_culture = yankee } } change_primary_culture = american }
-		else_if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
+		if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
 		else_if = { limit = { OR = { primary_culture = amerikanuak primary_culture = andalucian primary_culture = aragonese primary_culture = basque primary_culture = californio primary_culture = caribeno primary_culture = castillian primary_culture = catalan primary_culture = centroamericano primary_culture = chileno primary_culture = criollo primary_culture = galician primary_culture = granadan primary_culture = leonese primary_culture = mexican primary_culture = nou_catala primary_culture = nuevomexicano primary_culture = peruano primary_culture = platinean primary_culture = spanish_american primary_culture = spanish_mestizo primary_culture = tejano } } change_primary_culture = chicano }
 		else_if = { limit = { OR = { primary_culture = austrian primary_culture = baltic_german primary_culture = bavarian primary_culture = colonial_german primary_culture = franconian primary_culture = gothic_ger primary_culture = hannoverian primary_culture = hessian primary_culture = lower_saxon primary_culture = pommeranian primary_culture = prussian primary_culture = saxon primary_culture = swabian primary_culture = swiss primary_culture = teuto_brazilian } } change_primary_culture = deitsch }
 		else_if = { limit = { OR = { primary_culture = korean primary_culture = korean_new } } change_primary_culture = gyopo }
@@ -3115,6 +3114,7 @@ dc_set_new_world_primary_culture = {
 		else_if = { limit = { OR = { primary_culture = finnish primary_culture = ingrian primary_culture = karelian primary_culture = sapmi } } change_primary_culture = uusisuomi }
 		else_if = { limit = { OR = { primary_culture = icelandic primary_culture = norse primary_culture = norwegian } } change_primary_culture = vinlander }
 		else_if = { limit = { OR = { primary_culture = welsh } } change_primary_culture = wladfan }
+		else_if = { limit = { OR = { primary_culture = american primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole } } change_primary_culture = yankee }
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_la_plata } }
@@ -3719,8 +3719,7 @@ dc_set_new_world_primary_culture = {
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_newyork } }
-		if = { limit = { OR = { primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole primary_culture = yankee } } change_primary_culture = american }
-		else_if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
+		if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
 		else_if = { limit = { OR = { primary_culture = amerikanuak primary_culture = andalucian primary_culture = aragonese primary_culture = basque primary_culture = californio primary_culture = caribeno primary_culture = castillian primary_culture = catalan primary_culture = centroamericano primary_culture = chileno primary_culture = criollo primary_culture = galician primary_culture = granadan primary_culture = leonese primary_culture = mexican primary_culture = nou_catala primary_culture = nuevomexicano primary_culture = peruano primary_culture = platinean primary_culture = spanish_american primary_culture = spanish_mestizo primary_culture = tejano } } change_primary_culture = chicano }
 		else_if = { limit = { OR = { primary_culture = austrian primary_culture = baltic_german primary_culture = bavarian primary_culture = colonial_german primary_culture = franconian primary_culture = gothic_ger primary_culture = hannoverian primary_culture = hessian primary_culture = lower_saxon primary_culture = pommeranian primary_culture = prussian primary_culture = saxon primary_culture = swabian primary_culture = swiss primary_culture = teuto_brazilian } } change_primary_culture = deitsch }
 		else_if = { limit = { OR = { primary_culture = korean primary_culture = korean_new } } change_primary_culture = gyopo }
@@ -3747,6 +3746,7 @@ dc_set_new_world_primary_culture = {
 		else_if = { limit = { OR = { primary_culture = finnish primary_culture = ingrian primary_culture = karelian primary_culture = sapmi } } change_primary_culture = uusisuomi }
 		else_if = { limit = { OR = { primary_culture = icelandic primary_culture = norse primary_culture = norwegian } } change_primary_culture = vinlander }
 		else_if = { limit = { OR = { primary_culture = welsh } } change_primary_culture = wladfan }
+		else_if = { limit = { OR = { primary_culture = american primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole } } change_primary_culture = yankee }
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_nicaragua } }
@@ -3946,8 +3946,7 @@ dc_set_new_world_primary_culture = {
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_ohio } }
-		if = { limit = { OR = { primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole primary_culture = yankee } } change_primary_culture = american }
-		else_if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
+		if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
 		else_if = { limit = { OR = { primary_culture = amerikanuak primary_culture = andalucian primary_culture = aragonese primary_culture = basque primary_culture = californio primary_culture = caribeno primary_culture = castillian primary_culture = catalan primary_culture = centroamericano primary_culture = chileno primary_culture = criollo primary_culture = galician primary_culture = granadan primary_culture = leonese primary_culture = mexican primary_culture = nou_catala primary_culture = nuevomexicano primary_culture = peruano primary_culture = platinean primary_culture = spanish_american primary_culture = spanish_mestizo primary_culture = tejano } } change_primary_culture = chicano }
 		else_if = { limit = { OR = { primary_culture = austrian primary_culture = baltic_german primary_culture = bavarian primary_culture = colonial_german primary_culture = franconian primary_culture = gothic_ger primary_culture = hannoverian primary_culture = hessian primary_culture = lower_saxon primary_culture = pommeranian primary_culture = prussian primary_culture = saxon primary_culture = swabian primary_culture = swiss primary_culture = teuto_brazilian } } change_primary_culture = deitsch }
 		else_if = { limit = { OR = { primary_culture = korean primary_culture = korean_new } } change_primary_culture = gyopo }
@@ -3974,6 +3973,7 @@ dc_set_new_world_primary_culture = {
 		else_if = { limit = { OR = { primary_culture = finnish primary_culture = ingrian primary_culture = karelian primary_culture = sapmi } } change_primary_culture = uusisuomi }
 		else_if = { limit = { OR = { primary_culture = icelandic primary_culture = norse primary_culture = norwegian } } change_primary_culture = vinlander }
 		else_if = { limit = { OR = { primary_culture = welsh } } change_primary_culture = wladfan }
+		else_if = { limit = { OR = { primary_culture = american primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole } } change_primary_culture = yankee }
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_oregon } }
@@ -4041,8 +4041,7 @@ dc_set_new_world_primary_culture = {
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_pennsylvania } }
-		if = { limit = { OR = { primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole primary_culture = yankee } } change_primary_culture = american }
-		else_if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
+		if = { limit = { OR = { primary_culture = highland_scottish primary_culture = scottish } } change_primary_culture = caledonian }
 		else_if = { limit = { OR = { primary_culture = amerikanuak primary_culture = andalucian primary_culture = aragonese primary_culture = basque primary_culture = californio primary_culture = caribeno primary_culture = castillian primary_culture = catalan primary_culture = centroamericano primary_culture = chileno primary_culture = criollo primary_culture = galician primary_culture = granadan primary_culture = leonese primary_culture = mexican primary_culture = nou_catala primary_culture = nuevomexicano primary_culture = peruano primary_culture = platinean primary_culture = spanish_american primary_culture = spanish_mestizo primary_culture = tejano } } change_primary_culture = chicano }
 		else_if = { limit = { OR = { primary_culture = austrian primary_culture = baltic_german primary_culture = bavarian primary_culture = colonial_german primary_culture = franconian primary_culture = gothic_ger primary_culture = hannoverian primary_culture = hessian primary_culture = lower_saxon primary_culture = pommeranian primary_culture = prussian primary_culture = saxon primary_culture = swabian primary_culture = swiss primary_culture = teuto_brazilian } } change_primary_culture = deitsch }
 		else_if = { limit = { OR = { primary_culture = korean primary_culture = korean_new } } change_primary_culture = gyopo }
@@ -4069,6 +4068,7 @@ dc_set_new_world_primary_culture = {
 		else_if = { limit = { OR = { primary_culture = finnish primary_culture = ingrian primary_culture = karelian primary_culture = sapmi } } change_primary_culture = uusisuomi }
 		else_if = { limit = { OR = { primary_culture = icelandic primary_culture = norse primary_culture = norwegian } } change_primary_culture = vinlander }
 		else_if = { limit = { OR = { primary_culture = welsh } } change_primary_culture = wladfan }
+		else_if = { limit = { OR = { primary_culture = american primary_culture = anglo_canadian primary_culture = anglosaxon primary_culture = australian primary_culture = cornish primary_culture = dixie primary_culture = english primary_culture = english_creole } } change_primary_culture = yankee }
 	}
 	if = {
 		limit = { capital_scope = { colonial_region = colonial_pernambuco } }

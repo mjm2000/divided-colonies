@@ -108,12 +108,11 @@ def country(tag, capital, name, adm, dip, mil):
     t = read(path)
     if MARK in t:
         return 0
-    accepted = "" if tag == "USA" else "\n\tadd_accepted_culture = american"
     save(path, t.rstrip() + f"""
 
 {MARK}
 {START} = {{
-	capital = {capital}{accepted}
+	capital = {capital}
 	monarch = {{
 		name = "{name}"
 		adm = {adm}
@@ -242,6 +241,11 @@ dc_first_seat = {
 	add_country_modifier = { name = dc_first_thirteen duration = -1 }
 	if = {
 		limit = { is_at_war = yes }
+		if = {
+			limit = { exists = GBR war_with = GBR }
+			GBR = { save_global_event_target_as = dc_first_crown }
+		}
+		dc_mm_muster_all = yes	# gen_minutemen.py
 		add_country_modifier = { name = dc_rail_declared duration = 3650 }
 		# on the first day the states do not count as at war yet
 		every_subject_country = {
@@ -314,13 +318,13 @@ dc_first_take_war = {
 		hidden_effect = { log = "DCI a state sends its delegates" }
 	}
 	add_country_modifier = { name = dc_first_thirteen duration = -1 }
-	# dc_rev_arm, but its army is for a colony: here the states behind it make the force limit, and Philadelphia pays
+	# as dc_rev_arm, but the army comes from the states
 	set_country_flag = dc_rev_rebel
 	set_country_flag = dc_rev_leader
 	add_country_modifier = { name = dc_rev_cause duration = 3650 }
 	add_treasury = 150
 	add_yearly_manpower = 2
-	capital_scope = { build_to_forcelimit = { infantry = 0.22 cavalry = 0.02 artillery = 0.04 } }
+	dc_mm_muster_all = yes	# gen_minutemen.py: the states' armies become the Congress'
 	event_target:dc_first_crown = {
 		ROOT = {
 			declare_war_with_cb = {
@@ -375,6 +379,7 @@ country_event = {
 	immediate = {
 		set_country_flag = dc_first_over
 		remove_country_modifier = dc_first_thirteen
+		remove_country_modifier = dc_mm_continental
 	}
 	option = { name = dc_rail.54.a }
 }
@@ -425,6 +430,7 @@ country_event = {
 		if = {
 			limit = { is_subject = yes }
 			dc_rev_beaten = yes
+			remove_country_modifier = dc_mm_continental
 			hidden_effect = { log = "DCI the Congress is beaten" }
 		}
 		else = {
@@ -458,6 +464,7 @@ country_event = {
 	}
 	option = {
 		name = dc_first.6.a
+		custom_tooltip = dc_mm_merge_tt
 		hidden_effect = { log = "DCI the player leads the Congress" }
 		switch_tag = event_target:dc_first_seat_of
 		ai_chance = { factor = 1 }
@@ -473,7 +480,7 @@ country_event = {
            ("desc_dc_first_common_cause", "We must all hang together, or most assuredly we shall all hang separately. The states have pledged each other their lives, their fortunes and their sacred honour."),
            ("dc_first_thirteen", "Thirteen Delegations"), ("desc_dc_first_thirteen", "Every state keeps its delegates in Philadelphia, so the Congress needs no envoys to speak with them."),
            ("dc_first.6.t", "The Second Continental Congress"),
-           ("dc_first.6.d", "The delegates came to Philadelphia to write one more petition, and found on the way that a war had begun. Now the Congress must feed an army, find it powder and pay it in paper money. The colonies have agreed to act as one: each keeps its own government and its militia, and the Congress leads the war. John Hancock of Boston has taken the chair."),
+           ("dc_first.6.d", "The delegates came to Philadelphia to write one more petition, and found on the way that a war had begun. Now the Congress must feed an army, find it powder and pay it in paper money. The colonies have agreed to act as one: each keeps its own government and a regiment of minutemen, the rest of its men march with the Continental Army, and the Congress leads the war. John Hancock of Boston has taken the chair."),
            ("dc_first.6.a", "We will speak for all the colonies. (Lead the Congress)"),
            ("dc_first.6.b", "Our place is at home. (Stay with our colony)")]
     write_files(files, loc, "dc_first_congress", OUTPUT_LIST)

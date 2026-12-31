@@ -59,6 +59,6 @@ center_of_trade = 2
 	owner = USA
 	controller = USA
 	is_city = yes
-	culture = american
+	culture = yankee
 	religion = protestant 
 } #Treaty of Detroit cedes much of the region

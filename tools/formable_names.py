@@ -409,7 +409,7 @@ GROUP_OWN = {
 # everywhere else; @north: north of today's Mexico; "-": nowhere, it only exists (the mod's own countries use
 # these). A key the game already has is used as it is.
 NEW_CULTURES = """
-yankee|Yankee|en|english|maine newhampshire vermont massachusetts rhodeisland connecticut
+yankee|Yankee|en|english|maine newhampshire vermont massachusetts rhodeisland connecticut newyork jersey pennsylvania delaware ohio
 dixie|Dixie|en|english|maryland virginia northcarolina southcarolina georgia florida louisiana texas
 anglo_canadian|Canadian|en sc wl ie|english|canadian_territory
 australian|Australian|en|english|australia_territory new_zealand

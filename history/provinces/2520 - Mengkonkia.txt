@@ -42,5 +42,5 @@ discovered_by = north_american
 	controller = USA
 	add_core = USA
 	remove_core = GBR
-	culture = american
+	culture = yankee
 religion = protestant } # Americans capture Kaskaskia; Illinois country french join the revolt.

@@ -1,13 +1,12 @@
 government = republic
 technology_group = western
-primary_culture = american
+primary_culture = yankee
 religion = protestant
 capital = 957
 
 # The Continental Congress (tools/gen_first_congress.py)
 1776.7.4 = {
 	capital = 957
-	add_accepted_culture = american
 	monarch = {
 		name = "Caesar Rodney"
 		adm = 4
@@ -15,3 +14,6 @@ capital = 957
 		mil = 3
 	}
 }
+
+# Yankees and Dixie (tools/gen_minutemen.py)
+1776.7.4 = { unit_type = dc_american }

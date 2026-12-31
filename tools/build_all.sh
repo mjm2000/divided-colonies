@@ -6,7 +6,7 @@
 set -eo pipefail; cd "$(dirname "$0")"; export PYTHONDONTWRITEBYTECODE=1
 M="$HOME/.local/share/Paradox Interactive/Europa Universalis IV/mod"; export DC_MOD="${DC_MOD:-$M/divided_colonies}"; B="${DC_SUBS:-$(realpath ..)/build/subs}"
 echo "== the mod: $DC_MOD"
-for g in gen_formables gen_confederations gen_fates gen_revolutions gen_congress gen_slavery gen_secession gen_army gen_divergences gen_railroad gen_frontier gen_missions gen_region_names gen_first_congress guard_tag_decisions; do DC_NATIONS=core python3 $g.py | tail -1; done
+for g in gen_formables gen_confederations gen_fates gen_revolutions gen_congress gen_slavery gen_secession gen_army gen_divergences gen_railroad gen_frontier gen_missions gen_region_names gen_first_congress gen_minutemen guard_tag_decisions; do DC_NATIONS=core python3 $g.py | tail -1; done
 echo "== the submods"; mkdir -p "$B"; bash build_packs.sh "$DC_MOD" "$B"; python3 check_packs.py "$DC_MOD" "$B"/* | tail -1 | tee /dev/stderr | grep -q "faults: 0"
 [ -z "$DC_SUBS" ] || exit 0
 for d in "$B"/*/; do n=$(basename "$d"); mkdir -p "$M/$n"; [ -z "$(ls -A "$M/$n")" ] || grep -q "Divided Colonies: " "$M/$n/descriptor.mod"

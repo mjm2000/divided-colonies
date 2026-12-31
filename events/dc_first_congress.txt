@@ -36,6 +36,7 @@ country_event = {
 	immediate = {
 		set_country_flag = dc_first_over
 		remove_country_modifier = dc_first_thirteen
+		remove_country_modifier = dc_mm_continental
 	}
 	option = { name = dc_rail.54.a }
 }
@@ -86,6 +87,7 @@ country_event = {
 		if = {
 			limit = { is_subject = yes }
 			dc_rev_beaten = yes
+			remove_country_modifier = dc_mm_continental
 			hidden_effect = { log = "DCI the Congress is beaten" }
 		}
 		else = {
@@ -119,6 +121,7 @@ country_event = {
 	}
 	option = {
 		name = dc_first.6.a
+		custom_tooltip = dc_mm_merge_tt
 		hidden_effect = { log = "DCI the player leads the Congress" }
 		switch_tag = event_target:dc_first_seat_of
 		ai_chance = { factor = 1 }

@@ -52,3 +52,6 @@ discovered_by = north_american
 
 # The Continental Congress (tools/gen_first_congress.py)
 1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = EPE }
+
+# Yankees and Dixie (tools/gen_minutemen.py)
+1764.7.1 = { culture = yankee }

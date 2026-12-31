@@ -46,14 +46,14 @@ discovered_by = north_american
 	religion = anglican
 } # Settlement around New Bath
 1764.7.1 = {
-	culture = american
+	culture = dixie
 	unrest = 6
 } # Growing unrest
 1776.7.4 = {
 	owner = ESO
 	controller = ESO
 	add_core = ESO
-	culture = american
+	culture = dixie
 religion = protestant } # Declaration of independence
 1782.11.1 = { remove_core = GBR unrest = 0 } # Preliminary articles of peace, the British recognized American independence
 

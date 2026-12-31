@@ -97,7 +97,10 @@ country_decisions = {
 				}
 				set_government_rank = 2
 			}
-			change_primary_culture = american
+			if = {
+				limit = { NOT = { primary_culture = yankee } NOT = { primary_culture = dixie } }
+				change_primary_culture = yankee
+			}
 			change_tag = USA
 			swap_non_generic_missions = yes
 		}

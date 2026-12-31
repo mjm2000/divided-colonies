@@ -17,6 +17,11 @@ dc_first_seat = {
 	add_country_modifier = { name = dc_first_thirteen duration = -1 }
 	if = {
 		limit = { is_at_war = yes }
+		if = {
+			limit = { exists = GBR war_with = GBR }
+			GBR = { save_global_event_target_as = dc_first_crown }
+		}
+		dc_mm_muster_all = yes	# gen_minutemen.py
 		add_country_modifier = { name = dc_rail_declared duration = 3650 }
 		# on the first day the states do not count as at war yet
 		every_subject_country = {
@@ -89,13 +94,13 @@ dc_first_take_war = {
 		hidden_effect = { log = "DCI a state sends its delegates" }
 	}
 	add_country_modifier = { name = dc_first_thirteen duration = -1 }
-	# dc_rev_arm, but its army is for a colony: here the states behind it make the force limit, and Philadelphia pays
+	# as dc_rev_arm, but the army comes from the states
 	set_country_flag = dc_rev_rebel
 	set_country_flag = dc_rev_leader
 	add_country_modifier = { name = dc_rev_cause duration = 3650 }
 	add_treasury = 150
 	add_yearly_manpower = 2
-	capital_scope = { build_to_forcelimit = { infantry = 0.22 cavalry = 0.02 artillery = 0.04 } }
+	dc_mm_muster_all = yes	# gen_minutemen.py: the states' armies become the Congress'
 	event_target:dc_first_crown = {
 		ROOT = {
 			declare_war_with_cb = {

@@ -43,7 +43,7 @@ discovered_by = north_american
 	religion = anglican
 	remove_core = FRA
 } # Treaty of Paris, ceded to Britain & France gave up its claim
-1775.5.10 = { revolt = { type = nationalist_rebels size = 2 } controller = REB culture = american } #Capture of Ticonderoga
+1775.5.10 = { revolt = { type = nationalist_rebels size = 2 } controller = REB culture = yankee } #Capture of Ticonderoga
 1776.7.4 = {
 	owner = ENY
 	controller = ENY
@@ -53,3 +53,6 @@ religion = protestant }
 
 # The Continental Congress (tools/gen_first_congress.py)
 1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = ENY }
+
+# Yankees and Dixie (tools/gen_minutemen.py)
+1764.7.1 = { culture = yankee }

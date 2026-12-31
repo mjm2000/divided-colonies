@@ -1,6 +1,7 @@
 government = republic
 technology_group = western
-primary_culture = american
+primary_culture = yankee
+add_accepted_culture = dixie
 religion = protestant
 capital = 965	# New York
 
@@ -130,3 +131,6 @@ capital = 965	# New York
 		mil = 2
 	}
 }
+
+# Yankees and Dixie (tools/gen_minutemen.py)
+1776.7.4 = { unit_type = dc_american }

@@ -680,6 +680,7 @@ dc_conf_leave = {{
 	clr_country_flag = dc_conf_rejected
 	set_country_flag = dc_conf_ex_member
 	remove_country_modifier = dc_conf_member_state
+	remove_country_modifier = dc_mm_militia	# gen_minutemen.py
 	grant_independence = yes
 	hidden_effect = {{ log = "DCF [Root.GetName] leaves the confederation" }}
 }}

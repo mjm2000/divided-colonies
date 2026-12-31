@@ -35,7 +35,7 @@ discovered_by = north_american
 	culture = english
 	religion = anglican 
 } #Settlement around Augusta
-1764.7.1 = { culture = american unrest = 6 } # Growing unrest
+1764.7.1 = { culture = yankee unrest = 6 } # Growing unrest
 1776.7.4 = {
 	owner = EMS
 	controller = EMS
