@@ -45,8 +45,11 @@ discovered_by = north_american
 } # Treaty of Paris, ceded to Britain & France gave up its claim
 1775.5.10 = { revolt = { type = nationalist_rebels size = 2 } controller = REB culture = american } #Capture of Ticonderoga
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
+	owner = ENY
+	controller = ENY
+	add_core = ENY
 	remove_core = GBR
-religion = protestant } 
+religion = protestant }
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = ENY }

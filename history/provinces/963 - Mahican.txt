@@ -57,9 +57,12 @@ discovered_by = north_american
 	unrest = 6
 } # Growing unrest
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
+	owner = ENY
+	controller = ENY
+	add_core = ENY
 religion = protestant } # Declaration of independence
 1778.1.1 = { fort_18th = yes } #Fortress West Point	  
 1782.11.1 = { unrest = 0 remove_core = GBR } # Preliminary articles of peace, the British recognized American independence
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = ENY }

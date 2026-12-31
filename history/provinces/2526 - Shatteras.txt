@@ -28,4 +28,7 @@ discovered_by = north_american
 	culture = american
 	religion = anglican 
 } #Treaty of Camp Charlotte, becomes part of Virginia
-1776.7.4 = { owner = USA controller = USA add_core = USA religion = protestant } #Then part of Virginia, one of the thirteen colonies.
+1776.7.4 = { owner = EVI controller = EVI add_core = EVI religion = protestant } #Then part of Virginia, one of the thirteen colonies.
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = EVI }

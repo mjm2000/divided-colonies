@@ -3,3 +3,15 @@ technology_group = western
 primary_culture = american
 religion = protestant
 capital = 954
+
+# The Continental Congress (tools/gen_first_congress.py)
+1776.7.4 = {
+	capital = 955
+	add_accepted_culture = american
+	monarch = {
+		name = "Benjamin Franklin"
+		adm = 5
+		dip = 6
+		mil = 1
+	}
+}

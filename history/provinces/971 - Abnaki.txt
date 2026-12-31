@@ -37,9 +37,12 @@ discovered_by = north_american
 } # Growing unrest
 1769.1.1 = { capital = "Condeskeag" }
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
+	owner = EMS
+	controller = EMS
+	add_core = EMS
 religion = protestant } # Declaration of independence
 1782.11.1 = { remove_core = GBR unrest = 0 } # Preliminary articles of peace, the British recognized American independence
 1791.1.1 = { capital = "Bangor" }
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = EMS }

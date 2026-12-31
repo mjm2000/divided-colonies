@@ -1,0 +1,12 @@
+history/diplomacy/dc_first_congress.txt
+history/wars/AmericanWarOfIndependence.txt
+common/bookmarks/american_war_of_independence.txt
+common/on_actions/dc_first_congress_on_actions.txt
+common/event_modifiers/dc_first_congress.txt
+common/scripted_triggers/dc_first_congress.txt
+common/scripted_effects/dc_first_congress.txt
+events/dc_first_congress.txt
+localisation/dc_first_congress_l_english.yml
+localisation/dc_first_congress_l_french.yml
+localisation/dc_first_congress_l_german.yml
+localisation/dc_first_congress_l_spanish.yml

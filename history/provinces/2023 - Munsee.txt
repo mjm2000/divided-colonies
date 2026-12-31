@@ -41,12 +41,15 @@ tribal_owner = LEN
 1769.1.1 = { unrest = 5 } #conflicts between Pennsylvania and Connecticut over the region.
 1775.12.1 = { unrest = 9 } #Pennsylvania militia attacks Connecticut settlement
 1776.7.4 = {
-	owner = USA
-	controller = USA 
-	add_core = USA
+	owner = EPE
+	controller = EPE 
+	add_core = EPE
 	unrest = 6 
 religion = protestant } #Declaration of independence, Yankee-Pennamite wars take a backseat to revolution
 1782.1.1 = { unrest = 10 } #Congress confirms Pennsylvania's claim, Connecticut and Vermont send men. 
 1783.9.3 = { remove_core = GBR }
 1788.1.1 = { unrest = 3 } #Pennsylvania confirms the rights of Connecticut landholders
 1799.1.1 = { unrest = 0 } #Integrated in Pennsylvania.
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = EPE }

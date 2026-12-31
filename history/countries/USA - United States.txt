@@ -119,3 +119,14 @@ capital = 965	# New York
 
 # Later Start Dates Overhaul
 1776.7.4 = { government = republic add_government_reform = american_republic }
+
+# The Continental Congress (tools/gen_first_congress.py)
+1776.7.4 = {
+	capital = 956
+	monarch = {
+		name = "John Hancock"
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+}

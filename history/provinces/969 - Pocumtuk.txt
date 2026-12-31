@@ -37,9 +37,9 @@ discovered_by = north_american
 } # Growing unrest
 1765.1.1 = { unrest = 7 } # Controversy regarding New York's territorial claim to Vermont
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
+	owner = ENY
+	controller = ENY
+	add_core = ENY
 religion = protestant } # Still part of New York at this time, even if there was disagreement
 1777.1.15 = { unrest = 0 revolt = { type = particularist_rebels size = 3 } controller = REB } # Republic of Vermont is proclaimed (no tag available)
 1782.11.1 = {
@@ -48,3 +48,6 @@ religion = protestant } # Still part of New York at this time, even if there was
 } # Preliminary articles of peace, the British recognized American independence
 1791.3.4 = { revolt = {} controller = USA } # Admitted to the union as its own state
 1799.1.1 = { base_tax = 2 base_production = 2 } # Federal tax on property
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA add_core = USA remove_core = ENY }

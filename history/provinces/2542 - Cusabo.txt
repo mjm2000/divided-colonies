@@ -50,9 +50,12 @@ discovered_by = north_american
 	unrest = 6
 } # Growing unrest
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
+	owner = ESO
+	controller = ESO
+	add_core = ESO
 	culture = american
 religion = protestant } # Declaration of independence
 1782.11.1 = { remove_core = GBR unrest = 0 } # Preliminary articles of peace, the British recognized American independence
+
+# The Continental Congress (tools/gen_first_congress.py)
+1789.3.4 = { owner = USA controller = USA add_core = USA remove_core = ESO }
