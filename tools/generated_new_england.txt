@@ -1,0 +1,12 @@
+common/scripted_triggers/dc_new_england.txt
+common/scripted_effects/dc_new_england.txt
+events/dc_new_england.txt
+decisions/dc_new_england.txt
+common/rebel_types/dc_new_england.txt
+common/event_modifiers/dc_new_england.txt
+common/opinion_modifiers/dc_new_england.txt
+common/on_actions/dc_new_england_on_actions.txt
+localisation/dc_new_england_l_english.yml
+localisation/dc_new_england_l_french.yml
+localisation/dc_new_england_l_german.yml
+localisation/dc_new_england_l_spanish.yml

@@ -83,6 +83,7 @@ country_decisions = {
 			num_of_subjects = 2
 			is_subject = no
 			dc_merge_two_new_england = yes
+			NOT = { dc_rev_british = yes }	# dc_ne_dominion in gen_new_england.py
 		}
 		allow = {
 			is_at_war = no

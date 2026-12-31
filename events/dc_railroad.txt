@@ -43,11 +43,11 @@ country_event = {
 				country_event = { id = dc_rail.11 }
 			}
 			else_if = {
-				limit = { NOT = { has_global_flag = dc_rail_beat_andros } OR = { is_year = 1690 AND = { is_year = 1689 is_month = 3 } } NOT = { is_year = 1691 } any_subject_country = { has_country_flag = dc_merged_new_england } }
+				limit = { NOT = { has_global_flag = dc_rail_beat_andros } OR = { is_year = 1690 AND = { is_year = 1689 is_month = 3 } } NOT = { is_year = 1691 } any_subject_country = { has_country_flag = dc_merged_new_england NOT = { has_country_flag = dc_ne_rising } } }
 				set_global_flag = dc_rail_beat_andros
 				random_subject_country = {
 					limit = { has_country_flag = dc_merged_new_england }
-					country_event = { id = dc_rail.12 }
+					country_event = { id = dc_ne.22 }
 				}
 			}
 			else_if = {
@@ -387,72 +387,6 @@ country_event = {
 	option = {
 		name = dc_rail.11.b
 		add_prestige = -2
-		ai_chance = {
-			factor = 3
-		}
-	}
-}
-
-country_event = {
-	id = dc_rail.12
-	title = dc_rail.12.t
-	desc = dc_rail.12.d
-	picture = ANGRY_MOB_eventPicture
-	is_triggered_only = yes
-	trigger = { is_subject = yes has_country_flag = dc_merged_new_england }
-	option = {
-		name = dc_rail.12.a
-		add_prestige = 10
-		set_country_flag = dc_rail_revolting
-		overlord = { country_event = { id = dc_rail.13 } }
-		hidden_effect = { log = "DCX the Boston revolt" }
-		ai_chance = {
-			factor = 97
-		}
-	}
-	option = {
-		name = dc_rail.12.b
-		add_stability = -1
-		subtract_variable = { which = dc_griev value = 5 }
-		add_liberty_desire = -10
-		hidden_effect = { log = "DCX the Dominion holds" }
-		ai_chance = {
-			factor = 3
-		}
-	}
-}
-
-country_event = {
-	id = dc_rail.13
-	title = dc_rail.13.t
-	desc = dc_rail.13.d
-	picture = REVOLUTION_eventPicture
-	is_triggered_only = yes
-	trigger = { FROM = { is_subject_of = ROOT has_country_flag = dc_rail_revolting } }
-	option = {
-		name = dc_rail.13.a
-		add_prestige = -5
-		set_global_flag = dc_rail_dominion_fell
-		FROM = {
-			dc_merge_split = yes
-			clr_country_flag = dc_rail_revolting
-			set_variable = { which = dc_griev value = 5 }
-			add_liberty_desire = -25
-		}
-		ai_chance = {
-			factor = 97
-		}
-	}
-	option = {
-		name = dc_rail.13.b
-		add_years_of_income = -0.25
-		FROM = {
-			clr_country_flag = dc_rail_revolting
-			change_variable = { which = dc_griev value = 25 }
-			add_liberty_desire = 30
-			capital_scope = { spawn_rebels = { type = nationalist_rebels size = 2 } }
-		}
-		hidden_effect = { log = "DCX the Dominion is held by force" }
 		ai_chance = {
 			factor = 3
 		}
@@ -1623,7 +1557,7 @@ country_event = {
 	picture = DIPLOMACY_eventPicture
 	hidden = yes
 	is_triggered_only = yes
-	trigger = { has_country_flag = dc_merged is_subject = yes is_at_war = no liberty_desire = 40 NOT = { AND = { has_country_flag = dc_merged_new_england has_global_flag = dc_rail_on NOT = { is_year = 1690 } } } }
+	trigger = { has_country_flag = dc_merged is_subject = yes is_at_war = no liberty_desire = 40 NOT = { AND = { has_country_flag = dc_merged_new_england overlord = { dc_rev_british = yes } } } }
 	immediate = {
 		random = { chance = 8 country_event = { id = dc_merge.2 } }
 	}

@@ -3,6 +3,31 @@
 dc_merge_do_new_england = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_massachusetts NOT = { has_province_flag = allowed_massachusetts } }
+			set_province_flag = allowed_massachusetts
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maine NOT = { has_province_flag = allowed_maine } }
+			set_province_flag = allowed_maine
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newhampshire NOT = { has_province_flag = allowed_newhampshire } }
+			set_province_flag = allowed_newhampshire
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_connecticut NOT = { has_province_flag = allowed_connecticut } }
+			set_province_flag = allowed_connecticut
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_rhodeisland NOT = { has_province_flag = allowed_rhodeisland } }
+			set_province_flag = allowed_rhodeisland
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -51,6 +76,31 @@ dc_merge_do_new_england = {
 dc_merge_do_middle = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_newyork NOT = { has_province_flag = allowed_newyork } }
+			set_province_flag = allowed_newyork
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_jersey NOT = { has_province_flag = allowed_jersey } }
+			set_province_flag = allowed_jersey
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_pennsylvania NOT = { has_province_flag = allowed_pennsylvania } }
+			set_province_flag = allowed_pennsylvania
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_delaware NOT = { has_province_flag = allowed_delaware } }
+			set_province_flag = allowed_delaware
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maryland NOT = { has_province_flag = allowed_maryland } }
+			set_province_flag = allowed_maryland
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -93,6 +143,31 @@ dc_merge_do_middle = {
 dc_merge_do_south = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_virginia NOT = { has_province_flag = allowed_virginia } }
+			set_province_flag = allowed_virginia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_northcarolina NOT = { has_province_flag = allowed_northcarolina } }
+			set_province_flag = allowed_northcarolina
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_southcarolina NOT = { has_province_flag = allowed_southcarolina } }
+			set_province_flag = allowed_southcarolina
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_georgia NOT = { has_province_flag = allowed_georgia } }
+			set_province_flag = allowed_georgia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_florida NOT = { has_province_flag = allowed_florida } }
+			set_province_flag = allowed_florida
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -135,6 +210,16 @@ dc_merge_do_south = {
 dc_merge_do_canada = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_uppercanada NOT = { has_province_flag = allowed_uppercanada } }
+			set_province_flag = allowed_uppercanada
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_lowercanada NOT = { has_province_flag = allowed_lowercanada } }
+			set_province_flag = allowed_lowercanada
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -177,6 +262,21 @@ dc_merge_do_canada = {
 dc_merge_do_acadia = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_acadia NOT = { has_province_flag = allowed_acadia } }
+			set_province_flag = allowed_acadia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newbrunswick NOT = { has_province_flag = allowed_newbrunswick } }
+			set_province_flag = allowed_newbrunswick
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newfoundland NOT = { has_province_flag = allowed_newfoundland } }
+			set_province_flag = allowed_newfoundland
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -219,6 +319,46 @@ dc_merge_do_acadia = {
 dc_merge_do_new_spain = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_mexico NOT = { has_province_flag = allowed_mexico } }
+			set_province_flag = allowed_mexico
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newgalicia NOT = { has_province_flag = allowed_newgalicia } }
+			set_province_flag = allowed_newgalicia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newnavarra NOT = { has_province_flag = allowed_newnavarra } }
+			set_province_flag = allowed_newnavarra
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newbiscay NOT = { has_province_flag = allowed_newbiscay } }
+			set_province_flag = allowed_newbiscay
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nuevo_leon NOT = { has_province_flag = allowed_nuevo_leon } }
+			set_province_flag = allowed_nuevo_leon
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nuevo_santander NOT = { has_province_flag = allowed_nuevo_santander } }
+			set_province_flag = allowed_nuevo_santander
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nueva_extremadura NOT = { has_province_flag = allowed_nueva_extremadura } }
+			set_province_flag = allowed_nueva_extremadura
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_yucatan NOT = { has_province_flag = allowed_yucatan } }
+			set_province_flag = allowed_yucatan
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -267,6 +407,36 @@ dc_merge_do_new_spain = {
 dc_merge_do_central_america = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_guatemala NOT = { has_province_flag = allowed_guatemala } }
+			set_province_flag = allowed_guatemala
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_chiapas NOT = { has_province_flag = allowed_chiapas } }
+			set_province_flag = allowed_chiapas
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_honduras NOT = { has_province_flag = allowed_honduras } }
+			set_province_flag = allowed_honduras
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nicaragua NOT = { has_province_flag = allowed_nicaragua } }
+			set_province_flag = allowed_nicaragua
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_costa_rica NOT = { has_province_flag = allowed_costa_rica } }
+			set_province_flag = allowed_costa_rica
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_san_salvador NOT = { has_province_flag = allowed_san_salvador } }
+			set_province_flag = allowed_san_salvador
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -315,6 +485,21 @@ dc_merge_do_central_america = {
 dc_merge_do_new_granada = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_colombia NOT = { has_province_flag = allowed_colombia } }
+			set_province_flag = allowed_colombia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_quito NOT = { has_province_flag = allowed_quito } }
+			set_province_flag = allowed_quito
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_venezuela NOT = { has_province_flag = allowed_venezuela } }
+			set_province_flag = allowed_venezuela
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -363,6 +548,26 @@ dc_merge_do_new_granada = {
 dc_merge_do_plata = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_la_plata NOT = { has_province_flag = allowed_la_plata } }
+			set_province_flag = allowed_la_plata
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_paraguay NOT = { has_province_flag = allowed_paraguay } }
+			set_province_flag = allowed_paraguay
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_uruguay NOT = { has_province_flag = allowed_uruguay } }
+			set_province_flag = allowed_uruguay
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_upper_peru NOT = { has_province_flag = allowed_upper_peru } }
+			set_province_flag = allowed_upper_peru
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -411,6 +616,61 @@ dc_merge_do_plata = {
 dc_merge_do_brazil = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_graopara NOT = { has_province_flag = allowed_graopara } }
+			set_province_flag = allowed_graopara
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maranhao NOT = { has_province_flag = allowed_maranhao } }
+			set_province_flag = allowed_maranhao
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_pernambuco NOT = { has_province_flag = allowed_pernambuco } }
+			set_province_flag = allowed_pernambuco
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_bahia NOT = { has_province_flag = allowed_bahia } }
+			set_province_flag = allowed_bahia
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_goyaz NOT = { has_province_flag = allowed_goyaz } }
+			set_province_flag = allowed_goyaz
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_matogrosso NOT = { has_province_flag = allowed_matogrosso } }
+			set_province_flag = allowed_matogrosso
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_espirito_santo NOT = { has_province_flag = allowed_espirito_santo } }
+			set_province_flag = allowed_espirito_santo
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_sao_paulo NOT = { has_province_flag = allowed_sao_paulo } }
+			set_province_flag = allowed_sao_paulo
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_rio NOT = { has_province_flag = allowed_rio } }
+			set_province_flag = allowed_rio
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_riograndedosul NOT = { has_province_flag = allowed_riograndedosul } }
+			set_province_flag = allowed_riograndedosul
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_minasgerais NOT = { has_province_flag = allowed_minasgerais } }
+			set_province_flag = allowed_minasgerais
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -459,6 +719,16 @@ dc_merge_do_brazil = {
 dc_merge_do_antilles = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_cuba NOT = { has_province_flag = allowed_cuba } }
+			set_province_flag = allowed_cuba
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_hispaniola NOT = { has_province_flag = allowed_hispaniola } }
+			set_province_flag = allowed_hispaniola
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -543,6 +813,41 @@ dc_merge_do_australia = {
 dc_rail_dominion_grows = {
 	custom_tooltip = dc_merge_do_tt
 	hidden_effect = {
+		every_province = {
+			limit = { colonial_region = colonial_massachusetts NOT = { has_province_flag = allowed_massachusetts } }
+			set_province_flag = allowed_massachusetts
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maine NOT = { has_province_flag = allowed_maine } }
+			set_province_flag = allowed_maine
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newhampshire NOT = { has_province_flag = allowed_newhampshire } }
+			set_province_flag = allowed_newhampshire
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_connecticut NOT = { has_province_flag = allowed_connecticut } }
+			set_province_flag = allowed_connecticut
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_rhodeisland NOT = { has_province_flag = allowed_rhodeisland } }
+			set_province_flag = allowed_rhodeisland
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newyork NOT = { has_province_flag = allowed_newyork } }
+			set_province_flag = allowed_newyork
+			set_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_jersey NOT = { has_province_flag = allowed_jersey } }
+			set_province_flag = allowed_jersey
+			set_province_flag = dc_merge_allowed
+		}
 		if = {
 			limit = { has_saved_global_event_target = dc_merge_heart }
 			clear_global_event_target = dc_merge_heart
@@ -610,6 +915,14 @@ dc_merge_split = {
 	custom_tooltip = dc_merge_split_tt
 	hidden_effect = {
 	overlord = { save_event_target_as = dc_merge_crown }
+	# a town held by rebels cannot join its colony
+	every_owned_province = {
+		clear_rebels = yes
+		if = {
+			limit = { controlled_by = REB }
+			change_controller = PREV
+		}
+	}
 	every_owned_province = {
 		limit = { has_province_flag = dc_merged_land }
 		clr_province_flag = dc_merged_land
@@ -620,6 +933,323 @@ dc_merge_split = {
 	restore_country_name = yes
 	remove_country_modifier = dc_merge_rule
 	clr_country_flag = dc_merged
+	if = {
+		limit = { has_country_flag = dc_merged_new_england }
+		every_province = {
+			limit = { colonial_region = colonial_massachusetts has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_massachusetts
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maine has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_maine
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newhampshire has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newhampshire
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_connecticut has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_connecticut
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_rhodeisland has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_rhodeisland
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newyork has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newyork
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_jersey has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_jersey
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_middle }
+		every_province = {
+			limit = { colonial_region = colonial_newyork has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newyork
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_jersey has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_jersey
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_pennsylvania has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_pennsylvania
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_delaware has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_delaware
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maryland has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_maryland
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_south }
+		every_province = {
+			limit = { colonial_region = colonial_virginia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_virginia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_northcarolina has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_northcarolina
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_southcarolina has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_southcarolina
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_georgia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_georgia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_florida has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_florida
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_canada }
+		every_province = {
+			limit = { colonial_region = colonial_uppercanada has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_uppercanada
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_lowercanada has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_lowercanada
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_acadia }
+		every_province = {
+			limit = { colonial_region = colonial_acadia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_acadia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newbrunswick has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newbrunswick
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newfoundland has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newfoundland
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_new_spain }
+		every_province = {
+			limit = { colonial_region = colonial_mexico has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_mexico
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newgalicia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newgalicia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newnavarra has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newnavarra
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_newbiscay has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_newbiscay
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nuevo_leon has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_nuevo_leon
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nuevo_santander has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_nuevo_santander
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nueva_extremadura has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_nueva_extremadura
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_yucatan has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_yucatan
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_central_america }
+		every_province = {
+			limit = { colonial_region = colonial_guatemala has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_guatemala
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_chiapas has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_chiapas
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_honduras has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_honduras
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_nicaragua has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_nicaragua
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_costa_rica has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_costa_rica
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_san_salvador has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_san_salvador
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_new_granada }
+		every_province = {
+			limit = { colonial_region = colonial_colombia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_colombia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_quito has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_quito
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_venezuela has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_venezuela
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_plata }
+		every_province = {
+			limit = { colonial_region = colonial_la_plata has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_la_plata
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_paraguay has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_paraguay
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_uruguay has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_uruguay
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_upper_peru has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_upper_peru
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_brazil }
+		every_province = {
+			limit = { colonial_region = colonial_graopara has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_graopara
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_maranhao has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_maranhao
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_pernambuco has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_pernambuco
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_bahia has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_bahia
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_goyaz has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_goyaz
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_matogrosso has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_matogrosso
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_espirito_santo has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_espirito_santo
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_sao_paulo has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_sao_paulo
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_rio has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_rio
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_riograndedosul has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_riograndedosul
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_minasgerais has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_minasgerais
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_antilles }
+		every_province = {
+			limit = { colonial_region = colonial_cuba has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_cuba
+			clr_province_flag = dc_merge_allowed
+		}
+		every_province = {
+			limit = { colonial_region = colonial_hispaniola has_province_flag = dc_merge_allowed }
+			clr_province_flag = allowed_hispaniola
+			clr_province_flag = dc_merge_allowed
+		}
+	}
+	if = {
+		limit = { has_country_flag = dc_merged_australia }
+
+	}
 	clr_country_flag = dc_merged_new_england
 	clr_country_flag = dc_merged_middle
 	clr_country_flag = dc_merged_south

@@ -148,6 +148,21 @@ dc_rail_rebel = {
 
 hide = lambda tt, body: f"custom_tooltip = {tt}\nhidden_effect = {{\n" + ind(body, 1) + "}\n"
 
+# events/colonialbordercleanup.txt hands land outside a colony's own region back to the crown, unless a province is
+# marked as allowed. All land of a union is, for as long as it lasts (dc_merge_allowed: it was not before)
+BORDERS = {}
+for _f in ("colonialbordercleanup.txt", "colonialbordercleanupNZ.txt"):
+    for _e in re.split(r"(?m)^country_event", open(os.path.join(MOD, "events", _f), encoding="cp1252").read())[1:]:
+        _r, _a = re.search(r"colonial_region = (\w+)", _e), re.search(r"set_province_flag = (\w+)", _e)
+        if _r and _a:
+            BORDERS[_r[1]] = _a[1]
+def allow_land(members):
+    return "".join(f"every_province = {{\n\tlimit = {{ colonial_region = colonial_{r} NOT = {{ has_province_flag = {BORDERS['colonial_' + r]} }} }}\n\tset_province_flag = {BORDERS['colonial_' + r]}\n\tset_province_flag = dc_merge_allowed\n}}\n"
+                   for r in members if "colonial_" + r in BORDERS)
+def forbid_land(members):
+    return "".join(f"every_province = {{\n\tlimit = {{ colonial_region = colonial_{r} has_province_flag = dc_merge_allowed }}\n\tclr_province_flag = {BORDERS['colonial_' + r]}\n\tclr_province_flag = dc_merge_allowed\n}}\n"
+                   for r in members if "colonial_" + r in BORDERS)
+
 def merge_effect(u, members, name, extra=""):
     """scope: the mother country, which is ROOT. The leading colony takes in the others"""
     heart = UNIONS[u][1]
@@ -186,7 +201,7 @@ event_target:dc_merge_heart = {{
 	add_liberty_desire = 15
 	change_variable = {{ which = dc_griev value = 10 }}
 """
-    return hide("dc_merge_do_tt", out + ind(name + extra, 1) + "}\n" + log(f"colonies merged: {u}"))
+    return hide("dc_merge_do_tt", allow_land(members) + out + ind(name + extra, 1) + "}\n" + log(f"colonies merged: {u}"))
 
 def united(u):
     v = UNIONS[u]
@@ -230,6 +245,14 @@ dc_merge_split = {
 	custom_tooltip = dc_merge_split_tt
 	hidden_effect = {
 	overlord = { save_event_target_as = dc_merge_crown }
+	# a town held by rebels cannot join its colony
+	every_owned_province = {
+		clear_rebels = yes
+		if = {
+			limit = { controlled_by = REB }
+			change_controller = PREV
+		}
+	}
 	every_owned_province = {
 		limit = { has_province_flag = dc_merged_land }
 		clr_province_flag = dc_merged_land
@@ -240,7 +263,7 @@ dc_merge_split = {
 	restore_country_name = yes
 	remove_country_modifier = dc_merge_rule
 	clr_country_flag = dc_merged
-""" + "".join(f"\tclr_country_flag = dc_merged_{u}\n" for u in UNIONS) + "\tlog = \"DCX a merged colony is taken apart\"\n\t}\n}\n")
+""" + "".join(ind(when(f"has_country_flag = dc_merged_{u}", forbid_land(v[0] + (["newyork", "jersey"] if u == "new_england" else []))), 1) for u, v in UNIONS.items()) + "".join(f"\tclr_country_flag = dc_merged_{u}\n" for u in UNIONS) + "\tlog = \"DCX a merged colony is taken apart\"\n\t}\n}\n")
     # who is who
     o.append("""# ROOT, the British crown: find it and its rivals
 dc_rail_actors = {
@@ -514,7 +537,7 @@ REBELS = has("war") + " any_country = { dc_rail_rebel = yes war_with = ROOT }"
 BEATS = [
     (1686, 6, 1687, "dominion", "dc_merge_two_new_england = yes government = monarchy", send("dc_rail.10")),
     (1688, 5, 1688, "dominion2", "any_subject_country = { has_country_flag = dc_merged_new_england } any_subject_country = { is_colonial_nation = yes %s }" % ("capital_scope = { " + regions(["newyork", "jersey"]) + " }"), send("dc_rail.11")),
-    (1689, 4, 1690, "andros", "any_subject_country = { has_country_flag = dc_merged_new_england }", "random_subject_country = {\n\tlimit = { has_country_flag = dc_merged_new_england }\n\t" + send("dc_rail.12") + "}\n"),
+    (1689, 4, 1690, "andros", "any_subject_country = { has_country_flag = dc_merged_new_england NOT = { has_country_flag = dc_ne_rising } }", "random_subject_country = {\n\tlimit = { has_country_flag = dc_merged_new_england }\n\t" + send("dc_ne.22") + "}\n"),
     (1691, 10, 1692, "charter", has("dominion_fell") + f" any_subject_country = {{ is_colonial_nation = yes owns = {BOSTON} }}", send("dc_rail.14")),
 
     (1754, 5, 1755, "meadows", SYW + f" is_at_war = no NOT = {{ alliance_with = {F} }} any_country = {{ dc_rail_newfrance = yes }}", send("dc_rail.20")),
@@ -607,12 +630,7 @@ def events():
          [("One Dominion, one governor.", "add_mercantilism = 1\ndc_merge_do_new_england = yes\n", 97), ("Leave them their charters.", "add_prestige = -5\n" + anger(-10, -10), 3)], "BIG_BOOK"))
     a(ev("dc_rail.11", "The Dominion Grows", "New York and the Jerseys are quarrelsome, and they are weak against the French to the north. The king has decided to join them to the Dominion of New England. From Boston, Andros will now rule everything between the Delaware and the St. Croix, if anyone in New York can be made to obey a governor two hundred miles away.",
          [("Add them to the Dominion.", "dc_rail_dominion_grows = yes\n", 97), ("The Dominion is large enough.", "add_prestige = -2\n", 3)], "COLONIZATION"))
-    a(ev("dc_rail.12", "The Boston Revolt", "There are no more assemblies, town meetings are allowed once a year, and every farmer must pay to have his own deed confirmed. Now a ship has brought news that the throne at home is shaking. On an April morning the drums beat in Boston, the militia marches in from the country, and Governor Andros is trapped in the fort. It is said that he has tried to slip out in women's clothes.",
-         [("Arrest him! Our charters live!", "add_prestige = 10\nset_country_flag = dc_rail_revolting\noverlord = { country_event = { id = dc_rail.13 } }\n" + log("the Boston revolt"), 97),
-          ("Disperse, in the king's name.", "add_stability = -1\nsubtract_variable = { which = dc_griev value = 5 }\nadd_liberty_desire = -10\n" + log("the Dominion holds"), 3)], "ANGRY_MOB", "is_subject = yes has_country_flag = dc_merged_new_england"))
-    a(ev("dc_rail.13", "The Dominion Has Fallen", "Our governor in New England is a prisoner. Every colony in the Dominion has called back its old assembly and taken its old charter out of hiding, and all of them swear that they are perfectly loyal. We can accept what has happened, or send the regiments to undo it.",
-         [("Let them have their old colonies back.", "add_prestige = -5\n" + gset("dominion_fell") + "FROM = {\n\tdc_merge_split = yes\n\tclr_country_flag = dc_rail_revolting\n\tset_variable = { which = dc_griev value = 5 }\n\tadd_liberty_desire = -25\n}\n", 97),
-          ("The Dominion will be restored by force.", "add_years_of_income = -0.25\nFROM = {\n\tclr_country_flag = dc_rail_revolting\n\tchange_variable = { which = dc_griev value = 25 }\n\tadd_liberty_desire = 30\n\tcapital_scope = { spawn_rebels = { type = nationalist_rebels size = 2 } }\n}\n" + log("the Dominion is held by force"), 3)], "REVOLUTION", "FROM = { is_subject_of = ROOT has_country_flag = dc_rail_revolting }"))
+    # April 1689: the people rise (dc_ne.22 in gen_new_england.py)
     a(ev("dc_rail.14", "A New Charter for Massachusetts", "The new government at home has had time to think. The old charters of Connecticut and Rhode Island may stand. Massachusetts, though, will have a new one: its governor will be named by the crown, men will vote by their property and not by their church, and the eastern settlements in Maine will be ruled from Boston.",
          [("Seal it.", "dc_rail_new_charter = yes\n" + anger(-5, -5), 97), ("Maine shall stay on its own.", "add_prestige = 2\n", 3)], "PARLIAMENT" if False else "BIG_BOOK"))
 
@@ -706,7 +724,7 @@ def events():
         a(ev(eid, title, text, [(yes, f"add_adm_power = -25\ndc_merge_do_{u} = yes\n", 95), (never, "add_stability = 1\n", 5)], pic))
 
     # ---- merged colonies
-    a(hidden("dc_merge.1", "yearly, for a merged colony: do they still miss their charters?", "random = { chance = 8 country_event = { id = dc_merge.2 } }\n", "has_country_flag = dc_merged is_subject = yes is_at_war = no liberty_desire = 40 NOT = { AND = { has_country_flag = dc_merged_new_england has_global_flag = dc_rail_on NOT = { is_year = 1690 } } }"))
+    a(hidden("dc_merge.1", "yearly, for a merged colony: do they still miss their charters?", "random = { chance = 8 country_event = { id = dc_merge.2 } }\n", "has_country_flag = dc_merged is_subject = yes is_at_war = no liberty_desire = 40 NOT = { AND = { has_country_flag = dc_merged_new_england overlord = { dc_rev_british = yes } } }"))
     a(ev("dc_merge.2", "The Old Colonies", "It is years since our colonies were made into one, and it still does not feel like one. The coast pays for roads in the hills, the hills are governed by men who have never seen them, and in every town somebody keeps the old seal in a drawer. This week they brought the seals out and met in a field to demand their own assemblies back.",
          [("Send their demands across the ocean.", "add_liberty_desire = 5\noverlord = { country_event = { id = dc_merge.3 } }\n" + log("a merged colony protests"), ai(60, [(1.5, "liberty_desire = 60")])), ("One colony is stronger than many.", "add_stability = -1\nadd_liberty_desire = -5\n", 40)], "ANGRY_MOB", "is_subject = yes"))
     a(ev("dc_merge.3", "Too Large to Govern", "The people of [From.GetName] want to be separate colonies again. They were easier to tax when they were one, but they were easier to please when they were many.",
@@ -785,7 +803,7 @@ def decisions():
 		potential = {{
 			num_of_subjects = 2
 			is_subject = no
-			dc_merge_two_{u} = yes
+			dc_merge_two_{u} = yes{chr(10) + "			NOT = { dc_rev_british = yes }	# dc_ne_dominion in gen_new_england.py" if u == "new_england" else ""}
 		}}
 		allow = {{
 			is_at_war = no
