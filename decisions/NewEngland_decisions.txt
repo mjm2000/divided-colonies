@@ -2,6 +2,7 @@ country_decisions = {
 #Unite new england
 unite_new_england = {
 	potential = {
+	always = no	# unfinished: no name and no effect. dc_merge_new_england (gen_railroad.py) unites New England
 	is_random_new_world = no
 	any_country = {
 		is_colonial_nation_of = root
