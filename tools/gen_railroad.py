@@ -17,6 +17,12 @@ dc_merge  A mother country can make one colony of all it has in a region, and ta
 France's aims are those of the time: the Ohio, which Versailles would not share in the talks of
 1755, and the road from Canada to Louisiana; all that was lost at Utrecht (Acadia, Newfoundland,
 Hudson Bay); and New York, after the plan of Callieres that Louis XIV approved in 1689.
+The start of 1763 (dc_rail.80 on): Britain has won, and owes 140 million pounds. Two numbers follow the crown
+(dc_rail_crown) from the Proclamation on: dc_act_temper, the temper of America, which every act raises and every
+concession lowers, and dc_act_debt, in millions, which taxes in America lower a little and taxes at home more. Tea
+goes into the harbour, a congress meets and Lexington happens only if the temper is high enough (TEMPER); if there
+is no war by 1776 the empire is kept (dc_rail.95). A game without the flag dc_rail_temper (a save from before this,
+or the start of 1775) goes by the old rules.
 Tag names stay in common/scripted_*: gen_formables.py reads decisions/ and events/ for used tags.
 Nothing is sent with a delay (see gen_army.py).
 """
@@ -306,6 +312,54 @@ dc_rail_begin = {
 	}
 	hidden_effect = { log = "DCX history is on its rails" }
 }
+# ROOT, the British crown, from the peace of 1763 on
+dc_act_begin = {
+	if = {
+		limit = { NOT = { has_global_flag = dc_rail_temper } }
+		set_global_flag = dc_rail_temper
+		set_country_flag = dc_rail_crown
+		set_variable = { which = dc_act_temper value = 0 }
+		set_variable = { which = dc_act_debt value = 140 }
+		dc_act_weigh_debt = yes
+	}
+}
+# what the debt does to the crown
+dc_act_weigh_debt = {
+	hidden_effect = {
+		if = {
+			limit = { check_variable = { which = dc_act_debt value = 120 } }
+			remove_country_modifier = dc_act_debt_light
+			add_country_modifier = { name = dc_act_debt_heavy duration = -1 }
+		}
+		else_if = {
+			limit = { check_variable = { which = dc_act_debt value = 90 } }
+			remove_country_modifier = dc_act_debt_heavy
+			add_country_modifier = { name = dc_act_debt_light duration = -1 }
+		}
+		else = {
+			remove_country_modifier = dc_act_debt_heavy
+			remove_country_modifier = dc_act_debt_light
+		}
+	}
+}
+# the first day of the start of 1763: seven years of war on credit
+dc_act_bills = {
+	add_inflation = 5
+	add_war_exhaustion = 4
+%(loans)s}
+# a loan brings its money with it (after the event that took it), and that was spent on the war
+dc_act_spent = {
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = dc_act_unpaid treasury = 1000 }
+			clr_country_flag = dc_act_unpaid
+			while = {
+				limit = { treasury = 100 }
+				add_treasury = -50
+			}
+		}
+	}
+}
 # January 1756: old enemies become friends
 dc_rail_reversal = {
 	if = {
@@ -380,7 +434,7 @@ dc_rail_peace = {
 		%(B)s = { white_peace = %(F)s }
 	}
 }
-""" % dict(B=B, F=F))
+""" % dict(B=B, F=F, loans="\tadd_loan = { interest_modifier = 0 duration = 120 }\n" * 12))
     east = "OR = { " + " ".join(f"colonial_region = colonial_{r}" for r in FRENCH_REGIONS + THIRTEEN + ["florida"]) + f" {provinces(LOUISIANA_EAST)} }}"
     o.append("# Paris 1763 as it was: Canada and all east of the Mississippi to Britain, Louisiana to Spain, Florida to Britain\ndc_rail_paris_british = {\n" + ind(hide("dc_rail_paris_b_tt", 
         "dc_rail_peace = yes\n" + cede(east, B, F)
@@ -425,11 +479,31 @@ send = lambda e: f"country_event = {{ id = {e} }}\n"
 to_boston = lambda e: f"random_subject_country = {{\n\tlimit = {{ is_colonial_nation = yes owns = {BOSTON} }}\n\t" + send(e) + "}\n"
 to = lambda t, e: f"{t} = {{ " + send(e).strip() + " }\n"
 at_boston = lambda body: f"{BOSTON} = {{ {body} }}\n"
+FEEL = {}
 def anger(griev, liberty, extra=""):
-    """scope: the mother country. Every colony of the thirteen remembers"""
+    """scope: the mother country. Every colony of the thirteen remembers (one line for the player, not thirty)"""
     g = f"change_variable = {{ which = dc_griev value = {griev} }}" if griev > 0 else f"subtract_variable = {{ which = dc_griev value = {-griev} }}"
-    return f"every_subject_country = {{\n\tlimit = {{ is_colonial_nation = yes dc_rail_thirteen = yes }}\n\t{g}\n\tadd_liberty_desire = {liberty}\n" + ind(extra, 1) + "}\n"
+    got = re.findall(r"add_country_modifier = \{ name = (\w+) duration = (-?\d+) \}", extra)
+    gone = re.findall(r"remove_country_modifier = (\w+)", extra)
+    c = lambda n, u: f"§{'R' if n > 0 else 'G'}{n:+d}{u}§!"
+    text = f"In each of the thirteen colonies: {c(griev, '')} grievance" + (f", {c(liberty, '%')} liberty desire" if liberty else "") + "".join(
+        f", §Y${m}$§! " + ("for good" if int(d) < 0 else f"for {round(int(d) / 365)} years") for m, d in got) + "".join(f", no more §Y${m}$§!" for m in gone) + "."
+    key = f"dc_act_feel_{griev}_{liberty}".replace("-", "m") + "".join(f"_{m}" for m, _ in got) + "".join(f"_no_{m}" for m in gone)
+    assert FEEL.setdefault(key, text) == text, key
+    return (f"custom_tooltip = {key}\nhidden_effect = {{\n\tevery_subject_country = {{\n\t\tlimit = {{ is_colonial_nation = yes dc_rail_thirteen = yes }}\n\t\t{g}\n"
+            + (f"\t\tadd_liberty_desire = {liberty}\n" if liberty else "") + ind(extra, 2) + "\t}\n}\n")
 calm = gset("over") + anger(-40, -25)
+# ---- the acts: the temper of America and the national debt
+TEMPER = {"party": 10, "congress": 16, "war": 20}
+STEPS_T, STEPS_D = set(), set()
+def number(var, key, steps, n):
+    steps.add(n)
+    op = "change_variable" if n > 0 else "subtract_variable"
+    return f"custom_tooltip = {key}_{'up' if n > 0 else 'down'}_{abs(n)}\nhidden_effect = {{ {op} = {{ which = {var} value = {abs(n)} }} }}\n"
+temper = lambda n: number("dc_act_temper", "dc_act_temper", STEPS_T, n)             # scope: the crown
+debt = lambda n: number("dc_act_debt", "dc_act_debt", STEPS_D, n) + "dc_act_weigh_debt = yes\n"
+colony_temper = lambda n: "overlord = { " + temper(n).replace("\n", " ") + "}\n"  # scope: a colony
+angry = lambda k: f"OR = {{ {no('temper')} check_variable = {{ which = dc_act_temper value = {TEMPER[k]} }} }}"
 
 # the beats: (first year, month 1-12, last year, name, what must be true, what happens). ROOT is the British crown.
 WAR_FR = f"{B} = {{ war_with = {F} }}"
@@ -456,19 +530,30 @@ BEATS = [
     (1759, 9, 1760, "quebec_f", SYW + " " + has("syw_war") + " " + has("course_f") + " " + WAR_FR, to(F, "dc_rail.28")),
     (1762, 1, 1762, "miracle", has("syw_war"), "dc_rail_miracle = yes\n"),
 
-    (1763, 10, 1765, "proclamation", CHAIN, send("dc_rail.40")),
+    (1763, 10, 1765, "proclamation", CHAIN, "dc_act_begin = yes\n" + send("dc_rail.40")),
+    (1764, 4, 1765, "sugar", CHAIN, send("dc_rail.83")),
+    (1764, 9, 1765, "currency", CHAIN, send("dc_rail.84")),
     (1765, 3, 1766, "stamp", CHAIN, send("dc_rail.41")),
+    (1765, 5, 1766, "quartering", CHAIN, send("dc_rail.85")),
     (1765, 8, 1767, "liberty_tree", CHAIN + " " + has("stamps"), to_boston("dc_rail.42")),
     (1766, 3, 1768, "repeal", CHAIN + " " + has("stamps") + " " + has("sons"), send("dc_rail.43")),
     (1767, 6, 1769, "townshend", CHAIN, send("dc_rail.44")),
     (1768, 10, 1770, "redcoats", CHAIN + " " + has("duties"), send("dc_rail.45")),
     (1770, 3, 1772, "massacre", CHAIN + " " + has("troops"), to_boston("dc_rail.46")),
+    (1770, 4, 1772, "one_duty", CHAIN + " " + has("duties"), send("dc_rail.86")),
+    (1772, 6, 1773, "gaspee", CHAIN + " " + has("temper") + " " + has("duties"), send("dc_rail.87")),
+    (1772, 7, 1773, "credit", CHAIN + " " + has("temper") + " check_variable = { which = dc_act_debt value = 100 }", send("dc_rail.88")),
     (1773, 5, 1774, "tea_act", CHAIN, send("dc_rail.47")),
-    (1773, 12, 1774, "tea_party", CHAIN + " " + has("tea") + " " + has("sons"), to_boston("dc_rail.48")),
+    (1773, 12, 1774, "tea_party", CHAIN + " " + has("tea") + " " + has("sons") + " " + angry("party"), to_boston("dc_rail.48")),
     (1774, 3, 1775, "acts", CHAIN + " " + has("party"), send("dc_rail.49")),
-    (1774, 9, 1775, "first_congress", CHAIN + " " + has("intolerable"), to_boston("dc_rail.50")),
+    (1774, 5, 1774, "government", CHAIN + " " + has("intolerable"), send("dc_rail.89")),
+    (1774, 6, 1774, "justice", CHAIN + " " + has("intolerable"), send("dc_rail.90")),
+    (1774, 7, 1774, "quartering2", CHAIN + " " + has("intolerable"), send("dc_rail.91")),
+    (1774, 8, 1774, "quebec", CHAIN + " " + has("intolerable") + " any_subject_country = { is_colonial_nation = yes capital_scope = { colonial_region = colonial_lowercanada } }", send("dc_rail.92")),
+    (1774, 9, 1775, "first_congress", CHAIN + " " + has("intolerable") + " " + angry("congress"), to_boston("dc_rail.50")),
     (1775, 2, 1775, "north", CHAIN + " " + has("congress") + " NOT = { is_month = 3 }", send("dc_rail.51")),
-    (1775, 4, 1776, "lexington", CHAIN + " " + has("congress"), to_boston("dc_rail.52")),
+    (1775, 4, 1776, "lexington", CHAIN + " " + has("congress") + " " + angry("war"), to_boston("dc_rail.52")),
+    (1776, 1, 1777, "kept", CHAIN + " " + has("temper"), send("dc_rail.95")),
 
     (1775, 6, 1776, "washington", REBELS, "random_country = {\n\tlimit = { has_country_flag = dc_rev_leader war_with = ROOT }\n\t" + send("dc_rail.53") + "}\n"),
     (1776, 7, 1777, "declaration", REBELS, "random_country = {\n\tlimit = { has_country_flag = dc_rev_leader war_with = ROOT }\n\t" + send("dc_rail.54") + "}\n"),
@@ -562,33 +647,33 @@ def events():
 
     # ---- the road to revolution
     a(ev("dc_rail.40", "The Proclamation Line", "The war has left us a continent and a mountain of debt. In the west the chief Pontiac has taken nine forts, and every new cabin beyond the mountains brings the next war closer. The ministers have drawn a line along the crest of the Appalachians. East of it lie the colonies, and west of it lies the land of the Indians. Those who have already crossed must come back.",
-         [("Draw the line.", "add_stability = 1\n" + anger(8, 5, "add_country_modifier = { name = dc_rail_line duration = 5475 }\n") + log("the proclamation line"), 97), ("Let them settle where they like.", "add_years_of_income = -0.25\n" + anger(-8, -5, "add_country_modifier = { name = dc_rail_frontier duration = 5475 }\n"), 3)], "COLONIZATION"))
+         [("Draw the line.", "add_stability = 1\n" + anger(8, 5, "add_country_modifier = { name = dc_rail_line duration = 5475 }\n") + temper(1) + log("the proclamation line"), 97), ("Let them settle where they like.", "add_years_of_income = -0.25\n" + temper(-1) + anger(-8, -5, "add_country_modifier = { name = dc_rail_frontier duration = 5475 }\n") + log("no proclamation line"), 3)], "COLONIZATION"))
     a(ev("dc_rail.41", "The Stamp Act", "Ten thousand soldiers guard America, and people at home pay for them. It seems only fair that the colonies should carry part of the cost. The bill is simple: every newspaper, every will, every licence and every pack of cards must bear a stamp. The House was half empty when it passed. One colonel, who had fought at Quebec, warned that these people were sons of liberty.",
-         [("Pass it.", "add_years_of_income = 0.25\n" + gset("stamps") + anger(14, 10, "add_country_modifier = { name = dc_rev_taxed duration = 1095 }\n") + log("the Stamp Act"), 97),
-          ("Ask their assemblies to raise the money.", "add_years_of_income = -0.1\nadd_dip_power = -25\n" + anger(-10, -8) + log("no stamps"), 3)], "BIG_BOOK"))
+         [("Pass it.", "add_years_of_income = 0.25\n" + gset("stamps") + anger(14, 10, "add_country_modifier = { name = dc_rev_taxed duration = 1095 }\n") + temper(3) + debt(-5) + log("the Stamp Act"), 97),
+          ("Ask their assemblies to raise the money.", "add_years_of_income = -0.1\nadd_dip_power = -25\n" + anger(-10, -8) + temper(-2) + log("no stamps"), 3)], "BIG_BOOK"))
     a(ev("dc_rail.42", "The Sons of Liberty", "They are shopkeepers and printers, a brewer, a silversmith, and half the men who work on the wharves. They meet under a great elm and call themselves the Sons of Liberty. Last night they hanged the stamp agent in effigy, tore down his office and burned it on a hill. He resigned this morning. Every other colony has sent for a copy of their oath.",
-         [("No taxation without representation!", gset("sons") + "change_variable = { which = dc_griev value = 12 }\nadd_liberty_desire = 10\nadd_country_modifier = { name = dc_rail_sons duration = 5475 }\n" + at_boston("add_province_modifier = { name = dc_rail_tree duration = 5475 }") + log("the Sons of Liberty"), 98),
+         [("No taxation without representation!", gset("sons") + "change_variable = { which = dc_griev value = 12 }\nadd_liberty_desire = 10\nadd_country_modifier = { name = dc_rail_sons duration = 5475 }\n" + at_boston("add_province_modifier = { name = dc_rail_tree duration = 5475 }") + colony_temper(1) + log("the Sons of Liberty"), 98),
           ("The governor will have them arrested.", "add_stability = -1\nsubtract_variable = { which = dc_griev value = 15 }\nadd_liberty_desire = -10\n" + at_boston("add_unrest = 5") + log("the Sons of Liberty are broken up"), 2)], "STREET_SPEECH", "is_colonial_nation = yes is_subject = yes"))
     a(ev("dc_rail.43", "The Stamps Are Burned", "Not one stamp has been sold in America. The agents have resigned, the courts are shut, and our merchants are losing the colonial trade and besieging Parliament. We could repeal the act and in the same hour declare our right to tax them in all cases whatsoever. Nobody will read that part until later.",
-         [("Repeal it, and declare our right.", "add_prestige = -5\n" + anger(-8, -8, "remove_country_modifier = dc_rev_taxed\n") + log("the Stamp Act is repealed"), 97),
-          ("Enforce it with bayonets.", anger(18, 15) + gset("troops") + log("the Stamp Act stands"), 2),
+         [("Repeal it, and declare our right.", "add_prestige = -5\n" + anger(-8, -8, "remove_country_modifier = dc_rev_taxed\n") + temper(-2) + log("the Stamp Act is repealed"), 97),
+          ("Enforce it with bayonets.", anger(18, 15) + gset("troops") + temper(4) + log("the Stamp Act stands"), 2),
           ("Offer them seats in Parliament.", "add_adm_power = -100\nadd_stability = -1\n" + calm + anger(-10, -10, "add_country_modifier = { name = dc_rev_seats duration = 9125 }\nremove_country_modifier = dc_rev_taxed\n") + log("America sits in Parliament"), 1)], "STREET_SPEECH"))
     a(ev("dc_rail.44", "The Townshend Duties", "The Chancellor has found a tax the Americans cannot object to. They say they will not pay taxes inside their country, so he will collect his in their harbours, on glass, lead, paint, paper and tea. The money will pay the governors, who will then no longer need to ask the assemblies for anything. He is very pleased with himself.",
-         [("Champagne Charlie has done it again.", "add_years_of_income = 0.2\n" + gset("duties") + anger(12, 8) + log("the Townshend duties"), 97), ("Let sleeping colonies lie.", anger(-10, -8), 3)], "TRADEGOODS"))
+         [("Champagne Charlie has done it again.", "add_years_of_income = 0.2\n" + gset("duties") + anger(12, 8) + temper(2) + debt(-5) + log("the Townshend duties"), 97), ("Let sleeping colonies lie.", anger(-10, -8) + temper(-2) + log("no Townshend duties"), 3)], "TRADEGOODS"))
     a(ev("dc_rail.45", "Redcoats in Boston", "The customs officers of Boston have fled to a warship. Their crime was to seize a sloop full of Mr. Hancock's untaxed wine. They write that the town is in the hands of the Sons of Liberty, and that no law can be kept there without soldiers.",
-         [("Land two regiments.", gset("troops") + anger(8, 8) + at_boston("add_province_modifier = { name = dc_rail_garrison duration = 2190 }") + log("redcoats in Boston"), 97), ("Call the officers home.", "add_prestige = -10\n" + anger(-12, -8), 3)], "MILITARY_CAMP"))
+         [("Land two regiments.", gset("troops") + anger(8, 8) + at_boston("add_province_modifier = { name = dc_rail_garrison duration = 2190 }") + temper(2) + log("redcoats in Boston"), 97), ("Call the officers home.", "add_prestige = -10\n" + anger(-12, -8) + temper(-2) + log("no redcoats in Boston"), 3)], "MILITARY_CAMP"))
     a(ev("dc_rail.46", "The Boston Massacre", "There is snow in King Street. A crowd has a sentry backed against the customs house and is pelting him with ice and oyster shells. Eight soldiers come to help him, and someone shouts a word that sounds like fire. Five men are dead. The first to fall was Crispus Attucks, a sailor, the son of an African father and a native mother. By morning Paul Revere is already cutting the picture into copper.",
-         [("Let every colony see this picture.", "change_variable = { which = dc_griev value = 18 }\nadd_liberty_desire = 15\n" + gset("sons") + at_boston("add_province_modifier = { name = dc_rev_outrage duration = 1825 }") + "overlord = { " + anger(8, 6).replace("\n", " ").replace("\t", "") + "}\n" + log("the Boston Massacre"), 80),
-          ("Mr. Adams will defend the soldiers in court.", "add_prestige = 5\nadd_stability = 1\nchange_variable = { which = dc_griev value = 10 }\nadd_liberty_desire = 8\n" + log("the Boston Massacre: a fair trial"), 20)], "ANGRY_MOB", "is_colonial_nation = yes is_subject = yes"))
+         [("Let every colony see this picture.", "change_variable = { which = dc_griev value = 18 }\nadd_liberty_desire = 15\n" + gset("sons") + at_boston("add_province_modifier = { name = dc_rev_outrage duration = 1825 }") + "overlord = { " + anger(8, 6).replace("\n", " ").replace("\t", "") + "}\n" + colony_temper(2) + log("the Boston Massacre"), 80),
+          ("Mr. Adams will defend the soldiers in court.", "add_prestige = 5\nadd_stability = 1\nchange_variable = { which = dc_griev value = 10 }\nadd_liberty_desire = 8\n" + colony_temper(1) + log("the Boston Massacre: a fair trial"), 20)], "ANGRY_MOB", "is_colonial_nation = yes is_subject = yes"))
     a(ev("dc_rail.47", "The Tea Act", "The East India Company has seventeen million pounds of tea and no money. If it may sell directly to America, its tea will be cheaper than what the smugglers bring, even with threepence of duty on it. The Company would be saved, the Americans would have cheap tea, and they would have admitted that we can tax them. It is hard to see what could go wrong.",
-         [("Cheap tea for everyone.", "add_mercantilism = 1\n" + gset("tea") + anger(8, 6) + log("the Tea Act"), 97), ("Take off the threepence.", "add_years_of_income = -0.1\n" + anger(-12, -8) + log("untaxed tea"), 3)], "TRADEGOODS"))
+         [("Cheap tea for everyone.", "add_mercantilism = 1\n" + gset("tea") + anger(8, 6) + temper(2) + debt(-2) + log("the Tea Act"), 97), ("Take off the threepence.", "add_years_of_income = -0.1\n" + anger(-12, -8) + temper(-2) + log("untaxed tea"), 3)], "TRADEGOODS"))
     a(ev("dc_rail.48", "The Boston Tea Party", "Three ships full of taxed tea lie at Griffin's Wharf. The governor will not let them leave, and the town will not let them unload. On a December night, Samuel Adams tells a packed meeting house that nothing more can be done to save the country. It seems to be a signal. Some sixty men with blankets on their shoulders and soot on their faces walk down to the harbour with hatchets.",
-         [("Boston harbour a teapot tonight!", gset("party") + "add_prestige = 10\nchange_variable = { which = dc_griev value = 15 }\nadd_liberty_desire = 15\n" + log("the Boston Tea Party"), 98), ("Send the ships back, and keep the peace.", "subtract_variable = { which = dc_griev value = 5 }\nadd_liberty_desire = -5\n" + log("the tea goes home"), 2)], "HARBOUR", "is_colonial_nation = yes is_subject = yes"))
-    a(ev("dc_rail.49", "The Coercive Acts", "Ten thousand pounds' worth of tea is at the bottom of Boston harbour. Even our friends of America say that this was too much. The ministers want to close the port until the tea is paid for, forbid the town meetings, and give Massachusetts a general for a governor. The other colonies, they are sure, will see that it serves Boston right.",
-         [("Close the port of Boston.", gset("intolerable") + anger(15, 15) + "random_subject_country = {\n\tlimit = { is_colonial_nation = yes owns = 968 }\n\tadd_country_modifier = { name = dc_rev_coercion duration = 1825 }\n}\n" + at_boston("add_province_modifier = { name = dc_rail_closed duration = 1825 }") + log("the Coercive Acts"), 97),
+         [("Boston harbour a teapot tonight!", gset("party") + "add_prestige = 10\nchange_variable = { which = dc_griev value = 15 }\nadd_liberty_desire = 15\n" + colony_temper(2) + log("the Boston Tea Party"), 98), ("Send the ships back, and keep the peace.", "subtract_variable = { which = dc_griev value = 5 }\nadd_liberty_desire = -5\n" + log("the tea goes home"), 2)], "HARBOUR", "is_colonial_nation = yes is_subject = yes"))
+    a(ev("dc_rail.49", "The Boston Port Act", "Ten thousand pounds' worth of tea is at the bottom of Boston harbour. Even our friends of America say that this was too much. The ministers want to close the port until the last chest is paid for. No ship may load or unload, not even a ferry with hay. The other colonies, they are sure, will see that it serves Boston right. If this does not help, there are more bills in the drawer.",
+         [("Close the port of Boston.", gset("intolerable") + anger(15, 15) + "random_subject_country = {\n\tlimit = { is_colonial_nation = yes owns = 968 }\n\tadd_country_modifier = { name = dc_rev_coercion duration = 1825 }\n}\n" + at_boston("add_province_modifier = { name = dc_rail_closed duration = 1825 }") + temper(3) + log("the Coercive Acts"), 97),
           ("Let them pay for the tea, and forget it.", "add_prestige = -15\n" + calm + log("the tea is forgiven"), 3)], "ACCUSATION"))
     a(ev("dc_rail.50", "The First Continental Congress", "The other colonies did not think it served Boston right. Rice has come from Carolina, and flour from the Quakers. In Philadelphia, fifty-six men from twelve colonies are sitting in Carpenters' Hall, and most of them have never before met anyone from so far away. The distinctions between Virginians, Pennsylvanians and New Englanders are no more, says Patrick Henry. No British goods will be bought or used until the acts are gone. In the villages, the militia drills on the green.",
-         [("We will hang together.", gset("congress") + "add_prestige = 10\nchange_variable = { which = dc_griev value = 15 }\nadd_liberty_desire = 15\noverlord = { " + anger(15, 15, "add_country_modifier = { name = dc_rail_resolve duration = 3650 } ").replace("\n", " ").replace("\t", "") + "}\n" + log("the First Continental Congress"), 98),
+         [("We will hang together.", gset("congress") + "add_prestige = 10\nchange_variable = { which = dc_griev value = 15 }\nadd_liberty_desire = 15\noverlord = { " + anger(15, 15, "add_country_modifier = { name = dc_rail_resolve duration = 3650 } ").replace("\n", " ").replace("\t", "") + "}\n" + colony_temper(2) + log("the First Continental Congress"), 98),
           ("Pay for the tea.", "add_years_of_income = -1\noverlord = { " + calm.replace("\n", " ").replace("\t", "") + "}\n" + log("Boston pays"), 2)], "DEBATE_REPUBLICAN", "is_colonial_nation = yes is_subject = yes"))
     a(ev("dc_rail.51", "The Last Chance", "Lord North has drafted a resolution: a colony that pays for its own defence need not be taxed. Mr. Burke wants to go much further, and has talked for three hours about freedom and fellow feeling. General Gage writes from Boston that he needs twenty thousand men, and has been sent an order to use the three thousand he has.",
          [("Gage has his orders.", anger(5, 5) + log("Gage has his orders"), 98), ("Mr. Burke is right. No taxes, and no troops.", "add_prestige = -20\nadd_stability = -1\n" + calm + anger(-20, -20, "add_country_modifier = { name = dc_rev_seats duration = 9125 }\n") + log("conciliation with the colonies"), 2)], "DEBATE_REPUBLICAN"))
@@ -632,12 +717,67 @@ def events():
              "ai = no is_year = 1775 NOT = { is_year = 1776 } NOT = { has_global_flag = dc_rail_side } has_global_flag = dc_rail_war dc_rev_british = yes is_subject = no any_country = { has_country_flag = dc_rev_leader }", "\tmean_time_to_happen = { days = 1 }\n"))
     a(ev("dc_rail.71", "Which Side Are You On?", "The colonies have risen. From here you can lead the empire that must bring them back across three thousand miles of ocean, or you can cross the ocean yourself and lead the rebels.",
          [("I stand with the king.", "add_stability = 1\n", 1), ("I stand with the colonies.", log("the player joins the rebels") + "switch_tag = event_target:dc_rail_leader\n", 0, "has_saved_event_target = dc_rail_leader")], "REVOLUTION", "", leader))
+
+    # ---- the start of 1763, the acts that were missing, and the empire that might have been
+    a(hidden("dc_rail.80", "the start of 1763, on the first day (ROOT: the British crown)",
+             "set_global_flag = dc_rev_asked\n" + FREE + "dc_rail_begin = yes\n" + gset("syw_done") + "dc_rail_actors = yes\ndc_act_begin = yes\ndc_act_bills = yes\nset_country_flag = dc_act_unpaid\n" + send("dc_rail.81") + "country_event = { id = dc_rail.79 days = 1 }\n" + log("1763: the bills of victory"),
+             f"dc_rail_empire = yes is_year = 1763 NOT = {{ is_year = 1764 }} {no('temper')}"))
+    a(hidden("dc_rail.79", "the next day: the borrowed money is long gone (nothing changes its tag on the first day of 1763)", "dc_act_spent = yes\n", "has_country_flag = dc_act_unpaid"))
+    home = {"land": debt(-15) + temper(-1) + "add_stability = -1\nset_country_flag = dc_act_land\n" + "add_country_modifier = { name = dc_act_land_tax duration = 3650 }\n",
+            "army": debt(-10) + temper(-1) + "set_country_flag = dc_act_army\n" + "add_country_modifier = { name = dc_act_retrenched duration = 3650 }\n"}
+    a(ev("dc_rail.81", "The Price of Victory", "The bells have stopped. In seven years we have taken Canada, Florida, Bengal and the Ohio, and nobody in Europe can remember a victory like it. This morning the Treasury sent over the bill. We owe a hundred and forty million pounds, twice as much as before the war, and the interest alone eats more than half of what comes in. Ten thousand soldiers must stay in America to guard what we have won.\\n\\nMost of the ministers think that the colonists should pay for it. Hardly a man among them is taxed at all, and the war was fought for them. A few old members shake their heads and say that nobody has ever tried it.\\n\\n§YWatch the temper of America and the national debt with the decision 'The State of the Empire'. If the temper stays low, there will be no revolution.§!",
+         [("America must carry its share.", "dc_act_spent = yes\nadd_prestige = 5\n" + log("1763: America must pay"), 97), ("The gentlemen of England will pay, as they always have.", "dc_act_spent = yes\n" + home["land"] + log("1763: England pays"), 2), ("Bring the ten thousand home.", "dc_act_spent = yes\n" + home["army"] + log("1763: the regiments come home"), 1)], "ECONOMY"))
+    numbers = f"\\n\\nThe temper of America: §Y[Root.dc_act_temper.GetValue]§!\\nTaxed tea is thrown into the harbour from {TEMPER['party']}, the colonies call a congress from {TEMPER['congress']}, and there can be war from {TEMPER['war']}.\\n\\nThe national debt: §Y[Root.dc_act_debt.GetValue]§! million pounds\\nIt presses hard from 120, and is a burden from 90."
+    at = lambda k: f"check_variable = {{ which = dc_act_temper value = {k} }}"
+    a(ev("dc_rail.82", "The State of the Empire", [(at(TEMPER["congress"]), "§RAmerica is close to war.§! Delegates ride from colony to colony, and in the villages the militia drills on the green." + numbers),
+                                                 (at(TEMPER["party"]), "§RAmerica is angry.§! Merchants have stopped buying our goods, and the customs officers do not go out after dark." + numbers),
+                                                 (at(4), "§YAmerica is uneasy.§! The assemblies send petitions, and the newspapers have begun to print them." + numbers),
+                                                 ("", "§GAmerica is fond of us.§! In the taverns of Boston they drink the king's health and complain about the roads." + numbers)],
+         [("Thank you, that will be all.", "", 1)], "ADVISOR"))
+    a(ev("dc_rail.83", "The Sugar Act", "There has been a duty on foreign molasses for thirty years, and in all that time no New Englander has paid it. It is cheaper to bribe the customs man. Mr. Grenville's idea is to halve the duty and really collect it. There will be bonds, papers in three copies, and a court in Halifax without a jury. The rum distillers of Rhode Island say that they are ruined.",
+         [("Halve it, and collect it.", "add_years_of_income = 0.1\n" + anger(5, 4) + temper(1) + debt(-5) + log("the Sugar Act"), 97), ("The customs man has a family to feed.", "add_years_of_income = -0.05\n" + anger(-5, -4) + temper(-1) + log("no Sugar Act"), 3)], "TRADEGOODS"))
+    a(ev("dc_rail.84", "The Currency Act", "The colonies have no silver, so they print money. Virginia's paper has lost a third of its worth, and our merchants are being paid in it. They want it forbidden from New Hampshire to Georgia. The colonists ask how they are to pay new taxes in silver if there is no silver, and nobody at the Treasury has an answer.",
+         [("No more paper money.", "add_mercantilism = 1\n" + anger(4, 4) + temper(1) + log("the Currency Act"), 97), ("Let them print, within reason.", "add_inflation = 1\n" + anger(-5, -4) + temper(-1) + log("no Currency Act"), 3)], "MERCHANTS_TALKING"))
+    a(ev("dc_rail.85", "The Quartering Act", "General Gage has regiments in New York and nowhere to put them. By this act the colonies must find them barracks, or inns, or empty barns, and give them firewood, candles, vinegar, salt, and five pints of small beer a day. It is not much to ask. New York's assembly says that it is a tax with a red coat on.",
+         [("Five pints, and a candle.", "add_yearly_manpower = 0.1\n" + anger(4, 3) + temper(1) + debt(-2) + log("the Quartering Act"), 97), ("The army will pay for its own beer.", "add_years_of_income = -0.1\n" + anger(-5, -3) + temper(-1) + log("no Quartering Act"), 3)], "MILITARY_CAMP"))
+    a(ev("dc_rail.86", "One Duty, for Principle", "The duties on glass, lead, paint and paper have earned less than it costs to collect them, and nobody in America is buying anything British. Lord North proposes to take them all off but one. The threepence on tea should stay, so that nobody can say that we gave up the right. In the cabinet, the vote was five to four.",
+         [("Keep the threepence.", anger(-4, -4) + temper(-1) + log("the duty on tea stays"), 97), ("Take them all off. A right we cannot use is worth nothing.", "add_prestige = -10\nadd_years_of_income = -0.1\nclr_global_flag = dc_rail_duties\n" + anger(-15, -12) + temper(-4) + log("all duties are repealed"), 3)], "DEBATE_REPUBLICAN"))
+    a(ev("dc_rail.87", "The Burning of the Gaspee", "The customs schooner Gaspee was the most hated ship in Narragansett Bay. Chasing a packet boat, she ran on a sandbank. That night eight longboats rowed out from Providence, led by some of the first gentlemen of the town. They shot her captain in the groin, put the crew ashore and burned her to the water. A thousand people know who did it, and there is not one witness.",
+         [("Bring them to England and hang them.", "add_prestige = 2\n" + anger(5, 4) + temper(1) + log("the Gaspee commission"), 97), ("Let a jury in Rhode Island look into it.", "add_prestige = -8\n" + anger(-4, -3) + temper(-1) + log("the Gaspee is forgotten"), 3)], "NAVAL_MILITARY"))
+    a(ev("dc_rail.88", "The Credit Crisis", "A Scottish banker who had bet against the East India Company has run away to France. In the week since, ten banks in London have closed, and nearly every one in Edinburgh. The planters of Virginia are being asked to pay all their debts at once. The Company cannot pay either, and the state, which owes more than any of them, can lend it nothing without borrowing.",
+         [("Borrow it, and lend it to them.", "add_loan = { interest_modifier = 0 duration = 60 }\n" + debt(5) + log("the credit crisis: a loan"), 80), ("Let the bankers fall.", "add_stability = -1\nadd_years_of_income = -0.25\n" + log("the credit crisis: the banks fall"), 20)], "MERCHANTS_TALKING"))
+    a(ev("dc_rail.89", "The Massachusetts Government Act", "The second bill concerns the town that started it. The council of Massachusetts will be named by the king and not elected. Sheriffs will choose the juries. A town may meet once a year, to elect its officers, and may talk about nothing else. The charter that their grandfathers were so proud of will be a piece of parchment.",
+         [("Too much democracy has done this.", anger(8, 8) + temper(2) + log("the Massachusetts Government Act"), 97), ("A charter is a promise.", "add_prestige = -5\n" + anger(-6, -6) + temper(-1) + log("the charter stands"), 3)], "BIG_BOOK"))
+    a(ev("dc_rail.90", "The Administration of Justice Act", "No officer of the crown can hope for a fair jury in Boston. If one of them kills a man while doing his duty, the governor may now send him to be tried in another colony, or in England. We think it is only fair. Colonel Washington calls it the Murder Act.",
+         [("Our officers must be protected.", anger(5, 5) + temper(1) + log("the Administration of Justice Act"), 97), ("Boston gave Captain Preston a fair trial.", "add_prestige = -3\n" + anger(-5, -5) + temper(-1) + log("no Murder Act"), 3)], "ACCUSATION"))
+    a(ev("dc_rail.91", "The New Quartering Act", "The old act let the colonies choose where to put our soldiers, and Boston put them on an island in the harbour. By the new one a governor may take any empty house, barn or building in the town, in any of the colonies.",
+         [("Billet them in the town.", anger(4, 4) + temper(1) + log("the second Quartering Act"), 97), ("The island will do.", "add_years_of_income = -0.05\n" + anger(-4, -4) + temper(-1) + log("no second Quartering Act"), 3)], "MILITARY_CAMP"))
+    canada = lambda n: f"every_subject_country = {{\n\tlimit = {{ is_colonial_nation = yes capital_scope = {{ {regions(['lowercanada', 'uppercanada'])} }} }}\n\tadd_liberty_desire = {n}\n}}\n"
+    a(ev("dc_rail.92", "The Quebec Act", "The governor of Quebec has been asking for this for years. His seventy thousand Frenchmen should keep their church, their priests and their law, and the province should reach down to the Ohio as it did under the French king. It is wise and generous. But in New England they see Popery on the frontier and a governor without an assembly, and the land companies of Virginia see their Ohio given away.",
+         [("Quebec will be loyal for a hundred years.", canada(-25) + anger(6, 5) + temper(1) + log("the Quebec Act"), 97), ("Not this year.", canada(10) + anger(-4, -3) + temper(-1) + log("no Quebec Act"), 3)], "RELIGION"))
+    keep = calm + "clr_global_flag = dc_rail_intolerable\n"
+    a(ev("dc_rail.95", "An Empire Kept", "There was a time when sensible people thought that it would come to blows. Instead, Doctor Franklin has come home from London in a good temper, and the last of the committees of correspondence has broken up because nobody wrote to it. Mr. Adams has gone back to his brewery. The colonies grow by half every twenty years, and one day there will be more Englishmen on that side of the ocean than on this one.\\n\\nMr. Galloway of Philadelphia has an idea for that day. The colonies should have a grand council of their own, and no law about America would count unless both houses agreed to it.",
+         [("Give America its own parliament.", "add_prestige = 25\nadd_stability = 1\nadd_adm_power = -50\n" + keep + anger(-10, -15, "add_country_modifier = { name = dc_act_union duration = -1 }\n") + "add_country_modifier = { name = dc_act_two_houses duration = 9125 }\n" + log("the empire is kept: a parliament for America"), 60),
+          ("Leave well alone.", "add_prestige = 15\n" + keep + log("the empire is kept"), 40)], "GOOD_WITH_MONARCH"))
+    a(hidden("dc_rail.96", "yearly: the crown pays back a little, or borrows for a war", when("is_at_war = yes", "hidden_effect = { change_variable = { which = dc_act_debt value = 4 } }\n") + block("else", "hidden_effect = { subtract_variable = { which = dc_act_debt value = 2 } }\n") + "dc_act_weigh_debt = yes\n",
+             "has_country_flag = dc_rail_crown"))
     return "".join(E)
 
 def decisions():
     o = [HEAD, "country_decisions = {\n"]
     L("dc_rail_setting_title", "The Rails of History"); L("dc_rail_setting_desc", "Choose again whether the great events of colonial history should come when they came, or whether history should run free.")
     o.append("\tdc_rail_setting = {\n\t\tpotential = {\n\t\t\tai = no\n\t\t\tNOT = { is_year = 1783 }\n\t\t\tNOT = { has_global_flag = dc_rail_over }\n\t\t}\n\t\tallow = { }\n\t\teffect = { country_event = { id = dc_rail.3 } }\n\t\tai_will_do = { factor = 0 }\n\t}\n")
+    CROWN = f"has_country_flag = dc_rail_crown {no('over')} {no('war')} dc_rail_empire = yes"
+    def measure(key, title, text, potential, effect, allow=""):
+        L(f"{key}_title", title); L(f"{key}_desc", text)
+        o.append(block(key, block("potential", f"{CROWN} {potential}\n") + block("allow", allow + "\n") + block("effect", effect) + "ai_will_do = { factor = 0 }\n").replace("\n", "\n\t").join(["\t", ""]).rstrip("\t"))
+    measure("dc_act_state", "The State of the Empire", "Ask the ministers how angry America is, and how much we owe.", "ai = no", send("dc_rail.82"))
+    measure("dc_act_tax_land", "Four Shillings in the Pound", "The gentlemen in Parliament would tax anything before their own land. But every pound that England pays is a pound we need not ask from America.", "NOT = { has_country_flag = dc_act_land }",
+            debt(-15) + temper(-1) + "add_stability = -1\nset_country_flag = dc_act_land\nadd_country_modifier = { name = dc_act_land_tax duration = 3650 }\n" + log("a land tax at home"), "is_at_war = no stability = 0")
+    measure("dc_act_bring_home", "Bring the Regiments Home", "Ten thousand men in America cost as much as the whole Stamp Act was meant to bring in. The colonies guarded themselves well enough before.", "NOT = { has_country_flag = dc_act_army }",
+            debt(-10) + temper(-1) + "set_country_flag = dc_act_army\nadd_country_modifier = { name = dc_act_retrenched duration = 3650 }\n" + log("the regiments come home"), "is_at_war = no")
+    measure("dc_act_company", "The Company's Tribute", "The East India Company governs Bengal and pays its shareholders like princes. It could pay the crown four hundred thousand pounds a year, for as long as it lasts.", "is_year = 1767 NOT = { has_country_flag = dc_act_company }",
+            debt(-10) + "set_country_flag = dc_act_company\nadd_country_modifier = { name = dc_act_tribute duration = 3650 }\n" + log("the Company pays"), "is_at_war = no")
     for u in UNIONS:
         L(f"dc_merge_{u}_title", f"Unite our {OURS.get(u, 'Colonies in ' + LANDS[u])}")
         L(f"dc_merge_{u}_desc", f"All our {OURS.get(u, 'colonies in ' + LANDS[u])} will be merged into one, with one governor and one treasury. It will pay better, and it will not be loved. The colonists may rise to demand their old colonies back.")
@@ -697,6 +837,15 @@ MODIFIERS = {
     "dc_rail_declared": ("Declared Independent", "We hold these truths to be self-evident.", {"land_morale": 0.1, "manpower_recovery_speed": 0.25, "war_exhaustion": -0.05}),
     "dc_rail_intervention": ("The American War", "Our fleet is on the other side of the ocean.", {"naval_morale": 0.1, "naval_forcelimit_modifier": 0.1}),
 }
+MODIFIERS.update({
+    "dc_act_debt_heavy": ("A Hundred and Forty Millions", "The interest alone eats half of what comes in.", {"interest": 2, "global_tax_modifier": -0.15, "land_maintenance_modifier": 0.15, "inflation_reduction": -0.05}),
+    "dc_act_debt_light": ("The National Debt", "It is a burden, but we can carry it.", {"interest": 1, "global_tax_modifier": -0.05, "land_maintenance_modifier": 0.05}),
+    "dc_act_land_tax": ("Four Shillings in the Pound", "The gentlemen of England pay, and complain.", {"global_unrest": 2, "stability_cost_modifier": 0.1}),
+    "dc_act_retrenched": ("The Regiments Came Home", "There are fewer redcoats, and fewer bills.", {"land_forcelimit_modifier": -0.15, "global_manpower_modifier": -0.1}),
+    "dc_act_tribute": ("The Company's Tribute", "Bengal pays for Boston.", {"global_trade_power": -0.05, "global_tax_income": 12}),
+    "dc_act_union": ("A Parliament of Their Own", "No law about America counts unless America agrees.", {"liberty_desire": -30, "global_tax_modifier": 0.1}),
+    "dc_act_two_houses": ("An Empire of Two Houses", "One king, two parliaments, one ocean.", {"diplomatic_reputation": 1, "prestige": 0.5, "global_trade_power": 0.1}),
+})
 PROVINCE_MODIFIERS = {
     "dc_rail_tree": ("The Liberty Tree", "Where the Sons of Liberty meet.", {"local_unrest": 3}),
     "dc_rail_garrison": ("Redcoats in Town", "They drill on the Common.", {"local_unrest": -2, "local_tax_modifier": -0.1}),
@@ -713,7 +862,7 @@ def main():
         "common/event_modifiers/dc_railroad.txt": HEAD + "".join(block(k, "".join(f"{x} = {y}\n" for x, y in m.items())) for k, (_, _, m) in {**MODIFIERS, **PROVINCE_MODIFIERS}.items()),
         "common/opinion_modifiers/dc_railroad.txt": HEAD + "".join(block(k, f"opinion = {v}\nyearly_decay = 2\n") for k, (_, v) in OPINIONS.items()),
         # lists of one name in several files are added together
-        "common/on_actions/dc_railroad_on_actions.txt": HEAD + "on_monthly_pulse = {\n\tevents = { dc_rail.1 }\n}\non_yearly_pulse_3 = {\n\tevents = { dc_merge.1 }\n}\n",
+        "common/on_actions/dc_railroad_on_actions.txt": HEAD + "on_startup = {\n\tevents = { dc_rail.80 }\n}\non_yearly_pulse = {\n\tevents = { dc_rail.96 }\n}\non_monthly_pulse = {\n\tevents = { dc_rail.1 }\n}\non_yearly_pulse_3 = {\n\tevents = { dc_merge.1 }\n}\n",
         "common/cb_types/dc_railroad_cb.txt": HEAD + "cb_dc_rail_empire = {\n\tvalid_for_subject = no\n\tis_triggered_only = yes\n\tmonths = 24\n\n\twar_goal = superiority_dc_rail\n}\n",
         "common/wargoal_types/dc_railroad_goals.txt": HEAD + """superiority_dc_rail = {
 	type = superiority
@@ -753,6 +902,17 @@ def main():
 """,
         "common/bookmarks/dc_american_revolution.txt": HEAD + "bookmark =\n{\n\tname = \"DC_REVOLUTION_NAME\"\n\tdesc = \"DC_REVOLUTION_DESC\"\n\tdate = 1775.4.19\n\n\tcountry = GBR\n\tcountry = FRA\n\tcountry = SPA\n}\n",
     }
+    files["common/bookmarks/dc_price_of_victory.txt"] = HEAD + "bookmark =\n{\n\tname = \"DC_1763_NAME\"\n\tdesc = \"DC_1763_DESC\"\n\tdate = 1763.2.16\n\n\tcountry = GBR\n\tcountry = FRA\n\tcountry = SPA\n}\n"
+    L("DC_1763_NAME", "The Price of Victory"); L("DC_1763_DESC", "It is February 1763. Britain has won the Seven Years' War and an empire in America, and it owes a hundred and forty million pounds. Sugar, stamps, tea: every way to make the colonies pay is a step towards Lexington. Playing Britain, you can take that road as history did, or keep America's temper low, pay the debt at home, and hold the empire together.")
+    # a tooltip does not look up $names$: write them out
+    names = {k: v[0] for k, v in MODIFIERS.items()}
+    names.update(re.findall(r'^ (dc_rev_\w+):\d* "([^"]*)"', open(os.path.join(MOD, "localisation/dc_revolution_l_english.yml"), encoding="utf-8-sig").read(), re.M))
+    for k, text in FEEL.items():
+        L(k, re.sub(r"\$(\w+)\$", lambda m: names[m[1]], text))
+    for n in STEPS_T:
+        L(f"dc_act_temper_{'up' if n > 0 else 'down'}_{abs(n)}", f"The temper of America {'rises' if n > 0 else 'falls'} by §{'R' if n > 0 else 'G'}{abs(n)}§!.")
+    for n in STEPS_D:
+        L(f"dc_act_debt_{'up' if n > 0 else 'down'}_{abs(n)}", f"The national debt {'grows' if n > 0 else 'falls'} by §{'R' if n > 0 else 'G'}{abs(n)}§! million pounds.")
     boston = open(os.path.join(GAME, "history/provinces/968 - Massachusetts.txt"), encoding="cp1252").read()
     boston, n = re.subn(r"1773\.1\.1 = \{[^}]*\}\s*controller = REB \}[^\n]*", "1773.1.1 = { unrest = 0 }", boston)
     assert n == 1, "Boston's history has changed"

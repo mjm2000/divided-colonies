@@ -8,6 +8,7 @@ common/on_actions/dc_railroad_on_actions.txt
 common/cb_types/dc_railroad_cb.txt
 common/wargoal_types/dc_railroad_goals.txt
 common/bookmarks/dc_american_revolution.txt
+common/bookmarks/dc_price_of_victory.txt
 history/provinces/968 - Massachusetts.txt
 localisation/dc_railroad_l_english.yml
 localisation/dc_railroad_l_french.yml

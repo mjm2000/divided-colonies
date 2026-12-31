@@ -110,12 +110,28 @@ country_event = {
 			else_if = {
 				limit = { NOT = { has_global_flag = dc_rail_beat_proclamation } OR = { is_year = 1764 AND = { is_year = 1763 is_month = 9 } } NOT = { is_year = 1766 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
 				set_global_flag = dc_rail_beat_proclamation
+				dc_act_begin = yes
 				country_event = { id = dc_rail.40 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_sugar } OR = { is_year = 1765 AND = { is_year = 1764 is_month = 3 } } NOT = { is_year = 1766 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
+				set_global_flag = dc_rail_beat_sugar
+				country_event = { id = dc_rail.83 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_currency } OR = { is_year = 1765 AND = { is_year = 1764 is_month = 8 } } NOT = { is_year = 1766 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
+				set_global_flag = dc_rail_beat_currency
+				country_event = { id = dc_rail.84 }
 			}
 			else_if = {
 				limit = { NOT = { has_global_flag = dc_rail_beat_stamp } OR = { is_year = 1766 AND = { is_year = 1765 is_month = 2 } } NOT = { is_year = 1767 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
 				set_global_flag = dc_rail_beat_stamp
 				country_event = { id = dc_rail.41 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_quartering } OR = { is_year = 1766 AND = { is_year = 1765 is_month = 4 } } NOT = { is_year = 1767 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
+				set_global_flag = dc_rail_beat_quartering
+				country_event = { id = dc_rail.85 }
 			}
 			else_if = {
 				limit = { NOT = { has_global_flag = dc_rail_beat_liberty_tree } OR = { is_year = 1766 AND = { is_year = 1765 is_month = 7 } } NOT = { is_year = 1768 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_stamps }
@@ -149,12 +165,27 @@ country_event = {
 				}
 			}
 			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_one_duty } OR = { is_year = 1771 AND = { is_year = 1770 is_month = 3 } } NOT = { is_year = 1773 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_duties }
+				set_global_flag = dc_rail_beat_one_duty
+				country_event = { id = dc_rail.86 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_gaspee } OR = { is_year = 1773 AND = { is_year = 1772 is_month = 5 } } NOT = { is_year = 1774 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_temper has_global_flag = dc_rail_duties }
+				set_global_flag = dc_rail_beat_gaspee
+				country_event = { id = dc_rail.87 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_credit } OR = { is_year = 1773 AND = { is_year = 1772 is_month = 6 } } NOT = { is_year = 1774 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_temper check_variable = { which = dc_act_debt value = 100 } }
+				set_global_flag = dc_rail_beat_credit
+				country_event = { id = dc_rail.88 }
+			}
+			else_if = {
 				limit = { NOT = { has_global_flag = dc_rail_beat_tea_act } OR = { is_year = 1774 AND = { is_year = 1773 is_month = 4 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } }
 				set_global_flag = dc_rail_beat_tea_act
 				country_event = { id = dc_rail.47 }
 			}
 			else_if = {
-				limit = { NOT = { has_global_flag = dc_rail_beat_tea_party } OR = { is_year = 1774 AND = { is_year = 1773 is_month = 11 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_tea has_global_flag = dc_rail_sons }
+				limit = { NOT = { has_global_flag = dc_rail_beat_tea_party } OR = { is_year = 1774 AND = { is_year = 1773 is_month = 11 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_tea has_global_flag = dc_rail_sons OR = { NOT = { has_global_flag = dc_rail_temper } check_variable = { which = dc_act_temper value = 10 } } }
 				set_global_flag = dc_rail_beat_tea_party
 				random_subject_country = {
 					limit = { is_colonial_nation = yes owns = 968 }
@@ -167,7 +198,27 @@ country_event = {
 				country_event = { id = dc_rail.49 }
 			}
 			else_if = {
-				limit = { NOT = { has_global_flag = dc_rail_beat_first_congress } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 8 } } NOT = { is_year = 1776 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable }
+				limit = { NOT = { has_global_flag = dc_rail_beat_government } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 4 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable }
+				set_global_flag = dc_rail_beat_government
+				country_event = { id = dc_rail.89 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_justice } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 5 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable }
+				set_global_flag = dc_rail_beat_justice
+				country_event = { id = dc_rail.90 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_quartering2 } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 6 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable }
+				set_global_flag = dc_rail_beat_quartering2
+				country_event = { id = dc_rail.91 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_quebec } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 7 } } NOT = { is_year = 1775 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable any_subject_country = { is_colonial_nation = yes capital_scope = { colonial_region = colonial_lowercanada } } }
+				set_global_flag = dc_rail_beat_quebec
+				country_event = { id = dc_rail.92 }
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_first_congress } OR = { is_year = 1775 AND = { is_year = 1774 is_month = 8 } } NOT = { is_year = 1776 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_intolerable OR = { NOT = { has_global_flag = dc_rail_temper } check_variable = { which = dc_act_temper value = 16 } } }
 				set_global_flag = dc_rail_beat_first_congress
 				random_subject_country = {
 					limit = { is_colonial_nation = yes owns = 968 }
@@ -180,12 +231,17 @@ country_event = {
 				country_event = { id = dc_rail.51 }
 			}
 			else_if = {
-				limit = { NOT = { has_global_flag = dc_rail_beat_lexington } OR = { is_year = 1776 AND = { is_year = 1775 is_month = 3 } } NOT = { is_year = 1777 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_congress }
+				limit = { NOT = { has_global_flag = dc_rail_beat_lexington } OR = { is_year = 1776 AND = { is_year = 1775 is_month = 3 } } NOT = { is_year = 1777 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_congress OR = { NOT = { has_global_flag = dc_rail_temper } check_variable = { which = dc_act_temper value = 20 } } }
 				set_global_flag = dc_rail_beat_lexington
 				random_subject_country = {
 					limit = { is_colonial_nation = yes owns = 968 }
 					country_event = { id = dc_rail.52 }
 				}
+			}
+			else_if = {
+				limit = { NOT = { has_global_flag = dc_rail_beat_kept } is_year = 1776 NOT = { is_year = 1778 } dc_rail_america = yes NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } NOT = { any_country = { dc_rail_newfrance = yes } } has_global_flag = dc_rail_temper }
+				set_global_flag = dc_rail_beat_kept
+				country_event = { id = dc_rail.95 }
 			}
 			else_if = {
 				limit = { NOT = { has_global_flag = dc_rail_beat_washington } OR = { is_year = 1776 AND = { is_year = 1775 is_month = 5 } } NOT = { is_year = 1777 } has_global_flag = dc_rail_war any_country = { dc_rail_rebel = yes war_with = ROOT } }
@@ -300,11 +356,14 @@ country_event = {
 	option = {
 		name = dc_rail.10.b
 		add_prestige = -5
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 10 }
-			add_liberty_desire = -10
+		custom_tooltip = dc_act_feel_m10_m10
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 10 }
+				add_liberty_desire = -10
 
+			}
 		}
 		ai_chance = {
 			factor = 3
@@ -409,11 +468,14 @@ country_event = {
 	option = {
 		name = dc_rail.14.a
 		dc_rail_new_charter = yes
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 5 }
-			add_liberty_desire = -5
+		custom_tooltip = dc_act_feel_m5_m5
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = -5
 
+			}
 		}
 		ai_chance = {
 			factor = 97
@@ -490,11 +552,13 @@ country_event = {
 		name = dc_rail.22.a
 		add_army_tradition = -2
 		add_prestige = -10
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 3 }
-			add_liberty_desire = 0
+		custom_tooltip = dc_act_feel_3_0
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 3 }
 
+			}
 		}
 		ai_chance = {
 			factor = 1
@@ -701,11 +765,14 @@ country_event = {
 		name = dc_rail.33.a
 		add_prestige = -25
 		set_global_flag = dc_rail_over
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 25 }
-			add_liberty_desire = -30
-			add_country_modifier = { name = dc_rail_hemmed duration = 9125 }
+		custom_tooltip = dc_act_feel_m25_m30_dc_rail_hemmed
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 25 }
+				add_liberty_desire = -30
+				add_country_modifier = { name = dc_rail_hemmed duration = 9125 }
+			}
 		}
 		ai_chance = {
 			factor = 1
@@ -722,12 +789,17 @@ country_event = {
 	option = {
 		name = dc_rail.40.a
 		add_stability = 1
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 8 }
-			add_liberty_desire = 5
-			add_country_modifier = { name = dc_rail_line duration = 5475 }
+		custom_tooltip = dc_act_feel_8_5_dc_rail_line
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = 5
+				add_country_modifier = { name = dc_rail_line duration = 5475 }
+			}
 		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
 		hidden_effect = { log = "DCX the proclamation line" }
 		ai_chance = {
 			factor = 97
@@ -736,12 +808,18 @@ country_event = {
 	option = {
 		name = dc_rail.40.b
 		add_years_of_income = -0.25
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 8 }
-			add_liberty_desire = -5
-			add_country_modifier = { name = dc_rail_frontier duration = 5475 }
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		custom_tooltip = dc_act_feel_m8_m5_dc_rail_frontier
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = -5
+				add_country_modifier = { name = dc_rail_frontier duration = 5475 }
+			}
 		}
+		hidden_effect = { log = "DCX no proclamation line" }
 		ai_chance = {
 			factor = 3
 		}
@@ -758,12 +836,20 @@ country_event = {
 		name = dc_rail.41.a
 		add_years_of_income = 0.25
 		set_global_flag = dc_rail_stamps
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 14 }
-			add_liberty_desire = 10
-			add_country_modifier = { name = dc_rev_taxed duration = 1095 }
+		custom_tooltip = dc_act_feel_14_10_dc_rev_taxed
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 14 }
+				add_liberty_desire = 10
+				add_country_modifier = { name = dc_rev_taxed duration = 1095 }
+			}
 		}
+		custom_tooltip = dc_act_temper_up_3
+		hidden_effect = { change_variable = { which = dc_act_temper value = 3 } }
+		custom_tooltip = dc_act_debt_down_5
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 5 } }
+		dc_act_weigh_debt = yes
 		hidden_effect = { log = "DCX the Stamp Act" }
 		ai_chance = {
 			factor = 97
@@ -773,12 +859,17 @@ country_event = {
 		name = dc_rail.41.b
 		add_years_of_income = -0.1
 		add_dip_power = -25
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 10 }
-			add_liberty_desire = -8
+		custom_tooltip = dc_act_feel_m10_m8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 10 }
+				add_liberty_desire = -8
 
+			}
 		}
+		custom_tooltip = dc_act_temper_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 2 } }
 		hidden_effect = { log = "DCX no stamps" }
 		ai_chance = {
 			factor = 3
@@ -800,6 +891,7 @@ country_event = {
 		add_liberty_desire = 10
 		add_country_modifier = { name = dc_rail_sons duration = 5475 }
 		968 = { add_province_modifier = { name = dc_rail_tree duration = 5475 } }
+		overlord = { custom_tooltip = dc_act_temper_up_1 hidden_effect = { change_variable = { which = dc_act_temper value = 1 } } }
 		hidden_effect = { log = "DCX the Sons of Liberty" }
 		ai_chance = {
 			factor = 98
@@ -827,12 +919,17 @@ country_event = {
 	option = {
 		name = dc_rail.43.a
 		add_prestige = -5
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 8 }
-			add_liberty_desire = -8
-			remove_country_modifier = dc_rev_taxed
+		custom_tooltip = dc_act_feel_m8_m8_no_dc_rev_taxed
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = -8
+				remove_country_modifier = dc_rev_taxed
+			}
 		}
+		custom_tooltip = dc_act_temper_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 2 } }
 		hidden_effect = { log = "DCX the Stamp Act is repealed" }
 		ai_chance = {
 			factor = 97
@@ -840,13 +937,18 @@ country_event = {
 	}
 	option = {
 		name = dc_rail.43.b
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 18 }
-			add_liberty_desire = 15
+		custom_tooltip = dc_act_feel_18_15
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 18 }
+				add_liberty_desire = 15
 
+			}
 		}
 		set_global_flag = dc_rail_troops
+		custom_tooltip = dc_act_temper_up_4
+		hidden_effect = { change_variable = { which = dc_act_temper value = 4 } }
 		hidden_effect = { log = "DCX the Stamp Act stands" }
 		ai_chance = {
 			factor = 2
@@ -857,18 +959,24 @@ country_event = {
 		add_adm_power = -100
 		add_stability = -1
 		set_global_flag = dc_rail_over
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 40 }
-			add_liberty_desire = -25
+		custom_tooltip = dc_act_feel_m40_m25
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 40 }
+				add_liberty_desire = -25
 
+			}
 		}
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 10 }
-			add_liberty_desire = -10
-			add_country_modifier = { name = dc_rev_seats duration = 9125 }
-			remove_country_modifier = dc_rev_taxed
+		custom_tooltip = dc_act_feel_m10_m10_dc_rev_seats_no_dc_rev_taxed
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 10 }
+				add_liberty_desire = -10
+				add_country_modifier = { name = dc_rev_seats duration = 9125 }
+				remove_country_modifier = dc_rev_taxed
+			}
 		}
 		hidden_effect = { log = "DCX America sits in Parliament" }
 		ai_chance = {
@@ -887,12 +995,20 @@ country_event = {
 		name = dc_rail.44.a
 		add_years_of_income = 0.2
 		set_global_flag = dc_rail_duties
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 12 }
-			add_liberty_desire = 8
+		custom_tooltip = dc_act_feel_12_8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 12 }
+				add_liberty_desire = 8
 
+			}
 		}
+		custom_tooltip = dc_act_temper_up_2
+		hidden_effect = { change_variable = { which = dc_act_temper value = 2 } }
+		custom_tooltip = dc_act_debt_down_5
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 5 } }
+		dc_act_weigh_debt = yes
 		hidden_effect = { log = "DCX the Townshend duties" }
 		ai_chance = {
 			factor = 97
@@ -900,12 +1016,18 @@ country_event = {
 	}
 	option = {
 		name = dc_rail.44.b
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 10 }
-			add_liberty_desire = -8
+		custom_tooltip = dc_act_feel_m10_m8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 10 }
+				add_liberty_desire = -8
 
+			}
 		}
+		custom_tooltip = dc_act_temper_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 2 } }
+		hidden_effect = { log = "DCX no Townshend duties" }
 		ai_chance = {
 			factor = 3
 		}
@@ -921,13 +1043,18 @@ country_event = {
 	option = {
 		name = dc_rail.45.a
 		set_global_flag = dc_rail_troops
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 8 }
-			add_liberty_desire = 8
+		custom_tooltip = dc_act_feel_8_8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = 8
 
+			}
 		}
 		968 = { add_province_modifier = { name = dc_rail_garrison duration = 2190 } }
+		custom_tooltip = dc_act_temper_up_2
+		hidden_effect = { change_variable = { which = dc_act_temper value = 2 } }
 		hidden_effect = { log = "DCX redcoats in Boston" }
 		ai_chance = {
 			factor = 97
@@ -936,12 +1063,18 @@ country_event = {
 	option = {
 		name = dc_rail.45.b
 		add_prestige = -10
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 12 }
-			add_liberty_desire = -8
+		custom_tooltip = dc_act_feel_m12_m8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 12 }
+				add_liberty_desire = -8
 
+			}
 		}
+		custom_tooltip = dc_act_temper_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 2 } }
+		hidden_effect = { log = "DCX no redcoats in Boston" }
 		ai_chance = {
 			factor = 3
 		}
@@ -961,7 +1094,8 @@ country_event = {
 		add_liberty_desire = 15
 		set_global_flag = dc_rail_sons
 		968 = { add_province_modifier = { name = dc_rev_outrage duration = 1825 } }
-		overlord = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } change_variable = { which = dc_griev value = 8 } add_liberty_desire = 6  } }
+		overlord = { custom_tooltip = dc_act_feel_8_6 hidden_effect = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } change_variable = { which = dc_griev value = 8 } add_liberty_desire = 6  } } }
+		overlord = { custom_tooltip = dc_act_temper_up_2 hidden_effect = { change_variable = { which = dc_act_temper value = 2 } } }
 		hidden_effect = { log = "DCX the Boston Massacre" }
 		ai_chance = {
 			factor = 80
@@ -973,6 +1107,7 @@ country_event = {
 		add_stability = 1
 		change_variable = { which = dc_griev value = 10 }
 		add_liberty_desire = 8
+		overlord = { custom_tooltip = dc_act_temper_up_1 hidden_effect = { change_variable = { which = dc_act_temper value = 1 } } }
 		hidden_effect = { log = "DCX the Boston Massacre: a fair trial" }
 		ai_chance = {
 			factor = 20
@@ -990,12 +1125,20 @@ country_event = {
 		name = dc_rail.47.a
 		add_mercantilism = 1
 		set_global_flag = dc_rail_tea
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 8 }
-			add_liberty_desire = 6
+		custom_tooltip = dc_act_feel_8_6
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = 6
 
+			}
 		}
+		custom_tooltip = dc_act_temper_up_2
+		hidden_effect = { change_variable = { which = dc_act_temper value = 2 } }
+		custom_tooltip = dc_act_debt_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 2 } }
+		dc_act_weigh_debt = yes
 		hidden_effect = { log = "DCX the Tea Act" }
 		ai_chance = {
 			factor = 97
@@ -1004,12 +1147,17 @@ country_event = {
 	option = {
 		name = dc_rail.47.b
 		add_years_of_income = -0.1
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 12 }
-			add_liberty_desire = -8
+		custom_tooltip = dc_act_feel_m12_m8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 12 }
+				add_liberty_desire = -8
 
+			}
 		}
+		custom_tooltip = dc_act_temper_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 2 } }
 		hidden_effect = { log = "DCX untaxed tea" }
 		ai_chance = {
 			factor = 3
@@ -1030,6 +1178,7 @@ country_event = {
 		add_prestige = 10
 		change_variable = { which = dc_griev value = 15 }
 		add_liberty_desire = 15
+		overlord = { custom_tooltip = dc_act_temper_up_2 hidden_effect = { change_variable = { which = dc_act_temper value = 2 } } }
 		hidden_effect = { log = "DCX the Boston Tea Party" }
 		ai_chance = {
 			factor = 98
@@ -1055,17 +1204,22 @@ country_event = {
 	option = {
 		name = dc_rail.49.a
 		set_global_flag = dc_rail_intolerable
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 15 }
-			add_liberty_desire = 15
+		custom_tooltip = dc_act_feel_15_15
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 15 }
+				add_liberty_desire = 15
 
+			}
 		}
 		random_subject_country = {
 			limit = { is_colonial_nation = yes owns = 968 }
 			add_country_modifier = { name = dc_rev_coercion duration = 1825 }
 		}
 		968 = { add_province_modifier = { name = dc_rail_closed duration = 1825 } }
+		custom_tooltip = dc_act_temper_up_3
+		hidden_effect = { change_variable = { which = dc_act_temper value = 3 } }
 		hidden_effect = { log = "DCX the Coercive Acts" }
 		ai_chance = {
 			factor = 97
@@ -1075,11 +1229,14 @@ country_event = {
 		name = dc_rail.49.b
 		add_prestige = -15
 		set_global_flag = dc_rail_over
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 40 }
-			add_liberty_desire = -25
+		custom_tooltip = dc_act_feel_m40_m25
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 40 }
+				add_liberty_desire = -25
 
+			}
 		}
 		hidden_effect = { log = "DCX the tea is forgiven" }
 		ai_chance = {
@@ -1101,7 +1258,8 @@ country_event = {
 		add_prestige = 10
 		change_variable = { which = dc_griev value = 15 }
 		add_liberty_desire = 15
-		overlord = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } change_variable = { which = dc_griev value = 15 } add_liberty_desire = 15 add_country_modifier = { name = dc_rail_resolve duration = 3650 }  } }
+		overlord = { custom_tooltip = dc_act_feel_15_15_dc_rail_resolve hidden_effect = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } change_variable = { which = dc_griev value = 15 } add_liberty_desire = 15 add_country_modifier = { name = dc_rail_resolve duration = 3650 }  } } }
+		overlord = { custom_tooltip = dc_act_temper_up_2 hidden_effect = { change_variable = { which = dc_act_temper value = 2 } } }
 		hidden_effect = { log = "DCX the First Continental Congress" }
 		ai_chance = {
 			factor = 98
@@ -1110,7 +1268,7 @@ country_event = {
 	option = {
 		name = dc_rail.50.b
 		add_years_of_income = -1
-		overlord = { set_global_flag = dc_rail_over every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } subtract_variable = { which = dc_griev value = 40 } add_liberty_desire = -25  } }
+		overlord = { set_global_flag = dc_rail_over custom_tooltip = dc_act_feel_m40_m25 hidden_effect = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } subtract_variable = { which = dc_griev value = 40 } add_liberty_desire = -25  } } }
 		hidden_effect = { log = "DCX Boston pays" }
 		ai_chance = {
 			factor = 2
@@ -1126,11 +1284,14 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = dc_rail.51.a
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			change_variable = { which = dc_griev value = 5 }
-			add_liberty_desire = 5
+		custom_tooltip = dc_act_feel_5_5
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = 5
 
+			}
 		}
 		hidden_effect = { log = "DCX Gage has his orders" }
 		ai_chance = {
@@ -1142,17 +1303,23 @@ country_event = {
 		add_prestige = -20
 		add_stability = -1
 		set_global_flag = dc_rail_over
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 40 }
-			add_liberty_desire = -25
+		custom_tooltip = dc_act_feel_m40_m25
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 40 }
+				add_liberty_desire = -25
 
+			}
 		}
-		every_subject_country = {
-			limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
-			subtract_variable = { which = dc_griev value = 20 }
-			add_liberty_desire = -20
-			add_country_modifier = { name = dc_rev_seats duration = 9125 }
+		custom_tooltip = dc_act_feel_m20_m20_dc_rev_seats
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 20 }
+				add_liberty_desire = -20
+				add_country_modifier = { name = dc_rev_seats duration = 9125 }
+			}
 		}
 		hidden_effect = { log = "DCX conciliation with the colonies" }
 		ai_chance = {
@@ -1189,7 +1356,7 @@ country_event = {
 		name = dc_rail.52.b
 		add_prestige = -25
 		add_liberty_desire = -20
-		overlord = { set_global_flag = dc_rail_over every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } subtract_variable = { which = dc_griev value = 40 } add_liberty_desire = -25  } }
+		overlord = { set_global_flag = dc_rail_over custom_tooltip = dc_act_feel_m40_m25 hidden_effect = { every_subject_country = { limit = { is_colonial_nation = yes dc_rail_thirteen = yes } subtract_variable = { which = dc_griev value = 40 } add_liberty_desire = -25  } } }
 		hidden_effect = { log = "DCX no shot is fired" }
 		ai_chance = {
 			factor = 2
@@ -1570,5 +1737,655 @@ country_event = {
 			factor = 0
 		}
 	}
+}
+
+# the start of 1763, on the first day (ROOT: the British crown)
+country_event = {
+	id = dc_rail.80
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { dc_rail_empire = yes is_year = 1763 NOT = { is_year = 1764 } NOT = { has_global_flag = dc_rail_temper } }
+	immediate = {
+		set_global_flag = dc_rev_asked
+		clr_global_flag = dc_rev_always
+		set_global_flag = dc_rev_natural
+		dc_rail_begin = yes
+		set_global_flag = dc_rail_syw_done
+		dc_rail_actors = yes
+		dc_act_begin = yes
+		dc_act_bills = yes
+		set_country_flag = dc_act_unpaid
+		country_event = { id = dc_rail.81 }
+		country_event = { id = dc_rail.79 days = 1 }
+		hidden_effect = { log = "DCX 1763: the bills of victory" }
+	}
+	option = { name = dc_rail.1.t }
+}
+
+# the next day: the borrowed money is long gone (nothing changes its tag on the first day of 1763)
+country_event = {
+	id = dc_rail.79
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { has_country_flag = dc_act_unpaid }
+	immediate = {
+		dc_act_spent = yes
+	}
+	option = { name = dc_rail.1.t }
+}
+
+country_event = {
+	id = dc_rail.81
+	title = dc_rail.81.t
+	desc = dc_rail.81.d
+	picture = ECONOMY_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.81.a
+		dc_act_spent = yes
+		add_prestige = 5
+		hidden_effect = { log = "DCX 1763: America must pay" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.81.b
+		dc_act_spent = yes
+		custom_tooltip = dc_act_debt_down_15
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 15 } }
+		dc_act_weigh_debt = yes
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		add_stability = -1
+		set_country_flag = dc_act_land
+		add_country_modifier = { name = dc_act_land_tax duration = 3650 }
+		hidden_effect = { log = "DCX 1763: England pays" }
+		ai_chance = {
+			factor = 2
+		}
+	}
+	option = {
+		name = dc_rail.81.c
+		dc_act_spent = yes
+		custom_tooltip = dc_act_debt_down_10
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 10 } }
+		dc_act_weigh_debt = yes
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		set_country_flag = dc_act_army
+		add_country_modifier = { name = dc_act_retrenched duration = 3650 }
+		hidden_effect = { log = "DCX 1763: the regiments come home" }
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.82
+	title = dc_rail.82.t
+	desc = {
+		trigger = { check_variable = { which = dc_act_temper value = 16 } }
+		desc = dc_rail.82.d0
+	}
+	desc = {
+		trigger = { check_variable = { which = dc_act_temper value = 10 } NOT = { AND = { check_variable = { which = dc_act_temper value = 16 } } } }
+		desc = dc_rail.82.d1
+	}
+	desc = {
+		trigger = { check_variable = { which = dc_act_temper value = 4 } NOT = { AND = { check_variable = { which = dc_act_temper value = 16 } } } NOT = { AND = { check_variable = { which = dc_act_temper value = 10 } } } }
+		desc = dc_rail.82.d2
+	}
+	desc = {
+		trigger = { NOT = { AND = { check_variable = { which = dc_act_temper value = 16 } } } NOT = { AND = { check_variable = { which = dc_act_temper value = 10 } } } NOT = { AND = { check_variable = { which = dc_act_temper value = 4 } } } }
+		desc = dc_rail.82.d3
+	}
+	picture = ADVISOR_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.82.a
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.83
+	title = dc_rail.83.t
+	desc = dc_rail.83.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.83.a
+		add_years_of_income = 0.1
+		custom_tooltip = dc_act_feel_5_4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = 4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		custom_tooltip = dc_act_debt_down_5
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 5 } }
+		dc_act_weigh_debt = yes
+		hidden_effect = { log = "DCX the Sugar Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.83.b
+		add_years_of_income = -0.05
+		custom_tooltip = dc_act_feel_m5_m4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = -4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no Sugar Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.84
+	title = dc_rail.84.t
+	desc = dc_rail.84.d
+	picture = MERCHANTS_TALKING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.84.a
+		add_mercantilism = 1
+		custom_tooltip = dc_act_feel_4_4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = 4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the Currency Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.84.b
+		add_inflation = 1
+		custom_tooltip = dc_act_feel_m5_m4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = -4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no Currency Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.85
+	title = dc_rail.85.t
+	desc = dc_rail.85.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.85.a
+		add_yearly_manpower = 0.1
+		custom_tooltip = dc_act_feel_4_3
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = 3
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		custom_tooltip = dc_act_debt_down_2
+		hidden_effect = { subtract_variable = { which = dc_act_debt value = 2 } }
+		dc_act_weigh_debt = yes
+		hidden_effect = { log = "DCX the Quartering Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.85.b
+		add_years_of_income = -0.1
+		custom_tooltip = dc_act_feel_m5_m3
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = -3
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no Quartering Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.86
+	title = dc_rail.86.t
+	desc = dc_rail.86.d
+	picture = DEBATE_REPUBLICAN_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.86.a
+		custom_tooltip = dc_act_feel_m4_m4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = -4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the duty on tea stays" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.86.b
+		add_prestige = -10
+		add_years_of_income = -0.1
+		clr_global_flag = dc_rail_duties
+		custom_tooltip = dc_act_feel_m15_m12
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 15 }
+				add_liberty_desire = -12
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_4
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 4 } }
+		hidden_effect = { log = "DCX all duties are repealed" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.87
+	title = dc_rail.87.t
+	desc = dc_rail.87.d
+	picture = NAVAL_MILITARY_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.87.a
+		add_prestige = 2
+		custom_tooltip = dc_act_feel_5_4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = 4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the Gaspee commission" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.87.b
+		add_prestige = -8
+		custom_tooltip = dc_act_feel_m4_m3
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = -3
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the Gaspee is forgotten" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.88
+	title = dc_rail.88.t
+	desc = dc_rail.88.d
+	picture = MERCHANTS_TALKING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.88.a
+		add_loan = { interest_modifier = 0 duration = 60 }
+		custom_tooltip = dc_act_debt_up_5
+		hidden_effect = { change_variable = { which = dc_act_debt value = 5 } }
+		dc_act_weigh_debt = yes
+		hidden_effect = { log = "DCX the credit crisis: a loan" }
+		ai_chance = {
+			factor = 80
+		}
+	}
+	option = {
+		name = dc_rail.88.b
+		add_stability = -1
+		add_years_of_income = -0.25
+		hidden_effect = { log = "DCX the credit crisis: the banks fall" }
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.89
+	title = dc_rail.89.t
+	desc = dc_rail.89.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.89.a
+		custom_tooltip = dc_act_feel_8_8
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 8 }
+				add_liberty_desire = 8
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_2
+		hidden_effect = { change_variable = { which = dc_act_temper value = 2 } }
+		hidden_effect = { log = "DCX the Massachusetts Government Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.89.b
+		add_prestige = -5
+		custom_tooltip = dc_act_feel_m6_m6
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 6 }
+				add_liberty_desire = -6
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the charter stands" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.90
+	title = dc_rail.90.t
+	desc = dc_rail.90.d
+	picture = ACCUSATION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.90.a
+		custom_tooltip = dc_act_feel_5_5
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = 5
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the Administration of Justice Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.90.b
+		add_prestige = -3
+		custom_tooltip = dc_act_feel_m5_m5
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 5 }
+				add_liberty_desire = -5
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no Murder Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.91
+	title = dc_rail.91.t
+	desc = dc_rail.91.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.91.a
+		custom_tooltip = dc_act_feel_4_4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = 4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the second Quartering Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.91.b
+		add_years_of_income = -0.05
+		custom_tooltip = dc_act_feel_m4_m4
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = -4
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no second Quartering Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.92
+	title = dc_rail.92.t
+	desc = dc_rail.92.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.92.a
+		every_subject_country = {
+			limit = { is_colonial_nation = yes capital_scope = { OR = { colonial_region = colonial_lowercanada colonial_region = colonial_uppercanada } } }
+			add_liberty_desire = -25
+		}
+		custom_tooltip = dc_act_feel_6_5
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				change_variable = { which = dc_griev value = 6 }
+				add_liberty_desire = 5
+
+			}
+		}
+		custom_tooltip = dc_act_temper_up_1
+		hidden_effect = { change_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX the Quebec Act" }
+		ai_chance = {
+			factor = 97
+		}
+	}
+	option = {
+		name = dc_rail.92.b
+		every_subject_country = {
+			limit = { is_colonial_nation = yes capital_scope = { OR = { colonial_region = colonial_lowercanada colonial_region = colonial_uppercanada } } }
+			add_liberty_desire = 10
+		}
+		custom_tooltip = dc_act_feel_m4_m3
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 4 }
+				add_liberty_desire = -3
+
+			}
+		}
+		custom_tooltip = dc_act_temper_down_1
+		hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+		hidden_effect = { log = "DCX no Quebec Act" }
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = dc_rail.95
+	title = dc_rail.95.t
+	desc = dc_rail.95.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.95.a
+		add_prestige = 25
+		add_stability = 1
+		add_adm_power = -50
+		set_global_flag = dc_rail_over
+		custom_tooltip = dc_act_feel_m40_m25
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 40 }
+				add_liberty_desire = -25
+
+			}
+		}
+		clr_global_flag = dc_rail_intolerable
+		custom_tooltip = dc_act_feel_m10_m15_dc_act_union
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 10 }
+				add_liberty_desire = -15
+				add_country_modifier = { name = dc_act_union duration = -1 }
+			}
+		}
+		add_country_modifier = { name = dc_act_two_houses duration = 9125 }
+		hidden_effect = { log = "DCX the empire is kept: a parliament for America" }
+		ai_chance = {
+			factor = 60
+		}
+	}
+	option = {
+		name = dc_rail.95.b
+		add_prestige = 15
+		set_global_flag = dc_rail_over
+		custom_tooltip = dc_act_feel_m40_m25
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_colonial_nation = yes dc_rail_thirteen = yes }
+				subtract_variable = { which = dc_griev value = 40 }
+				add_liberty_desire = -25
+
+			}
+		}
+		clr_global_flag = dc_rail_intolerable
+		hidden_effect = { log = "DCX the empire is kept" }
+		ai_chance = {
+			factor = 40
+		}
+	}
+}
+
+# yearly: the crown pays back a little, or borrows for a war
+country_event = {
+	id = dc_rail.96
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { has_country_flag = dc_rail_crown }
+	immediate = {
+		if = {
+			limit = { is_at_war = yes }
+			hidden_effect = { change_variable = { which = dc_act_debt value = 4 } }
+		}
+		else = {
+			hidden_effect = { subtract_variable = { which = dc_act_debt value = 2 } }
+		}
+		dc_act_weigh_debt = yes
+	}
+	option = { name = dc_rail.1.t }
 }
 

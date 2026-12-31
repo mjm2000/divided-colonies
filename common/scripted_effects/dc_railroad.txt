@@ -705,6 +705,66 @@ dc_rail_begin = {
 	}
 	hidden_effect = { log = "DCX history is on its rails" }
 }
+# ROOT, the British crown, from the peace of 1763 on
+dc_act_begin = {
+	if = {
+		limit = { NOT = { has_global_flag = dc_rail_temper } }
+		set_global_flag = dc_rail_temper
+		set_country_flag = dc_rail_crown
+		set_variable = { which = dc_act_temper value = 0 }
+		set_variable = { which = dc_act_debt value = 140 }
+		dc_act_weigh_debt = yes
+	}
+}
+# what the debt does to the crown
+dc_act_weigh_debt = {
+	hidden_effect = {
+		if = {
+			limit = { check_variable = { which = dc_act_debt value = 120 } }
+			remove_country_modifier = dc_act_debt_light
+			add_country_modifier = { name = dc_act_debt_heavy duration = -1 }
+		}
+		else_if = {
+			limit = { check_variable = { which = dc_act_debt value = 90 } }
+			remove_country_modifier = dc_act_debt_heavy
+			add_country_modifier = { name = dc_act_debt_light duration = -1 }
+		}
+		else = {
+			remove_country_modifier = dc_act_debt_heavy
+			remove_country_modifier = dc_act_debt_light
+		}
+	}
+}
+# the first day of the start of 1763: seven years of war on credit
+dc_act_bills = {
+	add_inflation = 5
+	add_war_exhaustion = 4
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+	add_loan = { interest_modifier = 0 duration = 120 }
+}
+# a loan brings its money with it (after the event that took it), and that was spent on the war
+dc_act_spent = {
+	hidden_effect = {
+		if = {
+			limit = { has_country_flag = dc_act_unpaid treasury = 1000 }
+			clr_country_flag = dc_act_unpaid
+			while = {
+				limit = { treasury = 100 }
+				add_treasury = -50
+			}
+		}
+	}
+}
 # January 1756: old enemies become friends
 dc_rail_reversal = {
 	if = {

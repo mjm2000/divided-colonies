@@ -10,6 +10,74 @@ country_decisions = {
 		effect = { country_event = { id = dc_rail.3 } }
 		ai_will_do = { factor = 0 }
 	}
+	dc_act_state = {
+		potential = {
+			has_country_flag = dc_rail_crown NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } dc_rail_empire = yes ai = no
+		}
+		allow = {
+	
+		}
+		effect = {
+			country_event = { id = dc_rail.82 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	dc_act_tax_land = {
+		potential = {
+			has_country_flag = dc_rail_crown NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } dc_rail_empire = yes NOT = { has_country_flag = dc_act_land }
+		}
+		allow = {
+			is_at_war = no stability = 0
+		}
+		effect = {
+			custom_tooltip = dc_act_debt_down_15
+			hidden_effect = { subtract_variable = { which = dc_act_debt value = 15 } }
+			dc_act_weigh_debt = yes
+			custom_tooltip = dc_act_temper_down_1
+			hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+			add_stability = -1
+			set_country_flag = dc_act_land
+			add_country_modifier = { name = dc_act_land_tax duration = 3650 }
+			hidden_effect = { log = "DCX a land tax at home" }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	dc_act_bring_home = {
+		potential = {
+			has_country_flag = dc_rail_crown NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } dc_rail_empire = yes NOT = { has_country_flag = dc_act_army }
+		}
+		allow = {
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = dc_act_debt_down_10
+			hidden_effect = { subtract_variable = { which = dc_act_debt value = 10 } }
+			dc_act_weigh_debt = yes
+			custom_tooltip = dc_act_temper_down_1
+			hidden_effect = { subtract_variable = { which = dc_act_temper value = 1 } }
+			set_country_flag = dc_act_army
+			add_country_modifier = { name = dc_act_retrenched duration = 3650 }
+			hidden_effect = { log = "DCX the regiments come home" }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	dc_act_company = {
+		potential = {
+			has_country_flag = dc_rail_crown NOT = { has_global_flag = dc_rail_over } NOT = { has_global_flag = dc_rail_war } dc_rail_empire = yes is_year = 1767 NOT = { has_country_flag = dc_act_company }
+		}
+		allow = {
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = dc_act_debt_down_10
+			hidden_effect = { subtract_variable = { which = dc_act_debt value = 10 } }
+			dc_act_weigh_debt = yes
+			set_country_flag = dc_act_company
+			add_country_modifier = { name = dc_act_tribute duration = 3650 }
+			hidden_effect = { log = "DCX the Company pays" }
+		}
+		ai_will_do = { factor = 0 }
+	}
 	dc_merge_new_england = {
 		potential = {
 			num_of_subjects = 2

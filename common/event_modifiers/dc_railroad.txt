@@ -63,6 +63,38 @@ dc_rail_intervention = {
 	naval_morale = 0.1
 	naval_forcelimit_modifier = 0.1
 }
+dc_act_debt_heavy = {
+	interest = 2
+	global_tax_modifier = -0.15
+	land_maintenance_modifier = 0.15
+	inflation_reduction = -0.05
+}
+dc_act_debt_light = {
+	interest = 1
+	global_tax_modifier = -0.05
+	land_maintenance_modifier = 0.05
+}
+dc_act_land_tax = {
+	global_unrest = 2
+	stability_cost_modifier = 0.1
+}
+dc_act_retrenched = {
+	land_forcelimit_modifier = -0.15
+	global_manpower_modifier = -0.1
+}
+dc_act_tribute = {
+	global_trade_power = -0.05
+	global_tax_income = 12
+}
+dc_act_union = {
+	liberty_desire = -30
+	global_tax_modifier = 0.1
+}
+dc_act_two_houses = {
+	diplomatic_reputation = 1
+	prestige = 0.5
+	global_trade_power = 0.1
+}
 dc_rail_tree = {
 	local_unrest = 3
 }
