@@ -1,0 +1,782 @@
+common/countries/Haidong.txt
+history/countries/HAO - Haidong.txt
+gfx/flags/HAO.tga
+common/countries/Songlin.txt
+history/countries/SOG - Songlin.txt
+gfx/flags/SOG.tga
+common/countries/Xueyu.txt
+history/countries/XUE - Xueyu.txt
+gfx/flags/XUE.tga
+common/countries/Beihe.txt
+history/countries/BEH - Beihe.txt
+gfx/flags/BEH.tga
+common/countries/Wuhu.txt
+history/countries/WUH - Wuhu.txt
+gfx/flags/WUH.tga
+common/countries/Zhongrong.txt
+history/countries/ZHO - Zhongrong.txt
+gfx/flags/ZHO.tga
+common/countries/Bingzhou.txt
+history/countries/BIN - Bingzhou.txt
+gfx/flags/BIN.tga
+common/countries/Xin Liaodong.txt
+history/countries/XIN - Xin Liaodong.txt
+gfx/flags/XIN.tga
+common/countries/Baishan.txt
+history/countries/BIH - Baishan.txt
+gfx/flags/BIH.tga
+common/countries/Qingshan.txt
+history/countries/QIG - Qingshan.txt
+gfx/flags/QIG.tga
+common/countries/Xin Dengzhou.txt
+history/countries/XID - Xin Dengzhou.txt
+gfx/flags/XID.tga
+common/countries/Penglai.txt
+history/countries/PNL - Penglai.txt
+gfx/flags/PNL.tga
+common/countries/Xin Laizhou.txt
+history/countries/XIL - Xin Laizhou.txt
+gfx/flags/XIL.tga
+common/countries/Xin Hangzhou.txt
+history/countries/XIH - Xin Hangzhou.txt
+gfx/flags/XIH.tga
+common/countries/Xin Songjiang.txt
+history/countries/XIS - Xin Songjiang.txt
+gfx/flags/XIS.tga
+common/countries/Xin Huizhou.txt
+history/countries/XII - Xin Huizhou.txt
+gfx/flags/XII.tga
+common/countries/Xin Ningbo.txt
+history/countries/XIG - Xin Ningbo.txt
+gfx/flags/XIG.tga
+common/countries/Xin Shaoxing.txt
+history/countries/XIO - Xin Shaoxing.txt
+gfx/flags/XIO.tga
+common/countries/Xin Suzhou.txt
+history/countries/XIZ - Xin Suzhou.txt
+gfx/flags/XIZ.tga
+common/countries/Xin Wenzhou.txt
+history/countries/XIW - Xin Wenzhou.txt
+gfx/flags/XIW.tga
+common/countries/Xin Taizhou.txt
+history/countries/XIT - Xin Taizhou.txt
+gfx/flags/XIT.tga
+common/countries/Xin Fuzhou.txt
+history/countries/XIF - Xin Fuzhou.txt
+gfx/flags/XIF.tga
+common/countries/Huazhou.txt
+history/countries/HUZ - Huazhou.txt
+gfx/flags/HUZ.tga
+common/countries/Xin Hubei.txt
+history/countries/XIB - Xin Hubei.txt
+gfx/flags/XIB.tga
+common/countries/Dahe.txt
+history/countries/DHE - Dahe.txt
+gfx/flags/DHE.tga
+common/countries/Hexu.txt
+history/countries/HEX - Hexu.txt
+gfx/flags/HEX.tga
+common/countries/Dayan.txt
+history/countries/DAY - Dayan.txt
+gfx/flags/DAY.tga
+common/countries/Sanbao.txt
+history/countries/SBO - Sanbao.txt
+gfx/flags/SBO.tga
+common/countries/Xiazhou.txt
+history/countries/XAZ - Xiazhou.txt
+gfx/flags/XAZ.tga
+common/countries/Tangwan.txt
+history/countries/TAW - Tangwan.txt
+gfx/flags/TAW.tga
+common/countries/Fusang.txt
+history/countries/FUS - Fusang.txt
+gfx/flags/FUS.tga
+common/countries/Xin Quanzhou.txt
+history/countries/XIQ - Xin Quanzhou.txt
+gfx/flags/XIQ.tga
+common/countries/Xingtian.txt
+history/countries/XNG - Xingtian.txt
+gfx/flags/XNG.tga
+common/countries/Yinshan.txt
+history/countries/YIN - Yinshan.txt
+gfx/flags/YIN.tga
+common/countries/Xin Taiyuan.txt
+history/countries/XIY - Xin Taiyuan.txt
+gfx/flags/XIY.tga
+common/countries/Xin Luoyang.txt
+history/countries/XNL - Xin Luoyang.txt
+gfx/flags/XNL.tga
+common/countries/Xin Datong.txt
+history/countries/XND - Xin Datong.txt
+gfx/flags/XND.tga
+common/countries/Yucheng.txt
+history/countries/YUH - Yucheng.txt
+gfx/flags/YUH.tga
+common/countries/Huoshan.txt
+history/countries/HUO - Huoshan.txt
+gfx/flags/HUO.tga
+common/countries/Xin Guilin.txt
+history/countries/XNU - Xin Guilin.txt
+gfx/flags/XNU.tga
+common/countries/Xin Leizhou.txt
+history/countries/XIE - Xin Leizhou.txt
+gfx/flags/XIE.tga
+common/countries/Xin Chaozhou.txt
+history/countries/XIC - Xin Chaozhou.txt
+gfx/flags/XIC.tga
+common/countries/Liangyang.txt
+history/countries/LIN - Liangyang.txt
+gfx/flags/LIN.tga
+common/countries/Jinan.txt
+history/countries/JIA - Jinan.txt
+gfx/flags/JIA.tga
+common/countries/Tangdao.txt
+history/countries/TAO - Tangdao.txt
+gfx/flags/TAO.tga
+common/countries/Xin Qiongzhou.txt
+history/countries/XNQ - Xin Qiongzhou.txt
+gfx/flags/XNQ.tga
+common/countries/Cuiling.txt
+history/countries/CUI - Cuiling.txt
+gfx/flags/CUI.tga
+common/countries/Shuicheng.txt
+history/countries/SHC - Shuicheng.txt
+gfx/flags/SHC.tga
+common/countries/Chidao.txt
+history/countries/CID - Chidao.txt
+gfx/flags/CID.tga
+common/countries/Xin Changan.txt
+history/countries/XNC - Xin Changan.txt
+gfx/flags/XNC.tga
+common/countries/Gaoyuan.txt
+history/countries/GAY - Gaoyuan.txt
+gfx/flags/GAY.tga
+common/countries/Changhai.txt
+history/countries/CNG - Changhai.txt
+gfx/flags/CNG.tga
+common/countries/Yinhe.txt
+history/countries/YIH - Yinhe.txt
+gfx/flags/YIH.tga
+common/countries/Xin Jiangxi.txt
+history/countries/XIJ - Xin Jiangxi.txt
+gfx/flags/XIJ.tga
+common/countries/Xin Yangzhou.txt
+history/countries/XNY - Xin Yangzhou.txt
+gfx/flags/XNY.tga
+common/countries/Xin Guangxi.txt
+history/countries/XIX - Xin Guangxi.txt
+gfx/flags/XIX.tga
+common/countries/Dajiang.txt
+history/countries/DAJ - Dajiang.txt
+gfx/flags/DAJ.tga
+common/countries/Xin Zhangzhou.txt
+history/countries/XNZ - Xin Zhangzhou.txt
+gfx/flags/XNZ.tga
+common/countries/Dongjiao.txt
+history/countries/DOG - Dongjiao.txt
+gfx/flags/DOG.tga
+common/countries/Haiwan.txt
+history/countries/HIW - Haiwan.txt
+gfx/flags/HIW.tga
+common/countries/Xin Guizhou.txt
+history/countries/XNI - Xin Guizhou.txt
+gfx/flags/XNI.tga
+common/countries/Milin.txt
+history/countries/MTO - Milin.txt
+gfx/flags/MTO.tga
+common/countries/Xin Xiamen.txt
+history/countries/XIM - Xin Xiamen.txt
+gfx/flags/XIM.tga
+common/countries/Xin Guangzhou.txt
+history/countries/XNA - Xin Guangzhou.txt
+gfx/flags/XNA.tga
+common/countries/Chayuan.txt
+history/countries/CYU - Chayuan.txt
+gfx/flags/CYU.tga
+common/countries/Nanyuan.txt
+history/countries/RIN - Nanyuan.txt
+gfx/flags/RIN.tga
+common/countries/Baoshan.txt
+history/countries/BSA - Baoshan.txt
+gfx/flags/BSA.tga
+common/countries/Xinxiang.txt
+history/countries/XNX - Xinxiang.txt
+gfx/flags/XNX.tga
+common/countries/Xin Jinshan.txt
+history/countries/XNJ - Xin Jinshan.txt
+gfx/flags/XNJ.tga
+common/countries/Weizhou.txt
+history/countries/WEI - Weizhou.txt
+gfx/flags/WEI.tga
+common/countries/Nanshan.txt
+history/countries/SUA - Nanshan.txt
+gfx/flags/SUA.tga
+common/countries/Zhusha.txt
+history/countries/ZHU - Zhusha.txt
+gfx/flags/ZHU.tga
+common/countries/Yuzhou.txt
+history/countries/YUO - Yuzhou.txt
+gfx/flags/YUO.tga
+common/countries/Cuiyan.txt
+history/countries/CUY - Cuiyan.txt
+gfx/flags/CUY.tga
+common/countries/Changyun.txt
+history/countries/CNY - Changyun.txt
+gfx/flags/CNY.tga
+common/countries/Higashijima.txt
+history/countries/HIG - Higashijima.txt
+gfx/flags/HIG.tga
+common/countries/ShinSendai.txt
+history/countries/SHS - ShinSendai.txt
+gfx/flags/SHS.tga
+common/countries/Tarajima.txt
+history/countries/TRJ - Tarajima.txt
+gfx/flags/TRJ.tga
+common/countries/ShinEchigo.txt
+history/countries/SHG - ShinEchigo.txt
+gfx/flags/SHG.tga
+common/countries/Goko.txt
+history/countries/GOO - Goko.txt
+gfx/flags/GOO.tga
+common/countries/Kitano.txt
+history/countries/KIA - Kitano.txt
+gfx/flags/KIA.tga
+common/countries/Yukiguni.txt
+history/countries/YUK - Yukiguni.txt
+gfx/flags/YUK.tga
+common/countries/ShinNanbu.txt
+history/countries/SHB - ShinNanbu.txt
+gfx/flags/SHB.tga
+common/countries/Shirayama.txt
+history/countries/SIY - Shirayama.txt
+gfx/flags/SIY.tga
+common/countries/Aoyama.txt
+history/countries/AOY - Aoyama.txt
+gfx/flags/AOY.tga
+common/countries/ShinMito.txt
+history/countries/SHT - ShinMito.txt
+gfx/flags/SHT.tga
+common/countries/Kojima.txt
+history/countries/KJI - Kojima.txt
+gfx/flags/KJI.tga
+common/countries/ShinShimosa.txt
+history/countries/SIH - ShinShimosa.txt
+gfx/flags/SIH.tga
+common/countries/ShinEdo.txt
+history/countries/SEO - ShinEdo.txt
+gfx/flags/SEO.tga
+common/countries/ShinMusashi.txt
+history/countries/SMU - ShinMusashi.txt
+gfx/flags/SMU.tga
+common/countries/ShinKai.txt
+history/countries/SHK - ShinKai.txt
+gfx/flags/SHK.tga
+common/countries/ShinSagami.txt
+history/countries/SIG - ShinSagami.txt
+gfx/flags/SIG.tga
+common/countries/ShinIzu.txt
+history/countries/SHZ - ShinIzu.txt
+gfx/flags/SHZ.tga
+common/countries/ShinOwari.txt
+history/countries/SHW - ShinOwari.txt
+gfx/flags/SHW.tga
+common/countries/ShinMikawa.txt
+history/countries/SIK - ShinMikawa.txt
+gfx/flags/SIK.tga
+common/countries/ShinIse.txt
+history/countries/SSE - ShinIse.txt
+gfx/flags/SSE.tga
+common/countries/ShinKii.txt
+history/countries/SKI - ShinKii.txt
+gfx/flags/SKI.tga
+common/countries/Hanashima.txt
+history/countries/HNA - Hanashima.txt
+gfx/flags/HNA.tga
+common/countries/ShinMino.txt
+history/countries/OIO - ShinMino.txt
+gfx/flags/OIO.tga
+common/countries/Okawa.txt
+history/countries/OKW - Okawa.txt
+gfx/flags/OKW.tga
+common/countries/Musashino.txt
+history/countries/MUS - Musashino.txt
+gfx/flags/MUS.tga
+common/countries/Akaiwa.txt
+history/countries/AKW - Akaiwa.txt
+gfx/flags/AKW.tga
+common/countries/Wakamatsu.txt
+history/countries/WAK - Wakamatsu.txt
+gfx/flags/WAK.tga
+common/countries/Kaigan.txt
+history/countries/KAG - Kaigan.txt
+gfx/flags/KAG.tga
+common/countries/Hokkaigan.txt
+history/countries/HOK - Hokkaigan.txt
+gfx/flags/HOK.tga
+common/countries/Nobisupan.txt
+history/countries/NBP - Nobisupan.txt
+gfx/flags/NBP.tga
+common/countries/ShinTosa.txt
+history/countries/AAV - ShinTosa.txt
+gfx/flags/AAV.tga
+common/countries/ShinHitachi.txt
+history/countries/STC - ShinHitachi.txt
+gfx/flags/STC.tga
+common/countries/Ginzan.txt
+history/countries/GIN - Ginzan.txt
+gfx/flags/GIN.tga
+common/countries/ShinShinano.txt
+history/countries/SSH - ShinShinano.txt
+gfx/flags/SSH.tga
+common/countries/ShinSuruga.txt
+history/countries/SSR - ShinSuruga.txt
+gfx/flags/SSR.tga
+common/countries/ShinHida.txt
+history/countries/SDA - ShinHida.txt
+gfx/flags/SDA.tga
+common/countries/ShinAwa.txt
+history/countries/SIW - ShinAwa.txt
+gfx/flags/SIW.tga
+common/countries/Hinoyama.txt
+history/countries/HIO - Hinoyama.txt
+gfx/flags/HIO.tga
+common/countries/Enomoto.txt
+history/countries/EOM - Enomoto.txt
+gfx/flags/EOM.tga
+common/countries/ShinIyo.txt
+history/countries/HOS - ShinIyo.txt
+gfx/flags/HOS.tga
+common/countries/ShinSanuki.txt
+history/countries/SSN - ShinSanuki.txt
+gfx/flags/SSN.tga
+common/countries/Futaumi.txt
+history/countries/FUT - Futaumi.txt
+gfx/flags/FUT.tga
+common/countries/ShinHyuga.txt
+history/countries/SUG - ShinHyuga.txt
+gfx/flags/SUG.tga
+common/countries/Satojima.txt
+history/countries/STJ - Satojima.txt
+gfx/flags/STJ.tga
+common/countries/ShinAwaji.txt
+history/countries/SHJ - ShinAwaji.txt
+gfx/flags/SHJ.tga
+common/countries/ShinBizen.txt
+history/countries/SBI - ShinBizen.txt
+gfx/flags/SBI.tga
+common/countries/ShinSettsu.txt
+history/countries/SSS - ShinSettsu.txt
+gfx/flags/SSS.tga
+common/countries/Sekido.txt
+history/countries/SKD - Sekido.txt
+gfx/flags/SKD.tga
+common/countries/ShinSatsuma.txt
+history/countries/SSM - ShinSatsuma.txt
+gfx/flags/SSM.tga
+common/countries/Okinawamura.txt
+history/countries/OKI - Okinawamura.txt
+gfx/flags/OKI.tga
+common/countries/Nagahama.txt
+history/countries/AAW - Nagahama.txt
+gfx/flags/AAW.tga
+common/countries/Ginkawa.txt
+history/countries/GIK - Ginkawa.txt
+gfx/flags/GIK.tga
+common/countries/ShinKaga.txt
+history/countries/SKG - ShinKaga.txt
+gfx/flags/SKG.tga
+common/countries/ShinNoto.txt
+history/countries/UUG - ShinNoto.txt
+gfx/flags/UUG.tga
+common/countries/ShinHigo.txt
+history/countries/GNA - ShinHigo.txt
+gfx/flags/GNA.tga
+common/countries/Tomeasu.txt
+history/countries/TOM - Tomeasu.txt
+gfx/flags/TOM.tga
+common/countries/ShinHizen.txt
+history/countries/MRH - ShinHizen.txt
+gfx/flags/MRH.tga
+common/countries/ShinNagato.txt
+history/countries/SGT - ShinNagato.txt
+gfx/flags/SGT.tga
+common/countries/ShinHarima.txt
+history/countries/SRA - ShinHarima.txt
+gfx/flags/SRA.tga
+common/countries/ShinTanba.txt
+history/countries/GYZ - ShinTanba.txt
+gfx/flags/GYZ.tga
+common/countries/Omori.txt
+history/countries/OMO - Omori.txt
+gfx/flags/OMO.tga
+common/countries/ShinTango.txt
+history/countries/ESR - ShinTango.txt
+gfx/flags/ESR.tga
+common/countries/Kasato.txt
+history/countries/KSA - Kasato.txt
+gfx/flags/KSA.tga
+common/countries/ShinNagasaki.txt
+history/countries/SGS - ShinNagasaki.txt
+gfx/flags/SGS.tga
+common/countries/ShinIzumo.txt
+history/countries/SZU - ShinIzumo.txt
+gfx/flags/SZU.tga
+common/countries/Takarayama.txt
+history/countries/TAY - Takarayama.txt
+gfx/flags/TAY.tga
+common/countries/ShinChoshu.txt
+history/countries/AAX - ShinChoshu.txt
+gfx/flags/AAX.tga
+common/countries/ShinHirado.txt
+history/countries/SDO - ShinHirado.txt
+gfx/flags/SDO.tga
+common/countries/ShinBungo.txt
+history/countries/SBU - ShinBungo.txt
+gfx/flags/SBU.tga
+common/countries/Minamihama.txt
+history/countries/MIM - Minamihama.txt
+gfx/flags/MIM.tga
+common/countries/Burumu.txt
+history/countries/BUM - Burumu.txt
+gfx/flags/BUM.tga
+common/countries/ShinRyukyu.txt
+history/countries/SRY - ShinRyukyu.txt
+gfx/flags/SRY.tga
+common/countries/ShinSado.txt
+history/countries/SSD - ShinSado.txt
+gfx/flags/SSD.tga
+common/countries/ShinTsushima.txt
+history/countries/STM - ShinTsushima.txt
+gfx/flags/STM.tga
+common/countries/SinHaeju.txt
+history/countries/SIJ - SinHaeju.txt
+gfx/flags/SIJ.tga
+common/countries/SinGanggye.txt
+history/countries/SGN - SinGanggye.txt
+gfx/flags/SGN.tga
+common/countries/Daeguseom.txt
+history/countries/DEO - Daeguseom.txt
+gfx/flags/DEO.tga
+common/countries/SinHamheung.txt
+history/countries/SMH - SinHamheung.txt
+gfx/flags/SMH.tga
+common/countries/Oho.txt
+history/countries/UPA - Oho.txt
+gfx/flags/UPA.tga
+common/countries/Bukji.txt
+history/countries/BUJ - Bukji.txt
+gfx/flags/BUJ.tga
+common/countries/Bingdo.txt
+history/countries/BIG - Bingdo.txt
+gfx/flags/BIG.tga
+common/countries/SinUiju.txt
+history/countries/SNJ - SinUiju.txt
+gfx/flags/SNJ.tga
+common/countries/Baeksan.txt
+history/countries/BEK - Baeksan.txt
+gfx/flags/BEK.tga
+common/countries/Cheongsan.txt
+history/countries/CEO - Cheongsan.txt
+gfx/flags/CEO.tga
+common/countries/SinIncheon.txt
+history/countries/MSU - SinIncheon.txt
+gfx/flags/MSU.tga
+common/countries/Jageunseom.txt
+history/countries/JGE - Jageunseom.txt
+gfx/flags/JGE.tga
+common/countries/SinSuwon.txt
+history/countries/SSW - SinSuwon.txt
+gfx/flags/SSW.tga
+common/countries/SinHanyang.txt
+history/countries/AAY - SinHanyang.txt
+gfx/flags/AAY.tga
+common/countries/SinGwangju.txt
+history/countries/SGW - SinGwangju.txt
+gfx/flags/SGW.tga
+common/countries/SinCheongju.txt
+history/countries/SCG - SinCheongju.txt
+gfx/flags/SCG.tga
+common/countries/SinGanghwa.txt
+history/countries/SGG - SinGanghwa.txt
+gfx/flags/SGG.tga
+common/countries/SinGongju.txt
+history/countries/SGJ - SinGongju.txt
+gfx/flags/SGJ.tga
+common/countries/SinJeonju.txt
+history/countries/SJO - SinJeonju.txt
+gfx/flags/SJO.tga
+common/countries/SinNaju.txt
+history/countries/SJU - SinNaju.txt
+gfx/flags/SJU.tga
+common/countries/SinMokpo.txt
+history/countries/SIP - SinMokpo.txt
+gfx/flags/SIP.tga
+common/countries/SinYeosu.txt
+history/countries/SYE - SinYeosu.txt
+gfx/flags/SYE.tga
+common/countries/Kkotseom.txt
+history/countries/KKO - Kkotseom.txt
+gfx/flags/KKO.tga
+common/countries/SinChungju.txt
+history/countries/SCJ - SinChungju.txt
+gfx/flags/SCJ.tga
+common/countries/Daegang.txt
+history/countries/DGA - Daegang.txt
+gfx/flags/DGA.tga
+common/countries/SinPyongan.txt
+history/countries/SNP - SinPyongan.txt
+gfx/flags/SNP.tga
+common/countries/Jeokto.txt
+history/countries/JEO - Jeokto.txt
+gfx/flags/JEO.tga
+common/countries/Pachappa.txt
+history/countries/PCP - Pachappa.txt
+gfx/flags/PCP.tga
+common/countries/Seohaean.txt
+history/countries/SEH - Seohaean.txt
+gfx/flags/SEH.tga
+common/countries/SinHamgyeong.txt
+history/countries/SMY - SinHamgyeong.txt
+gfx/flags/SMY.tga
+common/countries/SinGoryeo.txt
+history/countries/MXI - SinGoryeo.txt
+gfx/flags/MXI.tga
+common/countries/SinUlsan.txt
+history/countries/SLS - SinUlsan.txt
+gfx/flags/SLS.tga
+common/countries/SinGyeongju.txt
+history/countries/SYJ - SinGyeongju.txt
+gfx/flags/SYJ.tga
+common/countries/Eunsan.txt
+history/countries/EUN - Eunsan.txt
+gfx/flags/EUN.tga
+common/countries/SinAndong.txt
+history/countries/SDN - SinAndong.txt
+gfx/flags/SDN.tga
+common/countries/SinPohang.txt
+history/countries/SPO - SinPohang.txt
+gfx/flags/SPO.tga
+common/countries/SinDaegu.txt
+history/countries/SDG - SinDaegu.txt
+gfx/flags/SDG.tga
+common/countries/Aenikkaeng.txt
+history/countries/AEN - Aenikkaeng.txt
+gfx/flags/AEN.tga
+common/countries/Hwasan.txt
+history/countries/HWA - Hwasan.txt
+gfx/flags/HWA.tga
+common/countries/SinJinju.txt
+history/countries/SJI - SinJinju.txt
+gfx/flags/SJI.tga
+common/countries/SinGeoje.txt
+history/countries/SEJ - SinGeoje.txt
+gfx/flags/SEJ.tga
+common/countries/SinNamhae.txt
+history/countries/SSV - SinNamhae.txt
+gfx/flags/SSV.tga
+common/countries/Yangyang.txt
+history/countries/YAG - Yangyang.txt
+gfx/flags/YAG.tga
+common/countries/SinTongyeong.txt
+history/countries/SEG - SinTongyeong.txt
+gfx/flags/SEG.tga
+common/countries/Seoltangdo.txt
+history/countries/SLT - Seoltangdo.txt
+gfx/flags/SLT.tga
+common/countries/SinJeju.txt
+history/countries/SJJ - SinJeju.txt
+gfx/flags/SJJ.tga
+common/countries/Nokok.txt
+history/countries/CBI - Nokok.txt
+gfx/flags/CBI.tga
+common/countries/Susang.txt
+history/countries/SSG - Susang.txt
+gfx/flags/SSG.tga
+common/countries/Jeokdo.txt
+history/countries/JEK - Jeokdo.txt
+gfx/flags/JEK.tga
+common/countries/SinSilla.txt
+history/countries/SSI - SinSilla.txt
+gfx/flags/SSI.tga
+common/countries/Gowon.txt
+history/countries/GOW - Gowon.txt
+gfx/flags/GOW.tga
+common/countries/Ginhaean.txt
+history/countries/GIH - Ginhaean.txt
+gfx/flags/GIH.tga
+common/countries/Eungang.txt
+history/countries/EUG - Eungang.txt
+gfx/flags/EUG.tga
+common/countries/SinBaekje.txt
+history/countries/SBE - SinBaekje.txt
+gfx/flags/SBE.tga
+common/countries/Dongan.txt
+history/countries/DOA - Dongan.txt
+gfx/flags/DOA.tga
+common/countries/SinGaya.txt
+history/countries/ABC - SinGaya.txt
+gfx/flags/ABC.tga
+common/countries/Daemilim.txt
+history/countries/DMI - Daemilim.txt
+gfx/flags/DMI.tga
+common/countries/SinWando.txt
+history/countries/SWN - SinWando.txt
+gfx/flags/SWN.tga
+common/countries/Donggot.txt
+history/countries/DOT - Donggot.txt
+gfx/flags/DOT.tga
+common/countries/SinBusan.txt
+history/countries/SBS - SinBusan.txt
+gfx/flags/SBS.tga
+common/countries/SinGangneung.txt
+history/countries/ABD - SinGangneung.txt
+gfx/flags/ABD.tga
+common/countries/Keunsup.txt
+history/countries/KEU - Keunsup.txt
+gfx/flags/KEU.tga
+common/countries/SinSamcheok.txt
+history/countries/SSC - SinSamcheok.txt
+gfx/flags/SSC.tga
+common/countries/SinHanseong.txt
+history/countries/SOP - SinHanseong.txt
+gfx/flags/SOP.tga
+common/countries/SinGimhae.txt
+history/countries/SGI - SinGimhae.txt
+gfx/flags/SGI.tga
+common/countries/Namwon.txt
+history/countries/NMW - Namwon.txt
+gfx/flags/NMW.tga
+common/countries/Bosan.txt
+history/countries/BSN - Bosan.txt
+gfx/flags/BSN.tga
+common/countries/SinGaeseong.txt
+history/countries/ABF - SinGaeseong.txt
+gfx/flags/ABF.tga
+common/countries/Geumsan.txt
+history/countries/GEU - Geumsan.txt
+gfx/flags/GEU.tga
+common/countries/SinJindo.txt
+history/countries/SJN - SinJindo.txt
+gfx/flags/SJN.tga
+common/countries/Namhaean.txt
+history/countries/SUI - Namhaean.txt
+gfx/flags/SUI.tga
+common/countries/Seobu.txt
+history/countries/SOB - Seobu.txt
+gfx/flags/SOB.tga
+common/countries/SinHeuksan.txt
+history/countries/SKS - SinHeuksan.txt
+gfx/flags/SKS.tga
+common/countries/SinUlleung.txt
+history/countries/SLL - SinUlleung.txt
+gfx/flags/SLL.tga
+common/countries/Ssangseom.txt
+history/countries/SGM - Ssangseom.txt
+gfx/flags/SGM.tga
+common/countries/Qingqiu.txt
+history/countries/QIQ - Qingqiu.txt
+gfx/flags/QIQ.tga
+common/countries/Beiming.txt
+history/countries/BIM - Beiming.txt
+gfx/flags/BIM.tga
+common/countries/Jindi.txt
+history/countries/JID - Jindi.txt
+gfx/flags/JID.tga
+common/countries/Huaxia Bilu.txt
+history/countries/HUX - Huaxia Bilu.txt
+gfx/flags/HUX.tga
+common/countries/Xi Liangguang.txt
+history/countries/XLI - Xi Liangguang.txt
+gfx/flags/XLI.tga
+common/countries/Dong Liangguang.txt
+history/countries/DOL - Dong Liangguang.txt
+gfx/flags/DOL.tga
+common/countries/Nan Fusang.txt
+history/countries/NFS - Nan Fusang.txt
+gfx/flags/NFS.tga
+common/countries/Zhongdi.txt
+history/countries/ZHN - Zhongdi.txt
+gfx/flags/ZHN.tga
+common/countries/Zhourao.txt
+history/countries/ZHR - Zhourao.txt
+gfx/flags/ZHR.tga
+common/countries/Qiandao.txt
+history/countries/QIA - Qiandao.txt
+gfx/flags/QIA.tga
+common/countries/Da Fusang.txt
+history/countries/DAF - Da Fusang.txt
+gfx/flags/DAF.tga
+common/countries/ShinNippon.txt
+history/countries/SHP - ShinNippon.txt
+gfx/flags/SHP.tga
+common/countries/Kita Kaigan.txt
+history/countries/KII - Kita Kaigan.txt
+gfx/flags/KII.tga
+common/countries/Ogon.txt
+history/countries/OGO - Ogon.txt
+gfx/flags/OGO.tga
+common/countries/Andesu Renpo.txt
+history/countries/ANP - Andesu Renpo.txt
+gfx/flags/ANP.tga
+common/countries/NishiGiana.txt
+history/countries/VEU - NishiGiana.txt
+gfx/flags/VEU.tga
+common/countries/HigashiGiana.txt
+history/countries/HIA - HigashiGiana.txt
+gfx/flags/HIA.tga
+common/countries/ShinYamato.txt
+history/countries/SYM - ShinYamato.txt
+gfx/flags/SYM.tga
+common/countries/Chubei.txt
+history/countries/CHB - Chubei.txt
+gfx/flags/CHB.tga
+common/countries/Goshu.txt
+history/countries/GOH - Goshu.txt
+gfx/flags/GOH.tga
+common/countries/ShinChishima.txt
+history/countries/CIN - ShinChishima.txt
+gfx/flags/CIN.tga
+common/countries/DaiNobisupan.txt
+history/countries/DAB - DaiNobisupan.txt
+gfx/flags/DAB.tga
+common/countries/SinJoseon.txt
+history/countries/SJS - SinJoseon.txt
+gfx/flags/SJS.tga
+common/countries/Bukmi.txt
+history/countries/BUI - Bukmi.txt
+gfx/flags/BUI.tga
+common/countries/Hwanggeum.txt
+history/countries/HWN - Hwanggeum.txt
+gfx/flags/HWN.tga
+common/countries/SinGoguryeo.txt
+history/countries/SUY - SinGoguryeo.txt
+gfx/flags/SUY.tga
+common/countries/SeoGaiana.txt
+history/countries/VEG - SeoGaiana.txt
+gfx/flags/VEG.tga
+common/countries/DongGaiana.txt
+history/countries/DNA - DongGaiana.txt
+gfx/flags/DNA.tga
+common/countries/SinDaehan.txt
+history/countries/SDH - SinDaehan.txt
+gfx/flags/SDH.tga
+common/countries/Jungmi.txt
+history/countries/JUG - Jungmi.txt
+gfx/flags/JUG.tga
+common/countries/Hoju.txt
+history/countries/HOJ - Hoju.txt
+gfx/flags/HOJ.tga
+common/countries/Dadohae.txt
+history/countries/DDO - Dadohae.txt
+gfx/flags/DDO.tga
+common/countries/Mukseoga.txt
+history/countries/MUK - Mukseoga.txt
+gfx/flags/MUK.tga
+common/country_tags/formable_countries_eastasian.txt
+decisions/00_chinese_formables.txt
+decisions/00_japanese_formables.txt
+decisions/00_korean_formables.txt
+localisation/formables_eastasian_l_english.yml
+localisation/formables_eastasian_l_french.yml
+localisation/formables_eastasian_l_german.yml
+localisation/formables_eastasian_l_spanish.yml

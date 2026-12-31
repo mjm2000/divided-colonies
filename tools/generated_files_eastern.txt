@@ -1,0 +1,2331 @@
+common/countries/Uusi Ahvenanmaa.txt
+history/countries/UUS - Uusi Ahvenanmaa.txt
+gfx/flags/UUS.tga
+common/countries/Uusi Satakunta.txt
+history/countries/UUI - Uusi Satakunta.txt
+gfx/flags/UUI.tga
+common/countries/Uusi Uto.txt
+history/countries/UUU - Uusi Uto.txt
+gfx/flags/UUU.tga
+common/countries/Uusi Savo.txt
+history/countries/UUA - Uusi Savo.txt
+gfx/flags/UUA.tga
+common/countries/Uusi Kainuu.txt
+history/countries/UUK - Uusi Kainuu.txt
+gfx/flags/UUK.tga
+common/countries/Uusi Lappi.txt
+history/countries/UUL - Uusi Lappi.txt
+gfx/flags/UUL.tga
+common/countries/Uusi Petsamo.txt
+history/countries/UUP - Uusi Petsamo.txt
+gfx/flags/UUP.tga
+common/countries/Uusi Karjala.txt
+history/countries/UUR - Uusi Karjala.txt
+gfx/flags/UUR.tga
+common/countries/Uusi Kuusamo.txt
+history/countries/UUM - Uusi Kuusamo.txt
+gfx/flags/UUM.tga
+common/countries/Vihreat Vuoret.txt
+history/countries/VIH - Vihreat Vuoret.txt
+gfx/flags/VIH.tga
+common/countries/Uusi Turku.txt
+history/countries/UUT - Uusi Turku.txt
+gfx/flags/UUT.tga
+common/countries/Uusi Hanko.txt
+history/countries/UUH - Uusi Hanko.txt
+gfx/flags/UUH.tga
+common/countries/Uusi Porvoo.txt
+history/countries/UUO - Uusi Porvoo.txt
+gfx/flags/UUO.tga
+common/countries/Uusi Helsinki.txt
+history/countries/UUE - Uusi Helsinki.txt
+gfx/flags/UUE.tga
+common/countries/Uusi Espoo.txt
+history/countries/USI - Uusi Espoo.txt
+gfx/flags/USI.tga
+common/countries/Uusi Karjalankannas.txt
+history/countries/UUJ - Uusi Karjalankannas.txt
+gfx/flags/UUJ.tga
+common/countries/Finns Point.txt
+history/countries/FIS - Finns Point.txt
+gfx/flags/FIS.tga
+common/countries/Uusi Mora.txt
+history/countries/USM - Uusi Mora.txt
+gfx/flags/USM.tga
+common/countries/Uusi Uusimaa.txt
+history/countries/USU - Uusi Uusimaa.txt
+gfx/flags/USU.tga
+common/countries/Uusi Rauma.txt
+history/countries/USR - Uusi Rauma.txt
+gfx/flags/USR.tga
+common/countries/Uusi Naantali.txt
+history/countries/UUN - Uusi Naantali.txt
+gfx/flags/UUN.tga
+common/countries/Uusi Kotka.txt
+history/countries/USK - Uusi Kotka.txt
+gfx/flags/USK.tga
+common/countries/Lantana.txt
+history/countries/LAT - Lantana.txt
+gfx/flags/LAT.tga
+common/countries/Uusi Suomi.txt
+history/countries/USS - Uusi Suomi.txt
+gfx/flags/USS.tga
+common/countries/Uusi Pori.txt
+history/countries/USP - Uusi Pori.txt
+gfx/flags/USP.tga
+common/countries/Uusi Hame.txt
+history/countries/USH - Uusi Hame.txt
+gfx/flags/USH.tga
+common/countries/Uusi Lahti.txt
+history/countries/USL - Uusi Lahti.txt
+gfx/flags/USL.tga
+common/countries/Uusi Sampo.txt
+history/countries/USO - Uusi Sampo.txt
+gfx/flags/USO.tga
+common/countries/Sointula.txt
+history/countries/SIN - Sointula.txt
+gfx/flags/SIN.tga
+common/countries/Sitkan Suomi.txt
+history/countries/SIT - Sitkan Suomi.txt
+gfx/flags/SIT.tga
+common/countries/Uusi Pohjanmaa.txt
+history/countries/USJ - Uusi Pohjanmaa.txt
+gfx/flags/USJ.tga
+common/countries/Uusi Tampere.txt
+history/countries/UST - Uusi Tampere.txt
+gfx/flags/UST.tga
+common/countries/Uusi Lohja.txt
+history/countries/UIL - Uusi Lohja.txt
+gfx/flags/UIL.tga
+common/countries/Uusi Kuopio.txt
+history/countries/UIK - Uusi Kuopio.txt
+gfx/flags/UIK.tga
+common/countries/Uusi Mikkeli.txt
+history/countries/USE - Uusi Mikkeli.txt
+gfx/flags/USE.tga
+common/countries/Uusi Hamina.txt
+history/countries/USN - Uusi Hamina.txt
+gfx/flags/USN.tga
+common/countries/Uusi Joensuu.txt
+history/countries/UIJ - Uusi Joensuu.txt
+gfx/flags/UIJ.tga
+common/countries/Uusi Saimaa.txt
+history/countries/UIS - Uusi Saimaa.txt
+gfx/flags/UIS.tga
+common/countries/Uusi Lieksa.txt
+history/countries/UII - Uusi Lieksa.txt
+gfx/flags/UII.tga
+common/countries/Uusi Iisalmi.txt
+history/countries/UIA - Uusi Iisalmi.txt
+gfx/flags/UIA.tga
+common/countries/Uusi Raahe.txt
+history/countries/UIR - Uusi Raahe.txt
+gfx/flags/UIR.tga
+common/countries/Pyha Pelastaja.txt
+history/countries/PYH - Pyha Pelastaja.txt
+gfx/flags/PYH.tga
+common/countries/Uusi Kokkola.txt
+history/countries/UIO - Uusi Kokkola.txt
+gfx/flags/UIO.tga
+common/countries/Rikas Rannikko.txt
+history/countries/RIA - Rikas Rannikko.txt
+gfx/flags/RIA.tga
+common/countries/Itabo.txt
+history/countries/ITB - Itabo.txt
+gfx/flags/ITB.tga
+common/countries/Viljavakka.txt
+history/countries/VIV - Viljavakka.txt
+gfx/flags/VIV.tga
+common/countries/Uusi Vaasa.txt
+history/countries/UUV - Uusi Vaasa.txt
+gfx/flags/UUV.tga
+common/countries/Pikku Venetsia.txt
+history/countries/PIK - Pikku Venetsia.txt
+gfx/flags/PIK.tga
+common/countries/Uusi Koli.txt
+history/countries/UKO - Uusi Koli.txt
+gfx/flags/UKO.tga
+common/countries/Uusi Kalevala.txt
+history/countries/USV - Uusi Kalevala.txt
+gfx/flags/USV.tga
+common/countries/Uusi Outokumpu.txt
+history/countries/UIU - Uusi Outokumpu.txt
+gfx/flags/UIU.tga
+common/countries/Uusi Inari.txt
+history/countries/UIN - Uusi Inari.txt
+gfx/flags/UIN.tga
+common/countries/Colonia Finlandesa.txt
+history/countries/CLO - Colonia Finlandesa.txt
+gfx/flags/CLO.tga
+common/countries/Uusi Jyvaskyla.txt
+history/countries/UUY - Uusi Jyvaskyla.txt
+gfx/flags/UUY.tga
+common/countries/Uusi Kymi.txt
+history/countries/USY - Uusi Kymi.txt
+gfx/flags/USY.tga
+common/countries/Uusi Oulujoki.txt
+history/countries/UOU - Uusi Oulujoki.txt
+gfx/flags/UOU.tga
+common/countries/Uusi Paijanne.txt
+history/countries/UIP - Uusi Paijanne.txt
+gfx/flags/UIP.tga
+common/countries/Uusi Kemi.txt
+history/countries/UIE - Uusi Kemi.txt
+gfx/flags/UIE.tga
+common/countries/Uusi Tornio.txt
+history/countries/UIT - Uusi Tornio.txt
+gfx/flags/UIT.tga
+common/countries/Pyhainlahti.txt
+history/countries/PYA - Pyhainlahti.txt
+gfx/flags/PYA.tga
+common/countries/Uusi Kajaani.txt
+history/countries/UKA - Uusi Kajaani.txt
+gfx/flags/UKA.tga
+common/countries/Suuri Metsa.txt
+history/countries/SUU - Suuri Metsa.txt
+gfx/flags/SUU.tga
+common/countries/Pyha Henki.txt
+history/countries/PYE - Pyha Henki.txt
+gfx/flags/PYE.tga
+common/countries/Pyha Paavali.txt
+history/countries/PYP - Pyha Paavali.txt
+gfx/flags/PYP.tga
+common/countries/Penedo.txt
+history/countries/PEE - Penedo.txt
+gfx/flags/PEE.tga
+common/countries/Uusi Seinajoki.txt
+history/countries/UEI - Uusi Seinajoki.txt
+gfx/flags/UEI.tga
+common/countries/Uusi Orijarvi.txt
+history/countries/UIV - Uusi Orijarvi.txt
+gfx/flags/UIV.tga
+common/countries/Uusi Lappeenranta.txt
+history/countries/ULP - Uusi Lappeenranta.txt
+gfx/flags/ULP.tga
+common/countries/Uusi Imatra.txt
+history/countries/UIM - Uusi Imatra.txt
+gfx/flags/UIM.tga
+common/countries/Uusi Ulvila.txt
+history/countries/ULV - Uusi Ulvila.txt
+gfx/flags/ULV.tga
+common/countries/Etelainen Maa.txt
+history/countries/ETL - Etelainen Maa.txt
+gfx/flags/ETL.tga
+common/countries/Lantinen Maa.txt
+history/countries/LAM - Lantinen Maa.txt
+gfx/flags/LAM.tga
+common/countries/Pohjoinen Maa.txt
+history/countries/POJ - Pohjoinen Maa.txt
+gfx/flags/POJ.tga
+common/countries/Uusi Suursaari.txt
+history/countries/URS - Uusi Suursaari.txt
+gfx/flags/URS.tga
+common/countries/Uusi Porkkala.txt
+history/countries/UPO - Uusi Porkkala.txt
+gfx/flags/UPO.tga
+common/countries/Jaunventspils.txt
+history/countries/ENT - Jaunventspils.txt
+gfx/flags/ENT.tga
+common/countries/Jaunkandava.txt
+history/countries/NKV - Jaunkandava.txt
+gfx/flags/NKV.tga
+common/countries/Jaunsala.txt
+history/countries/JAU - Jaunsala.txt
+gfx/flags/JAU.tga
+common/countries/Jaunvidzeme.txt
+history/countries/NVZ - Jaunvidzeme.txt
+gfx/flags/NVZ.tga
+common/countries/Jaunlatgale.txt
+history/countries/NTG - Jaunlatgale.txt
+gfx/flags/NTG.tga
+common/countries/Jaunsamogitija.txt
+history/countries/MOJ - Jaunsamogitija.txt
+gfx/flags/MOJ.tga
+common/countries/Jaunsamsala.txt
+history/countries/JAS - Jaunsamsala.txt
+gfx/flags/JAS.tga
+common/countries/Jaunsigulda.txt
+history/countries/NIU - Jaunsigulda.txt
+gfx/flags/NIU.tga
+common/countries/Jaunaluksne.txt
+history/countries/NLK - Jaunaluksne.txt
+gfx/flags/NLK.tga
+common/countries/Zalie Kalni.txt
+history/countries/ZAL - Zalie Kalni.txt
+gfx/flags/ZAL.tga
+common/countries/Jaunliepaja.txt
+history/countries/NLP - Jaunliepaja.txt
+gfx/flags/NLP.tga
+common/countries/Jaunkolka.txt
+history/countries/AUN - Jaunkolka.txt
+gfx/flags/AUN.tga
+common/countries/Jauncesis.txt
+history/countries/AUC - Jauncesis.txt
+gfx/flags/AUC.tga
+common/countries/Jaunriga.txt
+history/countries/JAG - Jaunriga.txt
+gfx/flags/JAG.tga
+common/countries/Jaunogre.txt
+history/countries/JAE - Jaunogre.txt
+gfx/flags/JAE.tga
+common/countries/Jaunzemgale.txt
+history/countries/NZE - Jaunzemgale.txt
+gfx/flags/NZE.tga
+common/countries/Jaunbauska.txt
+history/countries/UNB - Jaunbauska.txt
+gfx/flags/UNB.tga
+common/countries/Marijas Zeme.txt
+history/countries/MRJ - Marijas Zeme.txt
+gfx/flags/MRJ.tga
+common/countries/Jaunvalmiera.txt
+history/countries/VLM - Jaunvalmiera.txt
+gfx/flags/VLM.tga
+common/countries/Jauntukums.txt
+history/countries/UNT - Jauntukums.txt
+gfx/flags/UNT.tga
+common/countries/Jaunsaldus.txt
+history/countries/UNS - Jaunsaldus.txt
+gfx/flags/UNS.tga
+common/countries/Jaunpavilosta.txt
+history/countries/AVL - Jaunpavilosta.txt
+gfx/flags/AVL.tga
+common/countries/Jaunengure.txt
+history/countries/UNE - Jaunengure.txt
+gfx/flags/UNE.tga
+common/countries/Jaunrezekne.txt
+history/countries/NZK - Jaunrezekne.txt
+gfx/flags/NZK.tga
+common/countries/Jaundaugava.txt
+history/countries/NDV - Jaundaugava.txt
+gfx/flags/NDV.tga
+common/countries/Jaunkuldiga.txt
+history/countries/JAK - Jaunkuldiga.txt
+gfx/flags/JAK.tga
+common/countries/Jaunludza.txt
+history/countries/AUL - Jaunludza.txt
+gfx/flags/AUL.tga
+common/countries/Jaunjurmala.txt
+history/countries/NJU - Jaunjurmala.txt
+gfx/flags/NJU.tga
+common/countries/Jaunsabile.txt
+history/countries/UNA - Jaunsabile.txt
+gfx/flags/UNA.tga
+common/countries/Jaunhijuma.txt
+history/countries/UNH - Jaunhijuma.txt
+gfx/flags/UNH.tga
+common/countries/Jaunlivonija.txt
+history/countries/LIO - Jaunlivonija.txt
+gfx/flags/LIO.tga
+common/countries/Jaunselpils.txt
+history/countries/JUN - Jaunselpils.txt
+gfx/flags/JUN.tga
+common/countries/Jaunmadona.txt
+history/countries/UNM - Jaunmadona.txt
+gfx/flags/UNM.tga
+common/countries/Jaungulbene.txt
+history/countries/NLB - Jaungulbene.txt
+gfx/flags/NLB.tga
+common/countries/Jauntalsi.txt
+history/countries/AUI - Jauntalsi.txt
+gfx/flags/AUI.tga
+common/countries/Jaunaizpute.txt
+history/countries/NAZ - Jaunaizpute.txt
+gfx/flags/NAZ.tga
+common/countries/Jaundobele.txt
+history/countries/UND - Jaundobele.txt
+gfx/flags/UND.tga
+common/countries/Jaunroja.txt
+history/countries/JAA - Jaunroja.txt
+gfx/flags/JAA.tga
+common/countries/Jaunkraslava.txt
+history/countries/KRS - Jaunkraslava.txt
+gfx/flags/KRS.tga
+common/countries/Jaunpreili.txt
+history/countries/UNP - Jaunpreili.txt
+gfx/flags/UNP.tga
+common/countries/Jaunmazsalaca.txt
+history/countries/AZS - Jaunmazsalaca.txt
+gfx/flags/AZS.tga
+common/countries/Pestitaja Zeme.txt
+history/countries/PEJ - Pestitaja Zeme.txt
+gfx/flags/PEJ.tga
+common/countries/Jaunlimbazi.txt
+history/countries/NLZ - Jaunlimbazi.txt
+gfx/flags/NLZ.tga
+common/countries/Bagatais Krasts.txt
+history/countries/BAK - Bagatais Krasts.txt
+gfx/flags/BAK.tga
+common/countries/Jaunjelgava.txt
+history/countries/NJL - Jaunjelgava.txt
+gfx/flags/NJL.tga
+common/countries/Jaunkabile.txt
+history/countries/UNK - Jaunkabile.txt
+gfx/flags/UNK.tga
+common/countries/Jaunmitava.txt
+history/countries/UNI - Jaunmitava.txt
+gfx/flags/UNI.tga
+common/countries/Tobago.txt
+history/countries/TOB - Tobago.txt
+gfx/flags/TOB.tga
+common/countries/Jaungaizins.txt
+history/countries/NGI - Jaungaizins.txt
+gfx/flags/NGI.tga
+common/countries/Jauncarnikava.txt
+history/countries/ANI - Jauncarnikava.txt
+gfx/flags/ANI.tga
+common/countries/Jaunstende.txt
+history/countries/UNN - Jaunstende.txt
+gfx/flags/UNN.tga
+common/countries/Jaungrobina.txt
+history/countries/JAB - Jaungrobina.txt
+gfx/flags/JAB.tga
+common/countries/Sudraba Upe.txt
+history/countries/SUD - Sudraba Upe.txt
+gfx/flags/SUD.tga
+common/countries/Jaunvalka.txt
+history/countries/AUK - Jaunvalka.txt
+gfx/flags/AUK.tga
+common/countries/Jaunsalacgriva.txt
+history/countries/LAG - Jaunsalacgriva.txt
+gfx/flags/LAG.tga
+common/countries/Jaunkurzeme.txt
+history/countries/NKZ - Jaunkurzeme.txt
+gfx/flags/NKZ.tga
+common/countries/Hercoga Jekaba Zeme.txt
+history/countries/HEC - Hercoga Jekaba Zeme.txt
+gfx/flags/HEC.tga
+common/countries/Jaunsloka.txt
+history/countries/ANO - Jaunsloka.txt
+gfx/flags/ANO.tga
+common/countries/Jaunkurland.txt
+history/countries/JAD - Jaunkurland.txt
+gfx/flags/JAD.tga
+common/countries/Visu Sveto Licis.txt
+history/countries/VIS - Visu Sveto Licis.txt
+gfx/flags/VIS.tga
+common/countries/Jaunlielvarde.txt
+history/countries/IEL - Jaunlielvarde.txt
+gfx/flags/IEL.tga
+common/countries/Lielais Mezs.txt
+history/countries/LIL - Lielais Mezs.txt
+gfx/flags/LIL.tga
+common/countries/Svetais Gars.txt
+history/countries/SVA - Svetais Gars.txt
+gfx/flags/SVA.tga
+common/countries/Varpa.txt
+history/countries/VRP - Varpa.txt
+gfx/flags/VRP.tga
+common/countries/Jaunlivzeme.txt
+history/countries/NIV - Jaunlivzeme.txt
+gfx/flags/NIV.tga
+common/countries/Jaunselija.txt
+history/countries/UNL - Jaunselija.txt
+gfx/flags/UNL.tga
+common/countries/Jaunskriveri.txt
+history/countries/SKR - Jaunskriveri.txt
+gfx/flags/SKR.tga
+common/countries/Jauntallina.txt
+history/countries/JAT - Jauntallina.txt
+gfx/flags/JAT.tga
+common/countries/Jauntartu.txt
+history/countries/AUU - Jauntartu.txt
+gfx/flags/AUU.tga
+common/countries/Karalienes Krasts.txt
+history/countries/KAE - Karalienes Krasts.txt
+gfx/flags/KAE.tga
+common/countries/Jaunpernava.txt
+history/countries/NPN - Jaunpernava.txt
+gfx/flags/NPN.tga
+common/countries/Rietumzeme.txt
+history/countries/RIE - Rietumzeme.txt
+gfx/flags/RIE.tga
+common/countries/Ziemelzeme.txt
+history/countries/ZIE - Ziemelzeme.txt
+gfx/flags/ZIE.tga
+common/countries/Jaunmuhu.txt
+history/countries/JUM - Jaunmuhu.txt
+gfx/flags/JUM.tga
+common/countries/Jaunnarva.txt
+history/countries/ANR - Jaunnarva.txt
+gfx/flags/ANR.tga
+common/countries/Naujoji Palanga.txt
+history/countries/IPL - Naujoji Palanga.txt
+gfx/flags/IPL.tga
+common/countries/Naujasis Skuodas.txt
+history/countries/SSK - Naujasis Skuodas.txt
+gfx/flags/SSK.tga
+common/countries/Naujoji Neringa.txt
+history/countries/INE - Naujoji Neringa.txt
+gfx/flags/INE.tga
+common/countries/Naujoji Aukstaitija.txt
+history/countries/STI - Naujoji Aukstaitija.txt
+gfx/flags/STI.tga
+common/countries/Naujoji Zemaitija.txt
+history/countries/EMJ - Naujoji Zemaitija.txt
+gfx/flags/EMJ.tga
+common/countries/Naujieji Anyksciai.txt
+history/countries/NKC - Naujieji Anyksciai.txt
+gfx/flags/NKC.tga
+common/countries/Naujoji Nida.txt
+history/countries/JOJ - Naujoji Nida.txt
+gfx/flags/JOJ.tga
+common/countries/Naujoji Utena.txt
+history/countries/OJU - Naujoji Utena.txt
+gfx/flags/OJU.tga
+common/countries/Naujieji Moletai.txt
+history/countries/IMO - Naujieji Moletai.txt
+gfx/flags/IMO.tga
+common/countries/Zalieji Kalnai.txt
+history/countries/ZAI - Zalieji Kalnai.txt
+gfx/flags/ZAI.tga
+common/countries/Naujoji Klaipeda.txt
+history/countries/KLA - Naujoji Klaipeda.txt
+gfx/flags/KLA.tga
+common/countries/Naujoji Juodkrante.txt
+history/countries/ODK - Naujoji Juodkrante.txt
+gfx/flags/ODK.tga
+common/countries/Naujieji Kedainiai.txt
+history/countries/EDA - Naujieji Kedainiai.txt
+gfx/flags/EDA.tga
+common/countries/Naujasis Vilnius.txt
+history/countries/SVL - Naujasis Vilnius.txt
+gfx/flags/SVL.tga
+common/countries/Naujieji Trakai.txt
+history/countries/JIT - Naujieji Trakai.txt
+gfx/flags/JIT.tga
+common/countries/Senandoras.txt
+history/countries/SEA - Senandoras.txt
+gfx/flags/SEA.tga
+common/countries/Naujasis Jurbarkas.txt
+history/countries/URR - Naujasis Jurbarkas.txt
+gfx/flags/URR.tga
+common/countries/Marijos Zeme.txt
+history/countries/MRO - Marijos Zeme.txt
+gfx/flags/MRO.tga
+common/countries/Naujoji Kernave.txt
+history/countries/IKR - Naujoji Kernave.txt
+gfx/flags/IKR.tga
+common/countries/Naujoji Silute.txt
+history/countries/JIS - Naujoji Silute.txt
+gfx/flags/JIS.tga
+common/countries/Naujoji Taurage.txt
+history/countries/ITU - Naujoji Taurage.txt
+gfx/flags/ITU.tga
+common/countries/Naujieji Prienai.txt
+history/countries/IPR - Naujieji Prienai.txt
+gfx/flags/IPR.tga
+common/countries/Naujasis Birstonas.txt
+history/countries/IRS - Naujasis Birstonas.txt
+gfx/flags/IRS.tga
+common/countries/Cikagos Lietuva.txt
+history/countries/CIK - Cikagos Lietuva.txt
+gfx/flags/CIK.tga
+common/countries/Naujasis Nemunas.txt
+history/countries/SEM - Naujasis Nemunas.txt
+gfx/flags/SEM.tga
+common/countries/Kosciuskos Zeme.txt
+history/countries/KOU - Kosciuskos Zeme.txt
+gfx/flags/KOU.tga
+common/countries/Naujoji Dzukija.txt
+history/countries/IDZ - Naujoji Dzukija.txt
+gfx/flags/IDZ.tga
+common/countries/Naujieji Druskininkai.txt
+history/countries/KIN - Naujieji Druskininkai.txt
+gfx/flags/KIN.tga
+common/countries/Naujieji Birzai.txt
+history/countries/JIB - Naujieji Birzai.txt
+gfx/flags/JIB.tga
+common/countries/Naujoji Rusne.txt
+history/countries/OJR - Naujoji Rusne.txt
+gfx/flags/OJR.tga
+common/countries/Naujoji Lietuva.txt
+history/countries/ILE - Naujoji Lietuva.txt
+gfx/flags/ILE.tga
+common/countries/Naujoji Suvalkija.txt
+history/countries/UVA - Naujoji Suvalkija.txt
+gfx/flags/UVA.tga
+common/countries/Naujasis Alytus.txt
+history/countries/ISY - Naujasis Alytus.txt
+gfx/flags/ISY.tga
+common/countries/Naujoji Varena.txt
+history/countries/JIV - Naujoji Varena.txt
+gfx/flags/JIV.tga
+common/countries/Naujoji Merkine.txt
+history/countries/IMR - Naujoji Merkine.txt
+gfx/flags/IMR.tga
+common/countries/Naujoji Punia.txt
+history/countries/OJP - Naujoji Punia.txt
+gfx/flags/OJP.tga
+common/countries/Naujieji Seinai.txt
+history/countries/JIE - Naujieji Seinai.txt
+gfx/flags/JIE.tga
+common/countries/Naujoji Vente.txt
+history/countries/OJV - Naujoji Vente.txt
+gfx/flags/OJV.tga
+common/countries/Naujasis Panevezys.txt
+history/countries/ANE - Naujasis Panevezys.txt
+gfx/flags/ANE.tga
+common/countries/Naujasis Rokiskis.txt
+history/countries/ROK - Naujasis Rokiskis.txt
+gfx/flags/ROK.tga
+common/countries/Naujoji Kretinga.txt
+history/countries/KRE - Naujoji Kretinga.txt
+gfx/flags/KRE.tga
+common/countries/Isganytojo Zeme.txt
+history/countries/ISG - Isganytojo Zeme.txt
+gfx/flags/ISG.tga
+common/countries/Naujoji Plunge.txt
+history/countries/JIP - Naujoji Plunge.txt
+gfx/flags/JIP.tga
+common/countries/Turtingasis Krantas.txt
+history/countries/TUG - Turtingasis Krantas.txt
+gfx/flags/TUG.tga
+common/countries/Naujieji Telsiai.txt
+history/countries/ITE - Naujieji Telsiai.txt
+gfx/flags/ITE.tga
+common/countries/Naujieji Mazeikiai.txt
+history/countries/AZI - Naujieji Mazeikiai.txt
+gfx/flags/AZI.tga
+common/countries/Naujasis Kaunas.txt
+history/countries/ISU - Naujasis Kaunas.txt
+gfx/flags/ISU.tga
+common/countries/Mazoji Venecija.txt
+history/countries/MZO - Mazoji Venecija.txt
+gfx/flags/MZO.tga
+common/countries/Naujieji Medininkai.txt
+history/countries/DII - Naujieji Medininkai.txt
+gfx/flags/DII.tga
+common/countries/Domeikos Zeme.txt
+history/countries/DOE - Domeikos Zeme.txt
+gfx/flags/DOE.tga
+common/countries/Naujasis Aukstojas.txt
+history/countries/UKT - Naujasis Aukstojas.txt
+gfx/flags/UKT.tga
+common/countries/Domeika.txt
+history/countries/DOI - Domeika.txt
+gfx/flags/DOI.tga
+common/countries/Sidabro Upe.txt
+history/countries/SID - Sidabro Upe.txt
+gfx/flags/SID.tga
+common/countries/Naujoji Marijampole.txt
+history/countries/IJA - Naujoji Marijampole.txt
+gfx/flags/IJA.tga
+common/countries/Naujasis Vilkaviskis.txt
+history/countries/KAV - Naujasis Vilkaviskis.txt
+gfx/flags/KAV.tga
+common/countries/Naujoji Sventoji.txt
+history/countries/SVO - Naujoji Sventoji.txt
+gfx/flags/SVO.tga
+common/countries/Naujasis Neris.txt
+history/countries/SIR - Naujasis Neris.txt
+gfx/flags/SIR.tga
+common/countries/Naujieji Kursiai.txt
+history/countries/IKU - Naujieji Kursiai.txt
+gfx/flags/IKU.tga
+common/countries/Naujieji Gargzdai.txt
+history/countries/GAG - Naujieji Gargzdai.txt
+gfx/flags/GAG.tga
+common/countries/Visu Sventuju Ilanka.txt
+history/countries/VIU - Visu Sventuju Ilanka.txt
+gfx/flags/VIU.tga
+common/countries/Naujoji Ukmerge.txt
+history/countries/IUK - Naujoji Ukmerge.txt
+gfx/flags/IUK.tga
+common/countries/Didzioji Giria.txt
+history/countries/DID - Didzioji Giria.txt
+gfx/flags/DID.tga
+common/countries/Sventoji Dvasia.txt
+history/countries/SVJ - Sventoji Dvasia.txt
+gfx/flags/SVJ.tga
+common/countries/Vila Zelina.txt
+history/countries/VIZ - Vila Zelina.txt
+gfx/flags/VIZ.tga
+common/countries/Naujieji Zarasai.txt
+history/countries/IZR - Naujieji Zarasai.txt
+gfx/flags/IZR.tga
+common/countries/Izi.txt
+history/countries/IZI - Izi.txt
+gfx/flags/IZI.tga
+common/countries/Naujieji Siauliai.txt
+history/countries/SIU - Naujieji Siauliai.txt
+gfx/flags/SIU.tga
+common/countries/Naujoji Pietine.txt
+history/countries/IPI - Naujoji Pietine.txt
+gfx/flags/IPI.tga
+common/countries/Naujasis Joniskis.txt
+history/countries/JOI - Naujasis Joniskis.txt
+gfx/flags/JOI.tga
+common/countries/Karalienes Zeme.txt
+history/countries/KRI - Karalienes Zeme.txt
+gfx/flags/KRI.tga
+common/countries/Pietu Zeme.txt
+history/countries/PIE - Pietu Zeme.txt
+gfx/flags/PIE.tga
+common/countries/Vakaru Zeme.txt
+history/countries/VAK - Vakaru Zeme.txt
+gfx/flags/VAK.tga
+common/countries/Siaures Zeme.txt
+history/countries/SIZ - Siaures Zeme.txt
+gfx/flags/SIZ.tga
+common/countries/Naujoji Tasmanija.txt
+history/countries/ASM - Naujoji Tasmanija.txt
+gfx/flags/ASM.tga
+common/countries/Naujoji Zelandija Lietuviu.txt
+history/countries/LIU - Naujoji Zelandija Lietuviu.txt
+gfx/flags/LIU.tga
+common/countries/Polnocne.txt
+history/countries/PON - Polnocne.txt
+gfx/flags/PON.tga
+common/countries/Nowe Wilno.txt
+history/countries/NWL - Nowe Wilno.txt
+gfx/flags/NWL.tga
+common/countries/Nowy Hel.txt
+history/countries/NWH - Nowy Hel.txt
+gfx/flags/NWH.tga
+common/countries/Kaszuby.txt
+history/countries/KAB - Kaszuby.txt
+gfx/flags/KAB.tga
+common/countries/Nowe Podlasie.txt
+history/countries/NOP - Nowe Podlasie.txt
+gfx/flags/NOP.tga
+common/countries/Nowy Modlin.txt
+history/countries/NWM - Nowy Modlin.txt
+gfx/flags/NWM.tga
+common/countries/Nowa Warmia.txt
+history/countries/NAW - Nowa Warmia.txt
+gfx/flags/NAW.tga
+common/countries/Nowe Prusy.txt
+history/countries/NWP - Nowe Prusy.txt
+gfx/flags/NWP.tga
+common/countries/Nowy Augustow.txt
+history/countries/NWS - Nowy Augustow.txt
+gfx/flags/NWS.tga
+common/countries/Zielone Gory.txt
+history/countries/ZIL - Zielone Gory.txt
+gfx/flags/ZIL.tga
+common/countries/Nowy Elblag.txt
+history/countries/MSS - Nowy Elblag.txt
+gfx/flags/MSS.tga
+common/countries/Nowy Wolin.txt
+history/countries/NWO - Nowy Wolin.txt
+gfx/flags/NWO.tga
+common/countries/Nowe Kujawy.txt
+history/countries/NOK - Nowe Kujawy.txt
+gfx/flags/NOK.tga
+common/countries/Nowa Korona.txt
+history/countries/NWK - Nowa Korona.txt
+gfx/flags/NWK.tga
+common/countries/Ziemia Niemcewicza.txt
+history/countries/ZII - Ziemia Niemcewicza.txt
+gfx/flags/ZII.tga
+common/countries/Ziemia Pulaskiego.txt
+history/countries/ZIA - Ziemia Pulaskiego.txt
+gfx/flags/ZIA.tga
+common/countries/Nowy Torun.txt
+history/countries/NWT - Nowy Torun.txt
+gfx/flags/NWT.tga
+common/countries/Ziemia Maryi.txt
+history/countries/ZIR - Ziemia Maryi.txt
+gfx/flags/ZIR.tga
+common/countries/Nowe Jamestown.txt
+history/countries/NWJ - Nowe Jamestown.txt
+gfx/flags/NWJ.tga
+common/countries/Nowy Zamosc.txt
+history/countries/NWZ - Nowy Zamosc.txt
+gfx/flags/NWZ.tga
+common/countries/Nowa Rugia.txt
+history/countries/SOC - Nowa Rugia.txt
+gfx/flags/SOC.tga
+common/countries/Sawanna Pulaskiego.txt
+history/countries/SAW - Sawanna Pulaskiego.txt
+gfx/flags/SAW.tga
+common/countries/Nowa Galicja.txt
+history/countries/NGJ - Nowa Galicja.txt
+gfx/flags/NGJ.tga
+common/countries/Nowa Polonia.txt
+history/countries/OHO - Nowa Polonia.txt
+gfx/flags/OHO.tga
+common/countries/Wladyslawia.txt
+history/countries/WLA - Wladyslawia.txt
+gfx/flags/WLA.tga
+common/countries/Panna Maria.txt
+history/countries/PAM - Panna Maria.txt
+gfx/flags/PAM.tga
+common/countries/Nowe Podole.txt
+history/countries/NWD - Nowe Podole.txt
+gfx/flags/NWD.tga
+common/countries/Arden Modrzejewskiej.txt
+history/countries/ARZ - Arden Modrzejewskiej.txt
+gfx/flags/ARZ.tga
+common/countries/Nowa Rudnica.txt
+history/countries/NDC - Nowa Rudnica.txt
+gfx/flags/NDC.tga
+common/countries/Ziemia Beniowskiego.txt
+history/countries/ZIB - Ziemia Beniowskiego.txt
+gfx/flags/ZIB.tga
+common/countries/Nowy Slask.txt
+history/countries/MEC - Nowy Slask.txt
+gfx/flags/MEC.tga
+common/countries/Nowa Wielkopolska.txt
+history/countries/NIE - Nowa Wielkopolska.txt
+gfx/flags/NIE.tga
+common/countries/Nowe Roztocze.txt
+history/countries/NZT - Nowe Roztocze.txt
+gfx/flags/NZT.tga
+common/countries/Nowe Kielce.txt
+history/countries/NKE - Nowe Kielce.txt
+gfx/flags/NKE.tga
+common/countries/Nowy Halicz.txt
+history/countries/NYZ - Nowy Halicz.txt
+gfx/flags/NYZ.tga
+common/countries/Nowy Przemysl.txt
+history/countries/NPZ - Nowy Przemysl.txt
+gfx/flags/NPZ.tga
+common/countries/Nowy Sandomierz.txt
+history/countries/NSZ - Nowy Sandomierz.txt
+gfx/flags/NSZ.tga
+common/countries/Nowy Kolobrzeg.txt
+history/countries/NBZ - Nowy Kolobrzeg.txt
+gfx/flags/NBZ.tga
+common/countries/Nowy Radom.txt
+history/countries/GUT - Nowy Radom.txt
+gfx/flags/GUT.tga
+common/countries/Nowe Opole.txt
+history/countries/CIP - Nowe Opole.txt
+gfx/flags/CIP.tga
+common/countries/Nowy Sacz.txt
+history/countries/NCZ - Nowy Sacz.txt
+gfx/flags/NCZ.tga
+common/countries/Swiety Zbawiciel.txt
+history/countries/SWT - Swiety Zbawiciel.txt
+gfx/flags/SWT.tga
+common/countries/Nowy Kalisz.txt
+history/countries/AAS - Nowy Kalisz.txt
+gfx/flags/AAS.tga
+common/countries/Bogate Wybrzeze.txt
+history/countries/BOG - Bogate Wybrzeze.txt
+gfx/flags/BOG.tga
+common/countries/Indie Zachodnie.txt
+history/countries/INZ - Indie Zachodnie.txt
+gfx/flags/INZ.tga
+common/countries/Cazale.txt
+history/countries/CAZ - Cazale.txt
+gfx/flags/CAZ.tga
+common/countries/Nowa Wizna.txt
+history/countries/NZN - Nowa Wizna.txt
+gfx/flags/NZN.tga
+common/countries/Mala Wenecja.txt
+history/countries/MLA - Mala Wenecja.txt
+gfx/flags/MLA.tga
+common/countries/Gory Andy.txt
+history/countries/GOR - Gory Andy.txt
+gfx/flags/GOR.tga
+common/countries/Ziemia Malinowskiego.txt
+history/countries/ZIN - Ziemia Malinowskiego.txt
+gfx/flags/ZIN.tga
+common/countries/Nowa Warszawa.txt
+history/countries/NZA - Nowa Warszawa.txt
+gfx/flags/NZA.tga
+common/countries/Ziemia Domeyki.txt
+history/countries/ZID - Ziemia Domeyki.txt
+gfx/flags/ZID.tga
+common/countries/Nowy Port.txt
+history/countries/NPT - Nowy Port.txt
+gfx/flags/NPT.tga
+common/countries/Nowy Paragwaj.txt
+history/countries/NPG - Nowy Paragwaj.txt
+gfx/flags/NPG.tga
+common/countries/Nowy Plock.txt
+history/countries/NPC - Nowy Plock.txt
+gfx/flags/NPC.tga
+common/countries/Nowa Wisla.txt
+history/countries/GYN - Nowa Wisla.txt
+gfx/flags/GYN.tga
+common/countries/Nowy Krolewiec.txt
+history/countries/NKW - Nowy Krolewiec.txt
+gfx/flags/NKW.tga
+common/countries/Nowy Puck.txt
+history/countries/NPK - Nowy Puck.txt
+gfx/flags/NPK.tga
+common/countries/Ziemia Arciszewskiego.txt
+history/countries/ZIC - Ziemia Arciszewskiego.txt
+gfx/flags/ZIC.tga
+common/countries/Zatoka Wszystkich Swietych.txt
+history/countries/ZAT - Zatoka Wszystkich Swietych.txt
+gfx/flags/ZAT.tga
+common/countries/Nowe Mazowsze.txt
+history/countries/NMZ - Nowe Mazowsze.txt
+gfx/flags/NMZ.tga
+common/countries/Wielka Puszcza.txt
+history/countries/WIE - Wielka Puszcza.txt
+gfx/flags/WIE.tga
+common/countries/Aguia Branca.txt
+history/countries/AGI - Aguia Branca.txt
+gfx/flags/AGI.tga
+common/countries/Nowa Polska.txt
+history/countries/NPS - Nowa Polska.txt
+gfx/flags/NPS.tga
+common/countries/Nowy Lwow.txt
+history/countries/NLW - Nowy Lwow.txt
+gfx/flags/NLW.tga
+common/countries/Nowe Pokucie.txt
+history/countries/RIR - Nowe Pokucie.txt
+gfx/flags/RIR.tga
+common/countries/Nowy Lublin.txt
+history/countries/MIG - Nowy Lublin.txt
+gfx/flags/MIG.tga
+common/countries/Ziemia Strzeleckiego.txt
+history/countries/ZIS - Ziemia Strzeleckiego.txt
+gfx/flags/ZIS.tga
+common/countries/Gora Kosciuszki.txt
+history/countries/GOK - Gora Kosciuszki.txt
+gfx/flags/GOK.tga
+common/countries/Ziemia Krolowej.txt
+history/countries/ZIK - Ziemia Krolowej.txt
+gfx/flags/ZIK.tga
+common/countries/Polish Hill River.txt
+history/countries/POI - Polish Hill River.txt
+gfx/flags/POI.tga
+common/countries/Ziemia Zachodnia.txt
+history/countries/ZIZ - Ziemia Zachodnia.txt
+gfx/flags/ZIZ.tga
+common/countries/Ziemia Polnocna.txt
+history/countries/ZIP - Ziemia Polnocna.txt
+gfx/flags/ZIP.tga
+common/countries/Nowy Baltyk.txt
+history/countries/NBT - Nowy Baltyk.txt
+gfx/flags/NBT.tga
+common/countries/Nowe Zulawy.txt
+history/countries/NZU - Nowe Zulawy.txt
+gfx/flags/NZU.tga
+common/countries/Nova Orava.txt
+history/countries/OAO - Nova Orava.txt
+gfx/flags/OAO.tga
+common/countries/Novy Liptov.txt
+history/countries/VYL - Novy Liptov.txt
+gfx/flags/VYL.tga
+common/countries/Novy Zitny Ostrov.txt
+history/countries/NZI - Novy Zitny Ostrov.txt
+gfx/flags/NZI.tga
+common/countries/Nova Morava.txt
+history/countries/VMR - Nova Morava.txt
+gfx/flags/VMR.tga
+common/countries/Nove Slezsko.txt
+history/countries/ESL - Nove Slezsko.txt
+gfx/flags/ESL.tga
+common/countries/Nova Sumava.txt
+history/countries/VSU - Nova Sumava.txt
+gfx/flags/VSU.tga
+common/countries/Novy Herrnhut.txt
+history/countries/HEN - Novy Herrnhut.txt
+gfx/flags/HEN.tga
+common/countries/Nove Krkonose.txt
+history/countries/KRO - Nove Krkonose.txt
+gfx/flags/KRO.tga
+common/countries/Novy Nachod.txt
+history/countries/VYN - Novy Nachod.txt
+gfx/flags/VYN.tga
+common/countries/Zelene Hory.txt
+history/countries/ZEL - Zelene Hory.txt
+gfx/flags/ZEL.tga
+common/countries/Nove Podkrkonosi.txt
+history/countries/KRN - Nove Podkrkonosi.txt
+gfx/flags/KRN.tga
+common/countries/Nova Kampa.txt
+history/countries/OVK - Nova Kampa.txt
+gfx/flags/OVK.tga
+common/countries/Novy Kolin.txt
+history/countries/OVY - Novy Kolin.txt
+gfx/flags/OVY.tga
+common/countries/Herrmanova Zeme.txt
+history/countries/HEM - Herrmanova Zeme.txt
+gfx/flags/HEM.tga
+common/countries/Nova Litomysl.txt
+history/countries/LIM - Nova Litomysl.txt
+gfx/flags/LIM.tga
+common/countries/Betlem.txt
+history/countries/BET - Betlem.txt
+gfx/flags/BET.tga
+common/countries/Ceska Reka.txt
+history/countries/CES - Ceska Reka.txt
+gfx/flags/CES.tga
+common/countries/Panstvi Bohemia.txt
+history/countries/PAV - Panstvi Bohemia.txt
+gfx/flags/PAV.tga
+common/countries/Nova Praha.txt
+history/countries/OVH - Nova Praha.txt
+gfx/flags/OVH.tga
+common/countries/Wachovia.txt
+history/countries/WAC - Wachovia.txt
+gfx/flags/WAC.tga
+common/countries/Nova Olomouc.txt
+history/countries/AOL - Nova Olomouc.txt
+gfx/flags/AOL.tga
+common/countries/Moravska Savannah.txt
+history/countries/MOK - Moravska Savannah.txt
+gfx/flags/MOK.tga
+common/countries/Nove Teplice.txt
+history/countries/ETP - Nove Teplice.txt
+gfx/flags/ETP.tga
+common/countries/Schoenbrunn.txt
+history/countries/SCE - Schoenbrunn.txt
+gfx/flags/SCE.tga
+common/countries/Nove Povltavi.txt
+history/countries/POV - Nove Povltavi.txt
+gfx/flags/POV.tga
+common/countries/Texaska Praha.txt
+history/countries/TES - Texaska Praha.txt
+gfx/flags/TES.tga
+common/countries/Nova Zilina.txt
+history/countries/VAZ - Nova Zilina.txt
+gfx/flags/VAZ.tga
+common/countries/Nova Plzen.txt
+history/countries/OVZ - Nova Plzen.txt
+gfx/flags/OVZ.tga
+common/countries/Nove Jeseniky.txt
+history/countries/JES - Nove Jeseniky.txt
+gfx/flags/JES.tga
+common/countries/Nove Beskydy.txt
+history/countries/EBS - Nove Beskydy.txt
+gfx/flags/EBS.tga
+common/countries/Maxmilianova Zeme.txt
+history/countries/MXM - Maxmilianova Zeme.txt
+gfx/flags/MXM.tga
+common/countries/Nova Hana.txt
+history/countries/NVH - Nova Hana.txt
+gfx/flags/NVH.tga
+common/countries/Kellerova Zeme.txt
+history/countries/KEE - Kellerova Zeme.txt
+gfx/flags/KEE.tga
+common/countries/Nova Vysocina.txt
+history/countries/VYS - Nova Vysocina.txt
+gfx/flags/VYS.tga
+common/countries/Nove Brno.txt
+history/countries/NVB - Nove Brno.txt
+gfx/flags/NVB.tga
+common/countries/Novy Cheb.txt
+history/countries/AAD - Novy Cheb.txt
+gfx/flags/AAD.tga
+common/countries/Nove Znojmo.txt
+history/countries/VEZ - Nove Znojmo.txt
+gfx/flags/VEZ.tga
+common/countries/Nove Podyji.txt
+history/countries/VEP - Nove Podyji.txt
+gfx/flags/VEP.tga
+common/countries/Nova Trebon.txt
+history/countries/VTE - Nova Trebon.txt
+gfx/flags/VTE.tga
+common/countries/Novy Pisek.txt
+history/countries/OVI - Novy Pisek.txt
+gfx/flags/OVI.tga
+common/countries/Novy Tabor.txt
+history/countries/OVB - Novy Tabor.txt
+gfx/flags/OVB.tga
+common/countries/Svaty Salvator.txt
+history/countries/SVY - Svaty Salvator.txt
+gfx/flags/SVY.tga
+common/countries/Moravske Bluefields.txt
+history/countries/MOU - Moravske Bluefields.txt
+gfx/flags/MOU.tga
+common/countries/Bohate Pobrezi.txt
+history/countries/BOA - Bohate Pobrezi.txt
+gfx/flags/BOA.tga
+common/countries/Nova Jihlava.txt
+history/countries/AJI - Nova Jihlava.txt
+gfx/flags/AJI.tga
+common/countries/Novy Trencin.txt
+history/countries/YTR - Novy Trencin.txt
+gfx/flags/YTR.tga
+common/countries/Nove Cechy.txt
+history/countries/OVE - Nove Cechy.txt
+gfx/flags/OVE.tga
+common/countries/Male Benatky.txt
+history/countries/MLE - Male Benatky.txt
+gfx/flags/MLE.tga
+common/countries/Novy Spis.txt
+history/countries/NVP - Novy Spis.txt
+gfx/flags/NVP.tga
+common/countries/Haenkova Zeme.txt
+history/countries/HAK - Haenkova Zeme.txt
+gfx/flags/HAK.tga
+common/countries/Novy Jachymov.txt
+history/countries/JAH - Novy Jachymov.txt
+gfx/flags/JAH.tga
+common/countries/Nova Nitra.txt
+history/countries/OAN - Nova Nitra.txt
+gfx/flags/OAN.tga
+common/countries/Stribrna Reka.txt
+history/countries/STB - Stribrna Reka.txt
+gfx/flags/STB.tga
+common/countries/Fricova Zeme.txt
+history/countries/FRC - Fricova Zeme.txt
+gfx/flags/FRC.tga
+common/countries/Novy Hradec.txt
+history/countries/VYH - Novy Hradec.txt
+gfx/flags/VYH.tga
+common/countries/Moravsky Suriname.txt
+history/countries/MOY - Moravsky Suriname.txt
+gfx/flags/MOY.tga
+common/countries/Fritzova Zeme.txt
+history/countries/FRT - Fritzova Zeme.txt
+gfx/flags/FRT.tga
+common/countries/Nova Opava.txt
+history/countries/OAP - Nova Opava.txt
+gfx/flags/OAP.tga
+common/countries/Novy Usti.txt
+history/countries/PEM - Novy Usti.txt
+gfx/flags/PEM.tga
+common/countries/Zatoka Vsech Svatych.txt
+history/countries/ZAO - Zatoka Vsech Svatych.txt
+gfx/flags/ZAO.tga
+common/countries/Nove Domazlice.txt
+history/countries/OMZ - Nove Domazlice.txt
+gfx/flags/OMZ.tga
+common/countries/Vrazova Zeme.txt
+history/countries/VRA - Vrazova Zeme.txt
+gfx/flags/VRA.tga
+common/countries/Duch Svaty.txt
+history/countries/DUC - Duch Svaty.txt
+gfx/flags/DUC.tga
+common/countries/Batatuba.txt
+history/countries/BAU - Batatuba.txt
+gfx/flags/BAU.tga
+common/countries/Novy Vysehrad.txt
+history/countries/VYE - Novy Vysehrad.txt
+gfx/flags/VYE.tga
+common/countries/Nove Podunaji.txt
+history/countries/POU - Nove Podunaji.txt
+gfx/flags/POU.tga
+common/countries/Kubickova Zeme.txt
+history/countries/KUI - Kubickova Zeme.txt
+gfx/flags/KUI.tga
+common/countries/Novy Zlin.txt
+history/countries/NTW - Novy Zlin.txt
+gfx/flags/NTW.tga
+common/countries/Nove Kladno.txt
+history/countries/VEK - Nove Kladno.txt
+gfx/flags/VEK.tga
+common/countries/Kralovnina Zeme.txt
+history/countries/KRV - Kralovnina Zeme.txt
+gfx/flags/KRV.tga
+common/countries/Jizni Zeme.txt
+history/countries/JIZ - Jizni Zeme.txt
+gfx/flags/JIZ.tga
+common/countries/Zapadni Zeme.txt
+history/countries/ZAA - Zapadni Zeme.txt
+gfx/flags/ZAA.tga
+common/countries/Severni Zeme.txt
+history/countries/SEE - Severni Zeme.txt
+gfx/flags/SEE.tga
+common/countries/Novy Slavkov.txt
+history/countries/YSL - Novy Slavkov.txt
+gfx/flags/YSL.tga
+common/countries/Puhoi.txt
+history/countries/PUH - Puhoi.txt
+gfx/flags/PUH.tga
+common/countries/Arkadia.txt
+history/countries/AKD - Arkadia.txt
+gfx/flags/AKD.tga
+common/countries/UjHeves.txt
+history/countries/UJH - UjHeves.txt
+gfx/flags/UJH.tga
+common/countries/Parmenius Foldje.txt
+history/countries/PAE - Parmenius Foldje.txt
+gfx/flags/PAE.tga
+common/countries/UjDunantul.txt
+history/countries/UJD - UjDunantul.txt
+gfx/flags/UJD.tga
+common/countries/UjSzepesseg.txt
+history/countries/UJS - UjSzepesseg.txt
+gfx/flags/UJS.tga
+common/countries/UjMaramaros.txt
+history/countries/UJM - UjMaramaros.txt
+gfx/flags/UJM.tga
+common/countries/UjJegesfold.txt
+history/countries/UJJ - UjJegesfold.txt
+gfx/flags/UJJ.tga
+common/countries/UjBereg.txt
+history/countries/UJB - UjBereg.txt
+gfx/flags/UJB.tga
+common/countries/UjUgocsa.txt
+history/countries/UJU - UjUgocsa.txt
+gfx/flags/UJU.tga
+common/countries/Zoldhegyek.txt
+history/countries/ZOL - Zoldhegyek.txt
+gfx/flags/ZOL.tga
+common/countries/UjPozsony.txt
+history/countries/UJP - UjPozsony.txt
+gfx/flags/UJP.tga
+common/countries/UjMargitsziget.txt
+history/countries/UJA - UjMargitsziget.txt
+gfx/flags/UJA.tga
+common/countries/UjGyor.txt
+history/countries/UJG - UjGyor.txt
+gfx/flags/UJG.tga
+common/countries/UjMagyarorszag.txt
+history/countries/UJY - UjMagyarorszag.txt
+gfx/flags/UJY.tga
+common/countries/UjKomarom.txt
+history/countries/UJK - UjKomarom.txt
+gfx/flags/UJK.tga
+common/countries/UjCsanad.txt
+history/countries/UJC - UjCsanad.txt
+gfx/flags/UJC.tga
+common/countries/UjBaranya.txt
+history/countries/UJR - UjBaranya.txt
+gfx/flags/UJR.tga
+common/countries/Maria Foldje.txt
+history/countries/MRF - Maria Foldje.txt
+gfx/flags/MRF.tga
+common/countries/UjSomogy.txt
+history/countries/UJO - UjSomogy.txt
+gfx/flags/UJO.tga
+common/countries/UjZala.txt
+history/countries/UJZ - UjZala.txt
+gfx/flags/UJZ.tga
+common/countries/Kovats Foldje.txt
+history/countries/KOV - Kovats Foldje.txt
+gfx/flags/KOV.tga
+common/countries/UjBacska.txt
+history/countries/UBA - UjBacska.txt
+gfx/flags/UBA.tga
+common/countries/UjFiume.txt
+history/countries/UJF - UjFiume.txt
+gfx/flags/UJF.tga
+common/countries/UjDebrecen.txt
+history/countries/UJE - UjDebrecen.txt
+gfx/flags/UJE.tga
+common/countries/Istvanfold.txt
+history/countries/IST - Istvanfold.txt
+gfx/flags/IST.tga
+common/countries/UjHortobagy.txt
+history/countries/UJT - UjHortobagy.txt
+gfx/flags/UJT.tga
+common/countries/Xantus Foldje.txt
+history/countries/XAN - Xantus Foldje.txt
+gfx/flags/XAN.tga
+common/countries/Haraszthy Foldje.txt
+history/countries/HAZ - Haraszthy Foldje.txt
+gfx/flags/HAZ.tga
+common/countries/UjKolozsvar.txt
+history/countries/UJL - UjKolozsvar.txt
+gfx/flags/UJL.tga
+common/countries/Benyovszky Foldje.txt
+history/countries/BEO - Benyovszky Foldje.txt
+gfx/flags/BEO.tga
+common/countries/UjPannonia.txt
+history/countries/UJN - UjPannonia.txt
+gfx/flags/UJN.tga
+common/countries/UjSzeged.txt
+history/countries/USZ - UjSzeged.txt
+gfx/flags/USZ.tga
+common/countries/UjBihar.txt
+history/countries/UJI - UjBihar.txt
+gfx/flags/UJI.tga
+common/countries/UjCsik.txt
+history/countries/UCS - UjCsik.txt
+gfx/flags/UCS.tga
+common/countries/UjArad.txt
+history/countries/UAR - UjArad.txt
+gfx/flags/UAR.tga
+common/countries/UjTemes.txt
+history/countries/UTE - UjTemes.txt
+gfx/flags/UTE.tga
+common/countries/UjEger.txt
+history/countries/UEG - UjEger.txt
+gfx/flags/UEG.tga
+common/countries/UjBalaton.txt
+history/countries/UBL - UjBalaton.txt
+gfx/flags/UBL.tga
+common/countries/UjVas.txt
+history/countries/UJV - UjVas.txt
+gfx/flags/UJV.tga
+common/countries/UjTolna.txt
+history/countries/UTO - UjTolna.txt
+gfx/flags/UTO.tga
+common/countries/UjFejer.txt
+history/countries/UFE - UjFejer.txt
+gfx/flags/UFE.tga
+common/countries/Szent Megvalto.txt
+history/countries/SZE - Szent Megvalto.txt
+gfx/flags/SZE.tga
+common/countries/UjVeszprem.txt
+history/countries/UVE - UjVeszprem.txt
+gfx/flags/UVE.tga
+common/countries/Gazdag Part.txt
+history/countries/GAD - Gazdag Part.txt
+gfx/flags/GAD.tga
+common/countries/NyugatIndia.txt
+history/countries/NII - NyugatIndia.txt
+gfx/flags/NII.tga
+common/countries/UjGyula.txt
+history/countries/UGY - UjGyula.txt
+gfx/flags/UGY.tga
+common/countries/UjErdely.txt
+history/countries/UER - UjErdely.txt
+gfx/flags/UER.tga
+common/countries/KisVelence.txt
+history/countries/KIS - KisVelence.txt
+gfx/flags/KIS.tga
+common/countries/UjHargita.txt
+history/countries/UHA - UjHargita.txt
+gfx/flags/UHA.tga
+common/countries/Karpatia.txt
+history/countries/KAP - Karpatia.txt
+gfx/flags/KAP.tga
+common/countries/UjSelmecbanya.txt
+history/countries/USC - UjSelmecbanya.txt
+gfx/flags/USC.tga
+common/countries/UjKunsag.txt
+history/countries/UKU - UjKunsag.txt
+gfx/flags/UKU.tga
+common/countries/Czetz Foldje.txt
+history/countries/CZE - Czetz Foldje.txt
+gfx/flags/CZE.tga
+common/countries/Orosz Laszlo Foldje.txt
+history/countries/ORS - Orosz Laszlo Foldje.txt
+gfx/flags/ORS.tga
+common/countries/UjMohacs.txt
+history/countries/UMO - UjMohacs.txt
+gfx/flags/UMO.tga
+common/countries/UjTisza.txt
+history/countries/UTI - UjTisza.txt
+gfx/flags/UTI.tga
+common/countries/UjDuna.txt
+history/countries/UDU - UjDuna.txt
+gfx/flags/UDU.tga
+common/countries/UjZemplen.txt
+history/countries/UZE - UjZemplen.txt
+gfx/flags/UZE.tga
+common/countries/UjSzolnok.txt
+history/countries/UZO - UjSzolnok.txt
+gfx/flags/UZO.tga
+common/countries/Mindenszentekobol.txt
+history/countries/MID - Mindenszentekobol.txt
+gfx/flags/MID.tga
+common/countries/UjBakony.txt
+history/countries/UBK - UjBakony.txt
+gfx/flags/UBK.tga
+common/countries/Szentmartonyi Foldje.txt
+history/countries/SZN - Szentmartonyi Foldje.txt
+gfx/flags/SZN.tga
+common/countries/Szentlelek.txt
+history/countries/SZT - Szentlelek.txt
+gfx/flags/SZT.tga
+common/countries/Arpadfalva.txt
+history/countries/ARF - Arpadfalva.txt
+gfx/flags/ARF.tga
+common/countries/UjEsztergom.txt
+history/countries/UEZ - UjEsztergom.txt
+gfx/flags/UEZ.tga
+common/countries/UjGomor.txt
+history/countries/UGO - UjGomor.txt
+gfx/flags/UGO.tga
+common/countries/UjKormocbanya.txt
+history/countries/UKM - UjKormocbanya.txt
+gfx/flags/UKM.tga
+common/countries/UjSopron.txt
+history/countries/UOP - UjSopron.txt
+gfx/flags/UOP.tga
+common/countries/UjTokaj.txt
+history/countries/UTK - UjTokaj.txt
+gfx/flags/UTK.tga
+common/countries/Kiralyno Foldje.txt
+history/countries/KIR - Kiralyno Foldje.txt
+gfx/flags/KIR.tga
+common/countries/Deli Fold.txt
+history/countries/DEF - Deli Fold.txt
+gfx/flags/DEF.tga
+common/countries/Nyugati Fold.txt
+history/countries/NGF - Nyugati Fold.txt
+gfx/flags/NGF.tga
+common/countries/Eszaki Fold.txt
+history/countries/ESZ - Eszaki Fold.txt
+gfx/flags/ESZ.tga
+common/countries/UjFerto.txt
+history/countries/UFR - UjFerto.txt
+gfx/flags/UFR.tga
+common/countries/UjHajdu.txt
+history/countries/UHJ - UjHajdu.txt
+gfx/flags/UHJ.tga
+common/countries/Noua Constanta.txt
+history/countries/ONS - Noua Constanta.txt
+gfx/flags/ONS.tga
+common/countries/Noua Suceava.txt
+history/countries/ASV - Noua Suceava.txt
+gfx/flags/ASV.tga
+common/countries/Noua Sulina.txt
+history/countries/UAS - Noua Sulina.txt
+gfx/flags/UAS.tga
+common/countries/Noua Moldova.txt
+history/countries/AML - Noua Moldova.txt
+gfx/flags/AML.tga
+common/countries/Noua Bucovina.txt
+history/countries/BUC - Noua Bucovina.txt
+gfx/flags/BUC.tga
+common/countries/Noul Maramures.txt
+history/countries/ARS - Noul Maramures.txt
+gfx/flags/ARS.tga
+common/countries/Noul Ceahlau.txt
+history/countries/LCE - Noul Ceahlau.txt
+gfx/flags/LCE.tga
+common/countries/Noul Neamt.txt
+history/countries/OUL - Noul Neamt.txt
+gfx/flags/OUL.tga
+common/countries/Noua Bistrita.txt
+history/countries/BIS - Noua Bistrita.txt
+gfx/flags/BIS.tga
+common/countries/Muntii Verzi.txt
+history/countries/MUI - Muntii Verzi.txt
+gfx/flags/MUI.tga
+common/countries/Noua Braila.txt
+history/countries/UAB - Noua Braila.txt
+gfx/flags/UAB.tga
+common/countries/Insula Serpilor Noua.txt
+history/countries/INS - Insula Serpilor Noua.txt
+gfx/flags/INS.tga
+common/countries/Noul Iasi.txt
+history/countries/CNE - Noul Iasi.txt
+gfx/flags/CNE.tga
+common/countries/Noul Bucuresti.txt
+history/countries/UCU - Noul Bucuresti.txt
+gfx/flags/UCU.tga
+common/countries/Noul Galati.txt
+history/countries/ULG - Noul Galati.txt
+gfx/flags/ULG.tga
+common/countries/Noua Muntenie.txt
+history/countries/MUE - Noua Muntenie.txt
+gfx/flags/MUE.tga
+common/countries/Noua Prahova.txt
+history/countries/APH - Noua Prahova.txt
+gfx/flags/APH.tga
+common/countries/Tara Mariei.txt
+history/countries/TRM - Tara Mariei.txt
+gfx/flags/TRM.tga
+common/countries/Noua Vlasca.txt
+history/countries/UAV - Noua Vlasca.txt
+gfx/flags/UAV.tga
+common/countries/Noua Craiova.txt
+history/countries/ACV - Noua Craiova.txt
+gfx/flags/ACV.tga
+common/countries/Noua Mehedinti.txt
+history/countries/EHE - Noua Mehedinti.txt
+gfx/flags/EHE.tga
+common/countries/Noul Buzau.txt
+history/countries/OUB - Noul Buzau.txt
+gfx/flags/OUB.tga
+common/countries/Noua Mangalia.txt
+history/countries/MNL - Noua Mangalia.txt
+gfx/flags/MNL.tga
+common/countries/Noua Ialomita.txt
+history/countries/IAO - Noua Ialomita.txt
+gfx/flags/IAO.tga
+common/countries/Noul Arges.txt
+history/countries/OUA - Noul Arges.txt
+gfx/flags/OUA.tga
+common/countries/Dunarea Texana.txt
+history/countries/DUA - Dunarea Texana.txt
+gfx/flags/DUA.tga
+common/countries/Noua Oltenie.txt
+history/countries/AOE - Noua Oltenie.txt
+gfx/flags/AOE.tga
+common/countries/Noul Mures.txt
+history/countries/OUM - Noul Mures.txt
+gfx/flags/OUM.tga
+common/countries/Noul Cluj.txt
+history/countries/NUJ - Noul Cluj.txt
+gfx/flags/NUJ.tga
+common/countries/Noua Putna.txt
+history/countries/OUP - Noua Putna.txt
+gfx/flags/OUP.tga
+common/countries/Noua Romanie.txt
+history/countries/AOM - Noua Romanie.txt
+gfx/flags/AOM.tga
+common/countries/Noul Bihor.txt
+history/countries/OUI - Noul Bihor.txt
+gfx/flags/OUI.tga
+common/countries/Noua Crisana.txt
+history/countries/ACS - Noua Crisana.txt
+gfx/flags/ACS.tga
+common/countries/Noul Fagaras.txt
+history/countries/LFG - Noul Fagaras.txt
+gfx/flags/LFG.tga
+common/countries/Noul Sibiu.txt
+history/countries/OUS - Noul Sibiu.txt
+gfx/flags/OUS.tga
+common/countries/Noua Tulcea.txt
+history/countries/UAT - Noua Tulcea.txt
+gfx/flags/UAT.tga
+common/countries/Noul Banat.txt
+history/countries/OUN - Noul Banat.txt
+gfx/flags/OUN.tga
+common/countries/Noua Letea.txt
+history/countries/OUE - Noua Letea.txt
+gfx/flags/OUE.tga
+common/countries/Noul Targoviste.txt
+history/countries/RGO - Noul Targoviste.txt
+gfx/flags/RGO.tga
+common/countries/Noua Hunedoara.txt
+history/countries/UNO - Noua Hunedoara.txt
+gfx/flags/UNO.tga
+common/countries/Noua Vrancea.txt
+history/countries/AVN - Noua Vrancea.txt
+gfx/flags/AVN.tga
+common/countries/Sfantul Mantuitor.txt
+history/countries/SFN - Sfantul Mantuitor.txt
+gfx/flags/SFN.tga
+common/countries/Noul Barlad.txt
+history/countries/ULB - Noul Barlad.txt
+gfx/flags/ULB.tga
+common/countries/Coasta Bogata.txt
+history/countries/COG - Coasta Bogata.txt
+gfx/flags/COG.tga
+common/countries/Noul Snagov.txt
+history/countries/ULN - Noul Snagov.txt
+gfx/flags/ULN.tga
+common/countries/Noul Hateg.txt
+history/countries/OUH - Noul Hateg.txt
+gfx/flags/OUH.tga
+common/countries/Noua Transilvanie.txt
+history/countries/CMA - Noua Transilvanie.txt
+gfx/flags/CMA.tga
+common/countries/Mica Venetie.txt
+history/countries/MIC - Mica Venetie.txt
+gfx/flags/MIC.tga
+common/countries/Noii Carpati.txt
+history/countries/NIP - Noii Carpati.txt
+gfx/flags/NIP.tga
+common/countries/Noua Alba.txt
+history/countries/AAE - Noua Alba.txt
+gfx/flags/AAE.tga
+common/countries/Noua Rosia Montana.txt
+history/countries/AON - Noua Rosia Montana.txt
+gfx/flags/AON.tga
+common/countries/Tara lui Popper.txt
+history/countries/TAP - Tara lui Popper.txt
+gfx/flags/TAP.tga
+common/countries/Raul de Argint.txt
+history/countries/RAU - Raul de Argint.txt
+gfx/flags/RAU.tga
+common/countries/Noul Baragan.txt
+history/countries/LBA - Noul Baragan.txt
+gfx/flags/LBA.tga
+common/countries/Noul Giurgiu.txt
+history/countries/LGI - Noul Giurgiu.txt
+gfx/flags/LGI.tga
+common/countries/Noul Olt.txt
+history/countries/GAA - Noul Olt.txt
+gfx/flags/GAA.tga
+common/countries/Noua Dunare.txt
+history/countries/UAD - Noua Dunare.txt
+gfx/flags/UAD.tga
+common/countries/Noua Valcea.txt
+history/countries/UAA - Noua Valcea.txt
+gfx/flags/UAA.tga
+common/countries/Noul Teleorman.txt
+history/countries/ELE - Noul Teleorman.txt
+gfx/flags/ELE.tga
+common/countries/Golful Tuturor Sfintilor.txt
+history/countries/GOF - Golful Tuturor Sfintilor.txt
+gfx/flags/GOF.tga
+common/countries/Noua Dobroge.txt
+history/countries/ADO - Noua Dobroge.txt
+gfx/flags/ADO.tga
+common/countries/Noii Codri.txt
+history/countries/NCD - Noii Codri.txt
+gfx/flags/NCD.tga
+common/countries/Duhul Sfant.txt
+history/countries/DUH - Duhul Sfant.txt
+gfx/flags/DUH.tga
+common/countries/Sfantul Pavel.txt
+history/countries/SFT - Sfantul Pavel.txt
+gfx/flags/SFT.tga
+common/countries/Noul Tomis.txt
+history/countries/OUO - Noul Tomis.txt
+gfx/flags/OUO.tga
+common/countries/Noua Campie.txt
+history/countries/UAC - Noua Campie.txt
+gfx/flags/UAC.tga
+common/countries/Noua Baia Mare.txt
+history/countries/BIA - Noua Baia Mare.txt
+gfx/flags/BIA.tga
+common/countries/Noul Sud.txt
+history/countries/NHW - Noul Sud.txt
+gfx/flags/NHW.tga
+common/countries/Noul Gorj.txt
+history/countries/NLJ - Noul Gorj.txt
+gfx/flags/NLJ.tga
+common/countries/Tara Reginei.txt
+history/countries/TRG - Tara Reginei.txt
+gfx/flags/TRG.tga
+common/countries/Tara Sudica.txt
+history/countries/TRC - Tara Sudica.txt
+gfx/flags/TRC.tga
+common/countries/Tara Apusului.txt
+history/countries/TRU - Tara Apusului.txt
+gfx/flags/TRU.tga
+common/countries/Tara de Miazanoapte.txt
+history/countries/TAZ - Tara de Miazanoapte.txt
+gfx/flags/TAZ.tga
+common/countries/Noua Ada Kaleh.txt
+history/countries/ADK - Noua Ada Kaleh.txt
+gfx/flags/ADK.tga
+common/countries/Noua Zeelanda Romana.txt
+history/countries/DAO - Noua Zeelanda Romana.txt
+gfx/flags/DAO.tga
+common/countries/Nova Volyn.txt
+history/countries/OAV - Nova Volyn.txt
+gfx/flags/OAV.tga
+common/countries/Nove Polissya.txt
+history/countries/POA - Nove Polissya.txt
+gfx/flags/POA.tga
+common/countries/Novy Zmiiny.txt
+history/countries/VYI - Novy Zmiiny.txt
+gfx/flags/VYI.tga
+common/countries/Nova Pidlyasha.txt
+history/countries/IDL - Nova Pidlyasha.txt
+gfx/flags/IDL.tga
+common/countries/Nova Bukovyna.txt
+history/countries/BUO - Nova Bukovyna.txt
+gfx/flags/BUO.tga
+common/countries/Kanadska Ukraina.txt
+history/countries/KAK - Kanadska Ukraina.txt
+gfx/flags/KAK.tga
+common/countries/Nova Belaya Vezha.txt
+history/countries/AYE - Nova Belaya Vezha.txt
+gfx/flags/AYE.tga
+common/countries/Novy Polatsk.txt
+history/countries/YPO - Novy Polatsk.txt
+gfx/flags/YPO.tga
+common/countries/Novy Vitsebsk.txt
+history/countries/VIB - Novy Vitsebsk.txt
+gfx/flags/VIB.tga
+common/countries/Zeleni Hory.txt
+history/countries/ZEI - Zeleni Hory.txt
+gfx/flags/ZEI.tga
+common/countries/Novy Chernihiv.txt
+history/countries/HEH - Novy Chernihiv.txt
+gfx/flags/HEH.tga
+common/countries/Nova Khortytsia.txt
+history/countries/ORT - Nova Khortytsia.txt
+gfx/flags/ORT.tga
+common/countries/Novy Minsk.txt
+history/countries/OYM - Novy Minsk.txt
+gfx/flags/OYM.tga
+common/countries/Novy Kyiv.txt
+history/countries/AAF - Novy Kyiv.txt
+gfx/flags/AAF.tga
+common/countries/Novy Hrodna.txt
+history/countries/VYO - Novy Hrodna.txt
+gfx/flags/VYO.tga
+common/countries/Shenandoah Ruska.txt
+history/countries/SHH - Shenandoah Ruska.txt
+gfx/flags/SHH.tga
+common/countries/Nova Poltava.txt
+history/countries/APO - Nova Poltava.txt
+gfx/flags/APO.tga
+common/countries/Zemlya Mariyi.txt
+history/countries/ZML - Zemlya Mariyi.txt
+gfx/flags/ZML.tga
+common/countries/Nova Sich.txt
+history/countries/NIH - Nova Sich.txt
+gfx/flags/NIH.tga
+common/countries/Novy Bratslav.txt
+history/countries/BRV - Novy Bratslav.txt
+gfx/flags/BRV.tga
+common/countries/Nova Uman.txt
+history/countries/SUT - Nova Uman.txt
+gfx/flags/SUT.tga
+common/countries/Nova Kherson.txt
+history/countries/AKH - Nova Kherson.txt
+gfx/flags/AKH.tga
+common/countries/Nova Odesa.txt
+history/countries/OAD - Nova Odesa.txt
+gfx/flags/OAD.tga
+common/countries/Nova Slobozhanshchyna.txt
+history/countries/NHC - Nova Slobozhanshchyna.txt
+gfx/flags/NHC.tga
+common/countries/Novy Dnipro.txt
+history/countries/VYD - Novy Dnipro.txt
+gfx/flags/VYD.tga
+common/countries/Nova Zaporizhzhia.txt
+history/countries/RIZ - Nova Zaporizhzhia.txt
+gfx/flags/RIZ.tga
+common/countries/Nove Pokuttya.txt
+history/countries/POK - Nove Pokuttya.txt
+gfx/flags/POK.tga
+common/countries/Zemlya Honcharenka.txt
+history/countries/ZEH - Zemlya Honcharenka.txt
+gfx/flags/ZEH.tga
+common/countries/Nova Zelena Ukraina.txt
+history/countries/AKI - Nova Zelena Ukraina.txt
+gfx/flags/AKI.tga
+common/countries/Novy Chornobyl.txt
+history/countries/HOR - Novy Chornobyl.txt
+gfx/flags/HOR.tga
+common/countries/Nova Ukraina.txt
+history/countries/AKN - Nova Ukraina.txt
+gfx/flags/AKN.tga
+common/countries/Novy Turau.txt
+history/countries/OYT - Novy Turau.txt
+gfx/flags/OYT.tga
+common/countries/Novy Pinsk.txt
+history/countries/OYI - Novy Pinsk.txt
+gfx/flags/OYI.tga
+common/countries/Nova Chorna Rus.txt
+history/countries/HOA - Nova Chorna Rus.txt
+gfx/flags/HOA.tga
+common/countries/Novy Navahrudak.txt
+history/countries/VAH - Novy Navahrudak.txt
+gfx/flags/VAH.tga
+common/countries/Novy Ochakiv.txt
+history/countries/YOC - Novy Ochakiv.txt
+gfx/flags/YOC.tga
+common/countries/Novy Kremenets.txt
+history/countries/REM - Novy Kremenets.txt
+gfx/flags/REM.tga
+common/countries/Nova Tavriya.txt
+history/countries/ATI - Nova Tavriya.txt
+gfx/flags/ATI.tga
+common/countries/Novy Lutsk.txt
+history/countries/OYL - Novy Lutsk.txt
+gfx/flags/OYL.tga
+common/countries/Novy Ostroh.txt
+history/countries/VOS - Novy Ostroh.txt
+gfx/flags/VOS.tga
+common/countries/Nova Vinnytsia.txt
+history/countries/INY - Nova Vinnytsia.txt
+gfx/flags/INY.tga
+common/countries/Svyaty Spas.txt
+history/countries/SYA - Svyaty Spas.txt
+gfx/flags/SYA.tga
+common/countries/Novy Kodak.txt
+history/countries/OYD - Novy Kodak.txt
+gfx/flags/OYD.tga
+common/countries/Bahaty Bereh.txt
+history/countries/BAY - Bahaty Bereh.txt
+gfx/flags/BAY.tga
+common/countries/Novy Perekop.txt
+history/countries/YPE - Novy Perekop.txt
+gfx/flags/YPE.tga
+common/countries/Nova Balta.txt
+history/countries/OAB - Nova Balta.txt
+gfx/flags/OAB.tga
+common/countries/Nova Halychyna.txt
+history/countries/AYC - Nova Halychyna.txt
+gfx/flags/AYC.tga
+common/countries/Mala Venetsiya.txt
+history/countries/MLV - Mala Venetsiya.txt
+gfx/flags/MLV.tga
+common/countries/Novi Karpaty.txt
+history/countries/IKA - Novi Karpaty.txt
+gfx/flags/IKA.tga
+common/countries/Novy Halych.txt
+history/countries/VYY - Novy Halych.txt
+gfx/flags/VYY.tga
+common/countries/Novy Drohobych.txt
+history/countries/ROH - Novy Drohobych.txt
+gfx/flags/ROH.tga
+common/countries/Nova Vovcha.txt
+history/countries/VVO - Nova Vovcha.txt
+gfx/flags/VVO.tga
+common/countries/Apostoles.txt
+history/countries/APS - Apostoles.txt
+gfx/flags/APS.tga
+common/countries/Encarnacion Ruska.txt
+history/countries/ENC - Encarnacion Ruska.txt
+gfx/flags/ENC.tga
+common/countries/San Javier.txt
+history/countries/SAJ - San Javier.txt
+gfx/flags/SAJ.tga
+common/countries/Nova Desna.txt
+history/countries/OAE - Nova Desna.txt
+gfx/flags/OAE.tga
+common/countries/Nova Prypyat.txt
+history/countries/APY - Nova Prypyat.txt
+gfx/flags/APY.tga
+common/countries/Novy Zhytomyr.txt
+history/countries/ZHY - Novy Zhytomyr.txt
+gfx/flags/ZHY.tga
+common/countries/Novy Korsun.txt
+history/countries/VKO - Novy Korsun.txt
+gfx/flags/VKO.tga
+common/countries/Zatoka Vsikh Svyatykh.txt
+history/countries/ZAK - Zatoka Vsikh Svyatykh.txt
+gfx/flags/ZAK.tga
+common/countries/Nova Cherkasy.txt
+history/countries/CEK - Nova Cherkasy.txt
+gfx/flags/CEK.tga
+common/countries/Nova Pushcha.txt
+history/countries/AHC - Nova Pushcha.txt
+gfx/flags/AHC.tga
+common/countries/Svyaty Dukh.txt
+history/countries/SVU - Svyaty Dukh.txt
+gfx/flags/SVU.tga
+common/countries/Svyaty Pavlo.txt
+history/countries/SYT - Svyaty Pavlo.txt
+gfx/flags/SYT.tga
+common/countries/Nova Yalta.txt
+history/countries/OAY - Nova Yalta.txt
+gfx/flags/OAY.tga
+common/countries/Prudentopolis.txt
+history/countries/PRE - Prudentopolis.txt
+gfx/flags/PRE.tga
+common/countries/Nova Solotvyna.txt
+history/countries/OLO - Nova Solotvyna.txt
+gfx/flags/OLO.tga
+common/countries/Novy Pivden.txt
+history/countries/VYP - Novy Pivden.txt
+gfx/flags/VYP.tga
+common/countries/Nova Rivne.txt
+history/countries/OAR - Nova Rivne.txt
+gfx/flags/OAR.tga
+common/countries/Zemlya Korolevy Ruska.txt
+history/countries/ZEK - Zemlya Korolevy Ruska.txt
+gfx/flags/ZEK.tga
+common/countries/Pivdenna Zemlya.txt
+history/countries/PIV - Pivdenna Zemlya.txt
+gfx/flags/PIV.tga
+common/countries/Zakhidna Zemlya.txt
+history/countries/ZAH - Zakhidna Zemlya.txt
+gfx/flags/ZAH.tga
+common/countries/Pivnichna Zemlya.txt
+history/countries/PIN - Pivnichna Zemlya.txt
+gfx/flags/PIN.tga
+common/countries/Novy Berezan.txt
+history/countries/YBE - Novy Berezan.txt
+gfx/flags/YBE.tga
+common/countries/Nova Zelandiya Ruska.txt
+history/countries/IYA - Nova Zelandiya Ruska.txt
+gfx/flags/IYA.tga
+common/countries/Nova Istra.txt
+history/countries/OAI - Nova Istra.txt
+gfx/flags/OAI.tga
+common/countries/Novi Kvarner.txt
+history/countries/IKV - Novi Kvarner.txt
+gfx/flags/IKV.tga
+common/countries/Novi Hvar.txt
+history/countries/NHV - Novi Hvar.txt
+gfx/flags/NHV.tga
+common/countries/Nova Slavonija.txt
+history/countries/LAV - Nova Slavonija.txt
+gfx/flags/LAV.tga
+common/countries/Nova Kranjska.txt
+history/countries/KAJ - Nova Kranjska.txt
+gfx/flags/KAJ.tga
+common/countries/Novi Triglav.txt
+history/countries/ITR - Novi Triglav.txt
+gfx/flags/ITR.tga
+common/countries/Nova Snijezna Zemlja.txt
+history/countries/NZM - Nova Snijezna Zemlja.txt
+gfx/flags/NZM.tga
+common/countries/Nova Koruska.txt
+history/countries/AKU - Nova Koruska.txt
+gfx/flags/AKU.tga
+common/countries/Nova Stajerska.txt
+history/countries/TAJ - Nova Stajerska.txt
+gfx/flags/TAJ.tga
+common/countries/Zelene Gore.txt
+history/countries/ZEG - Zelene Gore.txt
+gfx/flags/ZEG.tga
+common/countries/Novi Dubrovnik.txt
+history/countries/UBR - Novi Dubrovnik.txt
+gfx/flags/UBR.tga
+common/countries/Novi Vis.txt
+history/countries/RHD - Novi Vis.txt
+gfx/flags/RHD.tga
+common/countries/Novi Maribor.txt
+history/countries/IMA - Novi Maribor.txt
+gfx/flags/IMA.tga
+common/countries/Novi Beograd.txt
+history/countries/IBE - Novi Beograd.txt
+gfx/flags/IBE.tga
+common/countries/Novi Zadar.txt
+history/countries/OIZ - Novi Zadar.txt
+gfx/flags/OIZ.tga
+common/countries/Nova Slavija.txt
+history/countries/ASL - Nova Slavija.txt
+gfx/flags/ASL.tga
+common/countries/Novi Sibenik.txt
+history/countries/ISI - Novi Sibenik.txt
+gfx/flags/ISI.tga
+common/countries/Marijina Zemlja.txt
+history/countries/MRZ - Marijina Zemlja.txt
+gfx/flags/MRZ.tga
+common/countries/Nova Crvena Hrvatska.txt
+history/countries/HRV - Nova Crvena Hrvatska.txt
+gfx/flags/HRV.tga
+common/countries/Croatan.txt
+history/countries/CTN - Croatan.txt
+gfx/flags/CTN.tga
+common/countries/Nova Krajina.txt
+history/countries/AKJ - Nova Krajina.txt
+gfx/flags/AKJ.tga
+common/countries/Novi Split.txt
+history/countries/OIS - Novi Split.txt
+gfx/flags/OIS.tga
+common/countries/Nova Dalmacija.txt
+history/countries/ALM - Nova Dalmacija.txt
+gfx/flags/ALM.tga
+common/countries/Baragina Zemlja.txt
+history/countries/BAJ - Baragina Zemlja.txt
+gfx/flags/BAJ.tga
+common/countries/Plaquemines Dalmatinski.txt
+history/countries/PLQ - Plaquemines Dalmatinski.txt
+gfx/flags/PLQ.tga
+common/countries/Nova Posavina.txt
+history/countries/PSV - Nova Posavina.txt
+gfx/flags/PSV.tga
+common/countries/Nova Hercegovina.txt
+history/countries/CEG - Nova Hercegovina.txt
+gfx/flags/CEG.tga
+common/countries/Nova Boka.txt
+history/countries/CLF - Nova Boka.txt
+gfx/flags/CLF.tga
+common/countries/Nova Lika.txt
+history/countries/NIK - Nova Lika.txt
+gfx/flags/NIK.tga
+common/countries/Nova Aljaska Slavenska.txt
+history/countries/LAS - Nova Aljaska Slavenska.txt
+gfx/flags/LAS.tga
+common/countries/Nova Ilirija.txt
+history/countries/AIL - Nova Ilirija.txt
+gfx/flags/AIL.tga
+common/countries/Nova Sumadija.txt
+history/countries/SUM - Nova Sumadija.txt
+gfx/flags/SUM.tga
+common/countries/Konscakova Zemlja.txt
+history/countries/KOA - Konscakova Zemlja.txt
+gfx/flags/KOA.tga
+common/countries/Ratkajeva Tarahumara.txt
+history/countries/RAK - Ratkajeva Tarahumara.txt
+gfx/flags/RAK.tga
+common/countries/Nova Bosna.txt
+history/countries/OAS - Nova Bosna.txt
+gfx/flags/OAS.tga
+common/countries/Novi Kotor.txt
+history/countries/OIK - Novi Kotor.txt
+gfx/flags/OIK.tga
+common/countries/Novo Kosovo.txt
+history/countries/VOK - Novo Kosovo.txt
+gfx/flags/VOK.tga
+common/countries/Paletinova Zemlja.txt
+history/countries/PAI - Paletinova Zemlja.txt
+gfx/flags/PAI.tga
+common/countries/Nova Raska.txt
+history/countries/OAA - Nova Raska.txt
+gfx/flags/OAA.tga
+common/countries/Novi Prizren.txt
+history/countries/IPZ - Novi Prizren.txt
+gfx/flags/IPZ.tga
+common/countries/Novi Skadar.txt
+history/countries/VIK - Novi Skadar.txt
+gfx/flags/VIK.tga
+common/countries/Sveti Spas.txt
+history/countries/SET - Sveti Spas.txt
+gfx/flags/SET.tga
+common/countries/Nova Zeta.txt
+history/countries/AAG - Nova Zeta.txt
+gfx/flags/AAG.tga
+common/countries/Bogata Obala.txt
+history/countries/BOO - Bogata Obala.txt
+gfx/flags/BOO.tga
+common/countries/Novi Krk.txt
+history/countries/NKK - Novi Krk.txt
+gfx/flags/NKK.tga
+common/countries/Novi Brac.txt
+history/countries/NBC - Novi Brac.txt
+gfx/flags/NBC.tga
+common/countries/Nova Hrvatska.txt
+history/countries/HRA - Nova Hrvatska.txt
+gfx/flags/HRA.tga
+common/countries/Mala Venecija.txt
+history/countries/MLN - Mala Venecija.txt
+gfx/flags/MLN.tga
+common/countries/Nova Stara Planina.txt
+history/countries/APN - Nova Stara Planina.txt
+gfx/flags/APN.tga
+common/countries/Nova Ragusa.txt
+history/countries/VRG - Nova Ragusa.txt
+gfx/flags/VRG.tga
+common/countries/Novo Brdo.txt
+history/countries/UPR - Novo Brdo.txt
+gfx/flags/UPR.tga
+common/countries/Antofagasta Dalmatinska.txt
+history/countries/ANF - Antofagasta Dalmatinska.txt
+gfx/flags/ANF.tga
+common/countries/Srebrna Rijeka.txt
+history/countries/SRE - Srebrna Rijeka.txt
+gfx/flags/SRE.tga
+common/countries/Nova Vojvodina.txt
+history/countries/OJO - Nova Vojvodina.txt
+gfx/flags/OJO.tga
+common/countries/Novi Drac.txt
+history/countries/URY - Novi Drac.txt
+gfx/flags/URY.tga
+common/countries/Novi Losinj.txt
+history/countries/VIO - Novi Losinj.txt
+gfx/flags/VIO.tga
+common/countries/Nova Sava.txt
+history/countries/GAP - Nova Sava.txt
+gfx/flags/GAP.tga
+common/countries/Nova Neretva.txt
+history/countries/ANV - Nova Neretva.txt
+gfx/flags/ANV.tga
+common/countries/Nova Gracisa.txt
+history/countries/AGR - Nova Gracisa.txt
+gfx/flags/AGR.tga
+common/countries/Zaljev Svih Svetih.txt
+history/countries/ZAJ - Zaljev Svih Svetih.txt
+gfx/flags/ZAJ.tga
+common/countries/Novi Srem.txt
+history/countries/NIM - Novi Srem.txt
+gfx/flags/NIM.tga
+common/countries/Nova Arbanija.txt
+history/countries/ARJ - Nova Arbanija.txt
+gfx/flags/ARJ.tga
+common/countries/Sveti Duh.txt
+history/countries/SVH - Sveti Duh.txt
+gfx/flags/SVH.tga
+common/countries/Sveti Pavao.txt
+history/countries/SEI - Sveti Pavao.txt
+gfx/flags/SEI.tga
+common/countries/Nova Sofija.txt
+history/countries/VAF - Nova Sofija.txt
+gfx/flags/VAF.tga
+common/countries/Nova Trakija.txt
+history/countries/ATK - Nova Trakija.txt
+gfx/flags/ATK.tga
+common/countries/Nova Srebrenica.txt
+history/countries/EBR - Nova Srebrenica.txt
+gfx/flags/EBR.tga
+common/countries/Nova Juzna Slavija.txt
+history/countries/ASJ - Nova Juzna Slavija.txt
+gfx/flags/ASJ.tga
+common/countries/Novi Plovdiv.txt
+history/countries/IPO - Novi Plovdiv.txt
+gfx/flags/IPO.tga
+common/countries/Kraljicina Zemlja.txt
+history/countries/KRZ - Kraljicina Zemlja.txt
+gfx/flags/KRZ.tga
+common/countries/Juzna Zemlja.txt
+history/countries/JUZ - Juzna Zemlja.txt
+gfx/flags/JUZ.tga
+common/countries/Zapadna Zemlja.txt
+history/countries/ZAE - Zapadna Zemlja.txt
+gfx/flags/ZAE.tga
+common/countries/Sjeverna Zemlja.txt
+history/countries/SJV - Sjeverna Zemlja.txt
+gfx/flags/SJV.tga
+common/countries/Novi Cres.txt
+history/countries/TSM - Novi Cres.txt
+gfx/flags/TSM.tga
+common/countries/Nova Podgora.txt
+history/countries/APD - Nova Podgora.txt
+gfx/flags/APD.tga
+common/countries/Arkadhia.txt
+history/countries/ARH - Arkadhia.txt
+gfx/flags/ARH.tga
+common/countries/Nea Thessalia.txt
+history/countries/NBW - Nea Thessalia.txt
+gfx/flags/NBW.tga
+common/countries/Nea Thasos.txt
+history/countries/NWF - Nea Thasos.txt
+gfx/flags/NWF.tga
+common/countries/Nea Pylos.txt
+history/countries/NPY - Nea Pylos.txt
+gfx/flags/NPY.tga
+common/countries/Nea Ipiros.txt
+history/countries/UPC - Nea Ipiros.txt
+gfx/flags/UPC.tga
+common/countries/Yperborea.txt
+history/countries/YPR - Yperborea.txt
+gfx/flags/YPR.tga
+common/countries/Thoule.txt
+history/countries/THO - Thoule.txt
+gfx/flags/THO.tga
+common/countries/Nea Nicea.txt
+history/countries/NNC - Nea Nicea.txt
+gfx/flags/NNC.tga
+common/countries/Nea Karkathion.txt
+history/countries/NKT - Nea Karkathion.txt
+gfx/flags/NKT.tga
+common/countries/Prasina Ori.txt
+history/countries/PRA - Prasina Ori.txt
+gfx/flags/PRA.tga
+common/countries/Nea Athina.txt
+history/countries/MSH - Nea Athina.txt
+gfx/flags/MSH.tga
+common/countries/Nea Rodos.txt
+history/countries/RHE - Nea Rodos.txt
+gfx/flags/RHE.tga
+common/countries/Nea Korinthia.txt
+history/countries/NKH - Nea Korinthia.txt
+gfx/flags/NKH.tga
+common/countries/Nea Gi.txt
+history/countries/AAH - Nea Gi.txt
+gfx/flags/AAH.tga
+common/countries/Nea Attiki.txt
+history/countries/NTK - Nea Attiki.txt
+gfx/flags/NTK.tga
+common/countries/Nea Filadelfeia.txt
+history/countries/NIF - Nea Filadelfeia.txt
+gfx/flags/NIF.tga
+common/countries/Nea Argolida.txt
+history/countries/DEW - Nea Argolida.txt
+gfx/flags/DEW.tga
+common/countries/Nea Syrakuse.txt
+history/countries/MRD - Nea Syrakuse.txt
+gfx/flags/MRD.tga
+common/countries/Nea Chalchadon.txt
+history/countries/NLC - Nea Chalchadon.txt
+gfx/flags/NLC.tga
+common/countries/Nea Korfos.txt
+history/countries/NKF - Nea Korfos.txt
+gfx/flags/NKF.tga
+common/countries/Nea Monemvasia.txt
+history/countries/NMV - Nea Monemvasia.txt
+gfx/flags/NMV.tga
+common/countries/Nea Cherson.txt
+history/countries/GEI - Nea Cherson.txt
+gfx/flags/GEI.tga
+common/countries/Nea Smyrni.txt
+history/countries/NMY - Nea Smyrni.txt
+gfx/flags/NMY.tga
+common/countries/Nea Voiotia.txt
+history/countries/NIT - Nea Voiotia.txt
+gfx/flags/NIT.tga
+common/countries/Antigoni.txt
+history/countries/ANG - Antigoni.txt
+gfx/flags/ANG.tga
+common/countries/Nea Athena.txt
+history/countries/AAI - Nea Athena.txt
+gfx/flags/AAI.tga
+common/countries/Nea Kilikia.txt
+history/countries/NWX - Nea Kilikia.txt
+gfx/flags/NWX.tga
+common/countries/Nea Ptolemaia.txt
+history/countries/NPM - Nea Ptolemaia.txt
+gfx/flags/NPM.tga
+common/countries/Gi tou Foka.txt
+history/countries/GIT - Gi tou Foka.txt
+gfx/flags/GIT.tga
+common/countries/Gi tou Delarof.txt
+history/countries/GIO - Gi tou Delarof.txt
+gfx/flags/GIO.tga
+common/countries/Nea Kappadokia.txt
+history/countries/NPP - Nea Kappadokia.txt
+gfx/flags/NPP.tga
+common/countries/Nea Pontos.txt
+history/countries/NGC - Nea Pontos.txt
+gfx/flags/NGC.tga
+common/countries/Nea Sinope.txt
+history/countries/NNP - Nea Sinope.txt
+gfx/flags/NNP.tga
+common/countries/Nea Kozani.txt
+history/countries/NBY - Nea Kozani.txt
+gfx/flags/NBY.tga
+common/countries/Nea Ioannina.txt
+history/countries/AAJ - Nea Ioannina.txt
+gfx/flags/AAJ.tga
+common/countries/Nea Adrianople.txt
+history/countries/NDP - Nea Adrianople.txt
+gfx/flags/NDP.tga
+common/countries/Nea Edessa.txt
+history/countries/NXT - Nea Edessa.txt
+gfx/flags/NXT.tga
+common/countries/Nea Kriti.txt
+history/countries/YUN - Nea Kriti.txt
+gfx/flags/YUN.tga
+common/countries/Nea Chios.txt
+history/countries/GUE - Nea Chios.txt
+gfx/flags/GUE.tga
+common/countries/Nea Lesvos.txt
+history/countries/CIS - Nea Lesvos.txt
+gfx/flags/CIS.tga
+common/countries/Nea Limani.txt
+history/countries/HOU - Nea Limani.txt
+gfx/flags/HOU.tga
+common/countries/Agios Sotiras.txt
+history/countries/AGS - Agios Sotiras.txt
+gfx/flags/AGS.tga
+common/countries/Nea Nafplio.txt
+history/countries/NFP - Nea Nafplio.txt
+gfx/flags/NFP.tga
+common/countries/Plousia Akti.txt
+history/countries/PLS - Plousia Akti.txt
+gfx/flags/PLS.tga
+common/countries/Nea Kypros.txt
+history/countries/AAK - Nea Kypros.txt
+gfx/flags/AAK.tga
+common/countries/Thitikonesia.txt
+history/countries/THI - Thitikonesia.txt
+gfx/flags/THI.tga
+common/countries/Kassanthros.txt
+history/countries/KAO - Kassanthros.txt
+gfx/flags/KAO.tga
+common/countries/Mikri Venetia.txt
+history/countries/MII - Mikri Venetia.txt
+gfx/flags/MII.tga
+common/countries/Nea Trezbizond.txt
+history/countries/NTB - Nea Trezbizond.txt
+gfx/flags/NTB.tga
+common/countries/Nea Kandia.txt
+history/countries/AAO - Nea Kandia.txt
+gfx/flags/AAO.tga
+common/countries/Nea Sparti.txt
+history/countries/UPU - Nea Sparti.txt
+gfx/flags/UPU.tga
+common/countries/Nea Mani.txt
+history/countries/CIL - Nea Mani.txt
+gfx/flags/CIL.tga
+common/countries/Asimogi.txt
+history/countries/ASG - Asimogi.txt
+gfx/flags/ASG.tga
+common/countries/Nea Lakonia.txt
+history/countries/PAU - Nea Lakonia.txt
+gfx/flags/PAU.tga
+common/countries/Anatoliki Ochthi.txt
+history/countries/ANK - Anatoliki Ochthi.txt
+gfx/flags/ANK.tga
+common/countries/Nea Zakynthos.txt
+history/countries/NZY - Nea Zakynthos.txt
+gfx/flags/NZY.tga
+common/countries/Amazones.txt
+history/countries/AMS - Amazones.txt
+gfx/flags/AMS.tga
+common/countries/Nea Lefkada.txt
+history/countries/NFK - Nea Lefkada.txt
+gfx/flags/NFK.tga
+common/countries/Nea Patra.txt
+history/countries/PEB - Nea Patra.txt
+gfx/flags/PEB.tga
+common/countries/Kolpos Agion Panton.txt
+history/countries/KOP - Kolpos Agion Panton.txt
+gfx/flags/KOP.tga
+common/countries/Nea Selefkia.txt
+history/countries/GOZ - Nea Selefkia.txt
+gfx/flags/GOZ.tga
+common/countries/Nea Pindos.txt
+history/countries/NPD - Nea Pindos.txt
+gfx/flags/NPD.tga
+common/countries/Agio Pnevma.txt
+history/countries/AGP - Agio Pnevma.txt
+gfx/flags/AGP.tga
+common/countries/Agios Pavlos.txt
+history/countries/AGV - Agios Pavlos.txt
+gfx/flags/AGV.tga
+common/countries/Nea Thessaloniki.txt
+history/countries/AAP - Nea Thessaloniki.txt
+gfx/flags/AAP.tga
+common/countries/Nea Iostinianopolis.txt
+history/countries/NTP - Nea Iostinianopolis.txt
+gfx/flags/NTP.tga
+common/countries/Nea Siderokafsia.txt
+history/countries/NDK - Nea Siderokafsia.txt
+gfx/flags/NDK.tga
+common/countries/Nea Avstralia Ellinon.txt
+history/countries/AAQ - Nea Avstralia Ellinon.txt
+gfx/flags/AAQ.tga
+common/countries/Nea Ithaki.txt
+history/countries/VIC - Nea Ithaki.txt
+gfx/flags/VIC.tga
+common/countries/Gi tis Vasilissas.txt
+history/countries/GII - Gi tis Vasilissas.txt
+gfx/flags/GII.tga
+common/countries/Notia Gi.txt
+history/countries/SUH - Notia Gi.txt
+gfx/flags/SUH.tga
+common/countries/Neo Kastellorizo.txt
+history/countries/WEA - Neo Kastellorizo.txt
+gfx/flags/WEA.tga
+common/countries/Nea Kalymnos.txt
+history/countries/NLY - Nea Kalymnos.txt
+gfx/flags/NLY.tga
+common/countries/Nea Kythira.txt
+history/countries/TSA - Nea Kythira.txt
+gfx/flags/TSA.tga
+common/countries/Nea Anchialos.txt
+history/countries/NZD - Nea Anchialos.txt
+gfx/flags/NZD.tga
+common/countries/Kurzemes Amerika.txt
+history/countries/KUZ - Kurzemes Amerika.txt
+gfx/flags/KUZ.tga
+common/countries/Kurzemes Kanada.txt
+history/countries/KUE - Kurzemes Kanada.txt
+gfx/flags/KUE.tga
+common/countries/Kurzemes Kolumbija.txt
+history/countries/KUM - Kurzemes Kolumbija.txt
+gfx/flags/KUM.tga
+common/countries/Kurzemes Peru.txt
+history/countries/KUS - Kurzemes Peru.txt
+gfx/flags/KUS.tga
+common/countries/Kurzemes Gvajana.txt
+history/countries/KUG - Kurzemes Gvajana.txt
+gfx/flags/KUG.tga
+common/countries/Maza Gvajana.txt
+history/countries/MZA - Maza Gvajana.txt
+gfx/flags/MZA.tga
+common/countries/Kurzemes Brazilija.txt
+history/countries/KUA - Kurzemes Brazilija.txt
+gfx/flags/KUA.tga
+common/countries/Kurzemes Vidusamerika.txt
+history/countries/KUV - Kurzemes Vidusamerika.txt
+gfx/flags/KUV.tga
+common/countries/Kurzemes Australija.txt
+history/countries/KUU - Kurzemes Australija.txt
+gfx/flags/KUU.tga
+common/countries/Kurzemes Karibas.txt
+history/countries/KUK - Kurzemes Karibas.txt
+gfx/flags/KUK.tga
+common/countries/Kurzemes Meksika.txt
+history/countries/KZE - Kurzemes Meksika.txt
+gfx/flags/KZE.tga
+common/countries/Rzeczpospolita Amerykanska.txt
+history/countries/RZE - Rzeczpospolita Amerykanska.txt
+gfx/flags/RZE.tga
+common/countries/Kanada Polska.txt
+history/countries/KNA - Kanada Polska.txt
+gfx/flags/KNA.tga
+common/countries/Kolumbia Polska.txt
+history/countries/KOM - Kolumbia Polska.txt
+gfx/flags/KOM.tga
+common/countries/Peru Polskie.txt
+history/countries/PEK - Peru Polskie.txt
+gfx/flags/PEK.tga
+common/countries/Gujana Polska.txt
+history/countries/GUP - Gujana Polska.txt
+gfx/flags/GUP.tga
+common/countries/Mala Gujana.txt
+history/countries/MLU - Mala Gujana.txt
+gfx/flags/MLU.tga
+common/countries/Brazylia Polska.txt
+history/countries/BRP - Brazylia Polska.txt
+gfx/flags/BRP.tga
+common/countries/Ameryka Srodkowa Polska.txt
+history/countries/AMY - Ameryka Srodkowa Polska.txt
+gfx/flags/AMY.tga
+common/countries/Ziemia Poludniowa Polska.txt
+history/countries/ZIO - Ziemia Poludniowa Polska.txt
+gfx/flags/ZIO.tga
+common/countries/Nowa Kurlandia.txt
+history/countries/CIE - Nowa Kurlandia.txt
+gfx/flags/CIE.tga
+common/countries/Meksyk.txt
+history/countries/MEY - Meksyk.txt
+gfx/flags/MEY.tga
+common/country_tags/formable_countries_eastern.txt
+decisions/00_finnish_formables.txt
+decisions/00_latvian_formables.txt
+decisions/00_lithuanian_formables.txt
+decisions/00_polish_formables.txt
+decisions/00_czech_formables.txt
+decisions/00_hungarian_formables.txt
+decisions/00_romanian_formables.txt
+decisions/00_ruthenian_formables.txt
+decisions/00_south_slavic_formables.txt
+decisions/00_greek_formables.txt
+localisation/formables_eastern_l_english.yml
+localisation/formables_eastern_l_french.yml
+localisation/formables_eastern_l_german.yml
+localisation/formables_eastern_l_spanish.yml

@@ -245,6 +245,24 @@ Captains of the Archipelago|Give them an island, a wind and somebody else's bloc
 The Secret School|My bright little moon, light my way to go to school. No one is sure it ever existed. We'll build it now.|Btax.2|A.150 I
 Freedom or Death|There were two stripes for each syllable, someone counted later, and it came out right.|army.10 free|at.20 M.75
 The Great Idea|It began with a city we don't mention without sighing. It can be founded twice.|k12 cap18|KVNR""",
+"zh": """
+The Treasure Fleet Didn't Turn Back|At home they burned the logbooks. We had already unpacked.|k3|col pr.5
+A Hall for the Ancestors|The dead have come along in small wooden tablets, and have been given the best room.|k6 stab.1|L D.50
+Mutual Aid Society|Everyone from the same village pays in, and nobody drowns alone. The accounts are better kept than the treasury's.|Btrade.2 inc.5|gold.150 A.50
+The Examination|Any farmer's son may sit it. The question this year was how to govern a country without an emperor nearby.|Bcourt.2 adm.12|A.150
+Heaven Is High|And the emperor is far away. It used to be a complaint.|k15 stab.2|KTPX""",
+"ja": """
+Red Seal Ships|The shogun's licence was good for one voyage. Nobody wrote down that it had to be a return.|k3|nt.10 D.50
+Masterless Men|Ten thousand swords without a lord, and a continent without a road. It was somebody's best idea in years.|army.6 mil.8|at.15 M.50
+Rice Will Grow Here|So said the old man in the first year, and in the second, and in the third. In the fourth it did.|Btax.2 k7|D.75 p
+The Closed Country Is Behind Us|Whoever left could not come home, on pain of death. That settled where home was.|Bdock.2 dip.12|nt.15 pr.10
+A Sun That Rises in the West|From this shore one sees it set over the old country. The poets are still working on it.|k15 stab.2|KNMB""",
+"ko": """
+White Clothes|They wear white to the fields, and it comes home white. The neighbours have given up explaining it.|k3|col D.50
+Letters for Everyone|A wise man learns them in a morning, said the king who made them, and a fool in ten days. We've brought the ten-day primer.|Btax.2 adm.10|A.125
+Turtle Ships|A roof with spikes on it, and a dragon's head that smokes. The pirates of this ocean had not been warned.|navy.6 mil.10|nt.20 M.50
+Jars in the Ground|They bury their cabbage in autumn and dig it up in spring. It has kept more colonies alive than gunpowder.|k7 stab.1|L gold.125
+Even If the Sky Falls|There's a hole to climb out of, says the proverb. This is the hole, and we've furnished it.|k13 stab.2|KFNU""",
 }
 
 ECONOMIES = {   # goods that make it, and five missions

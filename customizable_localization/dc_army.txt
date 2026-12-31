@@ -457,6 +457,42 @@ defined_text = {
 		localisation_key = dc_army_name_ua_c
 		trigger = { has_country_flag = dc_army_set_ua has_country_flag = dc_army_is_c }
 	}
+	text = {
+		localisation_key = dc_army_name_zh_a
+		trigger = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_a }
+	}
+	text = {
+		localisation_key = dc_army_name_zh_b
+		trigger = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_b }
+	}
+	text = {
+		localisation_key = dc_army_name_zh_c
+		trigger = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_c }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_a
+		trigger = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_a }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_b
+		trigger = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_b }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_c
+		trigger = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_c }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_a
+		trigger = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_a }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_b
+		trigger = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_b }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_c
+		trigger = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_c }
+	}
 }
 defined_text = {
 	name = GetArmyManA
@@ -611,6 +647,18 @@ defined_text = {
 	text = {
 		localisation_key = dc_army_name_ua_a
 		trigger = { has_country_flag = dc_army_set_ua }
+	}
+	text = {
+		localisation_key = dc_army_name_zh_a
+		trigger = { has_country_flag = dc_army_set_zh }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_a
+		trigger = { has_country_flag = dc_army_set_ja }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_a
+		trigger = { has_country_flag = dc_army_set_ko }
 	}
 }
 defined_text = {
@@ -767,6 +815,18 @@ defined_text = {
 		localisation_key = dc_army_name_ua_b
 		trigger = { has_country_flag = dc_army_set_ua }
 	}
+	text = {
+		localisation_key = dc_army_name_zh_b
+		trigger = { has_country_flag = dc_army_set_zh }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_b
+		trigger = { has_country_flag = dc_army_set_ja }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_b
+		trigger = { has_country_flag = dc_army_set_ko }
+	}
 }
 defined_text = {
 	name = GetArmyManC
@@ -921,6 +981,18 @@ defined_text = {
 	text = {
 		localisation_key = dc_army_name_ua_c
 		trigger = { has_country_flag = dc_army_set_ua }
+	}
+	text = {
+		localisation_key = dc_army_name_zh_c
+		trigger = { has_country_flag = dc_army_set_zh }
+	}
+	text = {
+		localisation_key = dc_army_name_ja_c
+		trigger = { has_country_flag = dc_army_set_ja }
+	}
+	text = {
+		localisation_key = dc_army_name_ko_c
+		trigger = { has_country_flag = dc_army_set_ko }
 	}
 }
 defined_text = {

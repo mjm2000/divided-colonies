@@ -6869,7 +6869,7 @@ country_decisions = {
 				primary_culture = teuto_brazilian
 				primary_culture = colonial_german
 			}
-			NOT = { exists = HER }
+			NOT = { exists = HEA }
 			any_owned_province = { colonial_region = colonial_northwest_territory }
 			OR = {
 				ai = no
@@ -6881,7 +6881,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = HER }
+			NOT = { exists = HEA }
 			capital_scope = {
 				colonial_region = colonial_northwest_territory
 				is_core = ROOT
@@ -6928,7 +6928,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = HER
+			change_tag = HEA
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

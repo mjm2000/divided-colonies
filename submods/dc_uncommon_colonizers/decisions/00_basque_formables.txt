@@ -177,7 +177,7 @@ country_decisions = {
 				primary_culture = basque
 				primary_culture = amerikanuak
 			}
-			NOT = { exists = TRN }
+			NOT = { exists = TNU }
 			any_owned_province = { colonial_region = colonial_newfoundland }
 			OR = {
 				ai = no
@@ -189,7 +189,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = TRN }
+			NOT = { exists = TNU }
 			capital_scope = {
 				colonial_region = colonial_newfoundland
 				is_core = ROOT
@@ -236,7 +236,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = TRN
+			change_tag = TNU
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -2040,7 +2040,7 @@ country_decisions = {
 				primary_culture = basque
 				primary_culture = amerikanuak
 			}
-			NOT = { exists = TOL }
+			NOT = { exists = TOO }
 			any_owned_province = { colonial_region = colonial_texas }
 			OR = {
 				ai = no
@@ -2052,7 +2052,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = TOL }
+			NOT = { exists = TOO }
 			capital_scope = {
 				colonial_region = colonial_texas
 				is_core = ROOT
@@ -2099,7 +2099,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = TOL
+			change_tag = TOO
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

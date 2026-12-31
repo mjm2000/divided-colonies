@@ -7,13 +7,16 @@ group:american_territory:es QSM
 group:american_territory:fr QFM
 group:american_territory:ie STT
 group:american_territory:it STN
+group:american_territory:ja SHP
+group:american_territory:ko SJS
 group:american_territory:nl QNM
 group:american_territory:no STV
 group:american_territory:pl RZE
 group:american_territory:pt QPM
 group:american_territory:ru SOY
-group:american_territory:sc ABA
+group:american_territory:sc ABN
 group:american_territory:se NRF
+group:american_territory:zh QIQ
 group:australia_territory:ct AAT
 group:australia_territory:cu KUU
 group:australia_territory:de DEE
@@ -22,6 +25,8 @@ group:australia_territory:es QSU
 group:australia_territory:fr QFU
 group:australia_territory:ie ASR
 group:australia_territory:it TRL
+group:australia_territory:ja GOH
+group:australia_territory:ko HOJ
 group:australia_territory:nl QNU
 group:australia_territory:no AIA
 group:australia_territory:pl ZIO
@@ -29,6 +34,7 @@ group:australia_territory:pt QPU
 group:australia_territory:ru RUR
 group:australia_territory:sc SCR
 group:australia_territory:se SEU
+group:australia_territory:zh ZHR
 group:brazilian_guyana:ct PTU
 group:brazilian_guyana:cu MZA
 group:brazilian_guyana:de KLG
@@ -38,6 +44,8 @@ group:brazilian_guyana:es QSR
 group:brazilian_guyana:fr QFZ
 group:brazilian_guyana:ie GUB
 group:brazilian_guyana:it PIL
+group:brazilian_guyana:ja HIA
+group:brazilian_guyana:ko DNA
 group:brazilian_guyana:nl QNZ
 group:brazilian_guyana:no VEL
 group:brazilian_guyana:pl MLU
@@ -45,6 +53,7 @@ group:brazilian_guyana:pt QPZ
 group:brazilian_guyana:ru MYG
 group:brazilian_guyana:sc LES
 group:brazilian_guyana:se LIA
+group:brazilian_guyana:zh DOL
 group:brazilian_territory:ct BRC
 group:brazilian_territory:cu KUA
 group:brazilian_territory:de DER
@@ -54,6 +63,8 @@ group:brazilian_territory:es QSZ
 group:brazilian_territory:fr QFI
 group:brazilian_territory:ie HYB
 group:brazilian_territory:it BRO
+group:brazilian_territory:ja SYM
+group:brazilian_territory:ko SDH
 group:brazilian_territory:nl QNI
 group:brazilian_territory:no BRN
 group:brazilian_territory:pl BRP
@@ -61,6 +72,7 @@ group:brazilian_territory:pt QPI
 group:brazilian_territory:ru RUB
 group:brazilian_territory:sc SCB
 group:brazilian_territory:se SVB
+group:brazilian_territory:zh NFS
 group:canadian_territory:ct CNA
 group:canadian_territory:cu KUE
 group:canadian_territory:de DET
@@ -69,6 +81,8 @@ group:canadian_territory:es QSA
 group:canadian_territory:fr QFA
 group:canadian_territory:ie CEE
 group:canadian_territory:it CNT
+group:canadian_territory:ja KII
+group:canadian_territory:ko BUI
 group:canadian_territory:nl QNA
 group:canadian_territory:no CNI
 group:canadian_territory:pl KNA
@@ -76,6 +90,7 @@ group:canadian_territory:pt QPA
 group:canadian_territory:ru RUA
 group:canadian_territory:sc DOO
 group:canadian_territory:se SVK
+group:canadian_territory:zh BIM
 group:caribbean_territory:ct ATE
 group:caribbean_territory:cu KUK
 group:caribbean_territory:de DED
@@ -84,6 +99,8 @@ group:caribbean_territory:es QSI
 group:caribbean_territory:fr QFB
 group:caribbean_territory:ie MNT
 group:caribbean_territory:it AIE
+group:caribbean_territory:ja CIN
+group:caribbean_territory:ko DDO
 group:caribbean_territory:nl QNB
 group:caribbean_territory:no CIB
 group:caribbean_territory:pl CIE
@@ -91,6 +108,7 @@ group:caribbean_territory:pt QPB
 group:caribbean_territory:ru RUI
 group:caribbean_territory:sc CLD
 group:caribbean_territory:se SED
+group:caribbean_territory:zh QIA
 group:central_american_territory:ct AER
 group:central_american_territory:cu KUV
 group:central_american_territory:de DEM
@@ -99,6 +117,8 @@ group:central_american_territory:en QET
 group:central_american_territory:fr QFT
 group:central_american_territory:ie MEA
 group:central_american_territory:it AEC
+group:central_american_territory:ja CHB
+group:central_american_territory:ko JUG
 group:central_american_territory:nl QNT
 group:central_american_territory:no NMK
 group:central_american_territory:pl AMY
@@ -106,6 +126,7 @@ group:central_american_territory:pt QPT
 group:central_american_territory:ru RUT
 group:central_american_territory:sc ISH
 group:central_american_territory:se SEK
+group:central_american_territory:zh ZHN
 group:gran_colombian_territory:ct GRG
 group:gran_colombian_territory:cu KUM
 group:gran_colombian_territory:de WEL
@@ -114,13 +135,16 @@ group:gran_colombian_territory:en QER
 group:gran_colombian_territory:fr QFR
 group:gran_colombian_territory:ie CLN
 group:gran_colombian_territory:it GAB
+group:gran_colombian_territory:ja OGO
+group:gran_colombian_territory:ko HWN
 group:gran_colombian_territory:nl QNR
 group:gran_colombian_territory:no GAC
 group:gran_colombian_territory:pl KOM
 group:gran_colombian_territory:pt QPR
 group:gran_colombian_territory:ru RUO
-group:gran_colombian_territory:sc GRC
+group:gran_colombian_territory:sc GEE
 group:gran_colombian_territory:se SVM
+group:gran_colombian_territory:zh JID
 group:mexican_territory:ct MEL
 group:mexican_territory:cu KZE
 group:mexican_territory:de DEX
@@ -129,6 +153,8 @@ group:mexican_territory:en QEX
 group:mexican_territory:fr QFX
 group:mexican_territory:ie MIO
 group:mexican_territory:it TRO
+group:mexican_territory:ja DAB
+group:mexican_territory:ko MUK
 group:mexican_territory:nl QNX
 group:mexican_territory:no NOX
 group:mexican_territory:pl MEY
@@ -136,6 +162,7 @@ group:mexican_territory:pt QPX
 group:mexican_territory:ru RSK
 group:mexican_territory:sc SCX
 group:mexican_territory:se SVX
+group:mexican_territory:zh DAF
 group:peruvian_territory:ct ANC
 group:peruvian_territory:cu KUS
 group:peruvian_territory:de DEP
@@ -144,6 +171,8 @@ group:peruvian_territory:en QEE
 group:peruvian_territory:fr QFE
 group:peruvian_territory:ie PEL
 group:peruvian_territory:it PRT
+group:peruvian_territory:ja ANP
+group:peruvian_territory:ko SUY
 group:peruvian_territory:nl QNE
 group:peruvian_territory:no NRP
 group:peruvian_territory:pl PEK
@@ -151,15 +180,18 @@ group:peruvian_territory:pt QPE
 group:peruvian_territory:ru RUE
 group:peruvian_territory:sc CLE
 group:peruvian_territory:se SVR
+group:peruvian_territory:zh HUX
 group:venezuelan_guyana:ct GUC
 group:venezuelan_guyana:cu KUG
 group:venezuelan_guyana:de DEG
-group:venezuelan_guyana:dk DAG
+group:venezuelan_guyana:dk DNK
 group:venezuelan_guyana:en QEN
 group:venezuelan_guyana:es QSE
 group:venezuelan_guyana:fr QFN
 group:venezuelan_guyana:ie GUL
 group:venezuelan_guyana:it GUO
+group:venezuelan_guyana:ja VEU
+group:venezuelan_guyana:ko VEG
 group:venezuelan_guyana:nl QNN
 group:venezuelan_guyana:no NRY
 group:venezuelan_guyana:pl GUP
@@ -167,6 +199,7 @@ group:venezuelan_guyana:pt QPN
 group:venezuelan_guyana:ru RUV
 group:venezuelan_guyana:sc SCT
 group:venezuelan_guyana:se SVG
+group:venezuelan_guyana:zh XLI
 region:colonial_acadia:bq PLE
 region:colonial_acadia:ct SAD
 region:colonial_acadia:cu ENT
@@ -181,6 +214,8 @@ region:colonial_acadia:gr ARH
 region:colonial_acadia:hu AKD
 region:colonial_acadia:ie NUA
 region:colonial_acadia:it DAZ
+region:colonial_acadia:ja HIG
+region:colonial_acadia:ko SIJ
 region:colonial_acadia:lt IPL
 region:colonial_acadia:nl NAC
 region:colonial_acadia:no HOP
@@ -193,6 +228,7 @@ region:colonial_acadia:se NYA
 region:colonial_acadia:ua OAV
 region:colonial_acadia:wl YRA
 region:colonial_acadia:yu OAI
+region:colonial_acadia:zh HAO
 region:colonial_alaska:bq IPA
 region:colonial_alaska:ct BOR
 region:colonial_alaska:cu UNH
@@ -207,6 +243,8 @@ region:colonial_alaska:gr GIO
 region:colonial_alaska:hu BEO
 region:colonial_alaska:ie SLI
 region:colonial_alaska:it TEM
+region:colonial_alaska:ja HOK
+region:colonial_alaska:ko SMY
 region:colonial_alaska:lt OJR
 region:colonial_alaska:nl NAL
 region:colonial_alaska:no BJR
@@ -219,6 +257,7 @@ region:colonial_alaska:se NRL
 region:colonial_alaska:ua HOR
 region:colonial_alaska:wl GWD
 region:colonial_alaska:yu LAS
+region:colonial_alaska:zh TAW
 region:colonial_bahia:bq SAG
 region:colonial_bahia:ct BAT
 region:colonial_bahia:cu VIS
@@ -232,7 +271,9 @@ region:colonial_bahia:fr FBA
 region:colonial_bahia:gr KOP
 region:colonial_bahia:hu MID
 region:colonial_bahia:ie NBB
-region:colonial_bahia:it BAG
+region:colonial_bahia:it BII
+region:colonial_bahia:ja SRA
+region:colonial_bahia:ko SBS
 region:colonial_bahia:lt VIU
 region:colonial_bahia:nl NBA
 region:colonial_bahia:no NVG
@@ -245,6 +286,7 @@ region:colonial_bahia:se ALN
 region:colonial_bahia:ua ZAK
 region:colonial_bahia:wl LER
 region:colonial_bahia:yu ZAJ
+region:colonial_bahia:zh HIW
 region:colonial_california:bq KAI
 region:colonial_california:ct ALC
 region:colonial_california:cu NJU
@@ -259,6 +301,8 @@ region:colonial_california:gr NPM
 region:colonial_california:hu HAZ
 region:colonial_california:ie COT
 region:colonial_california:it UOV
+region:colonial_california:ja WAK
+region:colonial_california:ko PCP
 region:colonial_california:lt KIN
 region:colonial_california:nl NCA
 region:colonial_california:no VET
@@ -271,6 +315,7 @@ region:colonial_california:se NFN
 region:colonial_california:ua ZEH
 region:colonial_california:wl CED
 region:colonial_california:yu CLF
+region:colonial_california:zh SBO
 region:colonial_chiapas:bq LOO
 region:colonial_chiapas:ct APR
 region:colonial_chiapas:cu UNP
@@ -285,6 +330,8 @@ region:colonial_chiapas:gr CIS
 region:colonial_chiapas:hu UTO
 region:colonial_chiapas:ie NCN
 region:colonial_chiapas:it APG
+region:colonial_chiapas:ja EOM
+region:colonial_chiapas:ko SJI
 region:colonial_chiapas:lt ROK
 region:colonial_chiapas:nl NCH
 region:colonial_chiapas:no NVO
@@ -297,6 +344,7 @@ region:colonial_chiapas:se NVX
 region:colonial_chiapas:ua VOS
 region:colonial_chiapas:wl BRY
 region:colonial_chiapas:yu IPZ
+region:colonial_chiapas:zh XNU
 region:colonial_chile:bq ARU
 region:colonial_chile:ct ATL
 region:colonial_chile:cu JAB
@@ -311,6 +359,8 @@ region:colonial_chile:gr CIL
 region:colonial_chile:hu UKU
 region:colonial_chile:ie OHI
 region:colonial_chile:it CPI
+region:colonial_chile:ja AAW
+region:colonial_chile:ko GIH
 region:colonial_chile:lt DOI
 region:colonial_chile:nl NCI
 region:colonial_chile:no NNJ
@@ -323,6 +373,7 @@ region:colonial_chile:se NNK
 region:colonial_chile:ua VVO
 region:colonial_chile:wl GWI
 region:colonial_chile:yu ANF
+region:colonial_chile:zh CNG
 region:colonial_colombia:bq BAB
 region:colonial_colombia:ct TAA
 region:colonial_colombia:cu UNI
@@ -337,6 +388,8 @@ region:colonial_colombia:gr KAO
 region:colonial_colombia:hu UER
 region:colonial_colombia:ie ULA
 region:colonial_colombia:it TEZ
+region:colonial_colombia:ja SBI
+region:colonial_colombia:ko CBI
 region:colonial_colombia:lt ISU
 region:colonial_colombia:nl NCL
 region:colonial_colombia:no ERK
@@ -349,6 +402,7 @@ region:colonial_colombia:se GAR
 region:colonial_colombia:ua AYC
 region:colonial_colombia:wl GLY
 region:colonial_colombia:yu HRA
+region:colonial_colombia:zh CUI
 region:colonial_connecticut:bq HON
 region:colonial_connecticut:ct AMR
 region:colonial_connecticut:cu AUC
@@ -363,6 +417,8 @@ region:colonial_connecticut:gr NKH
 region:colonial_connecticut:hu UJG
 region:colonial_connecticut:ie NUD
 region:colonial_connecticut:it ABS
+region:colonial_connecticut:ja SIH
+region:colonial_connecticut:ko SSW
 region:colonial_connecticut:lt EDA
 region:colonial_connecticut:nl NCO
 region:colonial_connecticut:no COU
@@ -375,6 +431,7 @@ region:colonial_connecticut:se NYO
 region:colonial_connecticut:ua OYM
 region:colonial_connecticut:wl HAF
 region:colonial_connecticut:yu IMA
+region:colonial_connecticut:zh XIL
 region:colonial_costa_rica:bq KOS
 region:colonial_costa_rica:ct CST
 region:colonial_costa_rica:cu BAK
@@ -389,6 +446,8 @@ region:colonial_costa_rica:gr PLS
 region:colonial_costa_rica:hu GAD
 region:colonial_costa_rica:ie NRD
 region:colonial_costa_rica:it SVT
+region:colonial_costa_rica:ja SUG
+region:colonial_costa_rica:ko SEG
 region:colonial_costa_rica:lt TUG
 region:colonial_costa_rica:nl NCS
 region:colonial_costa_rica:no NSY
@@ -401,6 +460,7 @@ region:colonial_costa_rica:se RIK
 region:colonial_costa_rica:ua BAY
 region:colonial_costa_rica:wl LLA
 region:colonial_costa_rica:yu BOO
+region:colonial_costa_rica:zh JIA
 region:colonial_cuba:bq HAA
 region:colonial_cuba:ct VAI
 region:colonial_cuba:cu NJL
@@ -415,6 +475,8 @@ region:colonial_cuba:gr AAK
 region:colonial_cuba:hu NII
 region:colonial_cuba:ie NLM
 region:colonial_cuba:it INI
+region:colonial_cuba:ja STJ
+region:colonial_cuba:ko SLT
 region:colonial_cuba:lt ITE
 region:colonial_cuba:nl NCU
 region:colonial_cuba:no VEI
@@ -427,6 +489,7 @@ region:colonial_cuba:se VAT
 region:colonial_cuba:ua YPE
 region:colonial_cuba:wl MOA
 region:colonial_cuba:yu NKK
+region:colonial_cuba:zh TAO
 region:colonial_delaware:bq LEK
 region:colonial_delaware:ct APE
 region:colonial_delaware:cu UNB
@@ -441,6 +504,8 @@ region:colonial_delaware:gr DEW
 region:colonial_delaware:hu UJR
 region:colonial_delaware:ie NAN
 region:colonial_delaware:it ARV
+region:colonial_delaware:ja SIG
+region:colonial_delaware:ko SGG
 region:colonial_delaware:lt URR
 region:colonial_delaware:nl NDE
 region:colonial_delaware:no NLV
@@ -453,6 +518,7 @@ region:colonial_delaware:se NYR
 region:colonial_delaware:ua APO
 region:colonial_delaware:wl ABH
 region:colonial_delaware:yu ISI
+region:colonial_delaware:zh XIG
 region:colonial_espirito_santo:bq ESI
 region:colonial_espirito_santo:ct ESE
 region:colonial_espirito_santo:cu SVA
@@ -467,6 +533,8 @@ region:colonial_espirito_santo:gr AGP
 region:colonial_espirito_santo:hu SZT
 region:colonial_espirito_santo:ie NNH
 region:colonial_espirito_santo:it VTR
+region:colonial_espirito_santo:ja ESR
+region:colonial_espirito_santo:ko SSC
 region:colonial_espirito_santo:lt SVJ
 region:colonial_espirito_santo:nl NES
 region:colonial_espirito_santo:no DEH
@@ -479,6 +547,7 @@ region:colonial_espirito_santo:se HEL
 region:colonial_espirito_santo:ua SVU
 region:colonial_espirito_santo:wl YSB
 region:colonial_espirito_santo:yu SVH
+region:colonial_espirito_santo:zh XIM
 region:colonial_florida:bq FLR
 region:colonial_florida:ct AME
 region:colonial_florida:cu UNE
@@ -493,10 +562,12 @@ region:colonial_florida:gr NMY
 region:colonial_florida:hu UJF
 region:colonial_florida:ie NCC
 region:colonial_florida:it ASC
+region:colonial_florida:ja HNA
+region:colonial_florida:ko KKO
 region:colonial_florida:lt IRS
 region:colonial_florida:nl NFO
 region:colonial_florida:no NIN
-region:colonial_florida:pl NWC
+region:colonial_florida:pl NGJ
 region:colonial_florida:pt PFL
 region:colonial_florida:ro MNL
 region:colonial_florida:ru SAY
@@ -505,6 +576,7 @@ region:colonial_florida:se NLR
 region:colonial_florida:ua OAD
 region:colonial_florida:wl FFO
 region:colonial_florida:yu ALM
+region:colonial_florida:zh HUZ
 region:colonial_georgia:bq ZAR
 region:colonial_georgia:ct AAL
 region:colonial_georgia:cu AVL
@@ -519,6 +591,8 @@ region:colonial_georgia:gr GEI
 region:colonial_georgia:hu UBA
 region:colonial_georgia:ie NAR
 region:colonial_georgia:it OVL
+region:colonial_georgia:ja SKI
+region:colonial_georgia:ko SYE
 region:colonial_georgia:lt IPR
 region:colonial_georgia:nl NGE
 region:colonial_georgia:no GEG
@@ -531,6 +605,7 @@ region:colonial_georgia:se NYF
 region:colonial_georgia:ua AKH
 region:colonial_georgia:wl CAW
 region:colonial_georgia:yu OIS
+region:colonial_georgia:zh XIF
 region:colonial_goyaz:bq TUT
 region:colonial_goyaz:ct ASO
 region:colonial_goyaz:cu IEL
@@ -545,6 +620,8 @@ region:colonial_goyaz:gr GOZ
 region:colonial_goyaz:hu UBK
 region:colonial_goyaz:ie UIB
 region:colonial_goyaz:it AAZ
+region:colonial_goyaz:ja GYZ
+region:colonial_goyaz:ko ABD
 region:colonial_goyaz:lt IUK
 region:colonial_goyaz:nl NGZ
 region:colonial_goyaz:no GOA
@@ -557,6 +634,7 @@ region:colonial_goyaz:se GOY
 region:colonial_goyaz:ua CEK
 region:colonial_goyaz:wl DYN
 region:colonial_goyaz:yu NIM
+region:colonial_goyaz:zh XNI
 region:colonial_graopara:bq AGU
 region:colonial_graopara:ct AMI
 region:colonial_graopara:cu HEC
@@ -571,6 +649,8 @@ region:colonial_graopara:gr AMS
 region:colonial_graopara:hu UDU
 region:colonial_graopara:ie IRI
 region:colonial_graopara:it AMT
+region:colonial_graopara:ja TOM
+region:colonial_graopara:ko DMI
 region:colonial_graopara:lt SIR
 region:colonial_graopara:nl NGO
 region:colonial_graopara:no TUP
@@ -579,10 +659,11 @@ region:colonial_graopara:pt PGO
 region:colonial_graopara:ro UAD
 region:colonial_graopara:ru VYK
 region:colonial_graopara:sc TIA
-region:colonial_graopara:se GRP
+region:colonial_graopara:se GOP
 region:colonial_graopara:ua APY
 region:colonial_graopara:wl YRM
 region:colonial_graopara:yu GAP
+region:colonial_graopara:zh DAJ
 region:colonial_greenland:bq GRO
 region:colonial_greenland:ct AAN
 region:colonial_greenland:cu JAS
@@ -597,6 +678,8 @@ region:colonial_greenland:gr THO
 region:colonial_greenland:hu UJJ
 region:colonial_greenland:ie NUH
 region:colonial_greenland:it FRL
+region:colonial_greenland:ja YUK
+region:colonial_greenland:ko BIG
 region:colonial_greenland:lt JOJ
 region:colonial_greenland:nl NGR
 region:colonial_greenland:no GRD
@@ -609,6 +692,7 @@ region:colonial_greenland:se NYV
 region:colonial_greenland:ua AYE
 region:colonial_greenland:wl YRY
 region:colonial_greenland:yu NZM
+region:colonial_greenland:zh BIN
 region:colonial_guatemala:bq AZP
 region:colonial_guatemala:ct ATO
 region:colonial_guatemala:cu KRS
@@ -623,6 +707,8 @@ region:colonial_guatemala:gr GUE
 region:colonial_guatemala:hu UJV
 region:colonial_guatemala:ie NCE
 region:colonial_guatemala:it VUM
+region:colonial_guatemala:ja HIO
+region:colonial_guatemala:ko HWA
 region:colonial_guatemala:lt ANE
 region:colonial_guatemala:nl NGU
 region:colonial_guatemala:no NIO
@@ -635,6 +721,7 @@ region:colonial_guatemala:se NKL
 region:colonial_guatemala:ua OYL
 region:colonial_guatemala:wl RHY
 region:colonial_guatemala:yu OAA
+region:colonial_guatemala:zh HUO
 region:colonial_guyana:bq MRN
 region:colonial_guyana:ct NOB
 region:colonial_guyana:cu NKZ
@@ -649,6 +736,8 @@ region:colonial_guyana:gr NZY
 region:colonial_guyana:hu UTI
 region:colonial_guyana:ie NMO
 region:colonial_guyana:it ATS
+region:colonial_guyana:ja GNA
+region:colonial_guyana:ko ABC
 region:colonial_guyana:lt SVO
 region:colonial_guyana:nl NGY
 region:colonial_guyana:no GUN
@@ -661,6 +750,7 @@ region:colonial_guyana:se NYY
 region:colonial_guyana:ua OAE
 region:colonial_guyana:wl GLM
 region:colonial_guyana:yu VIO
+region:colonial_guyana:zh XIX
 region:colonial_hispaniola:bq ORO
 region:colonial_hispaniola:ct MLL
 region:colonial_hispaniola:cu UNK
@@ -675,7 +765,9 @@ region:colonial_hispaniola:gr THI
 region:colonial_hispaniola:hu UGY
 region:colonial_hispaniola:ie OIL
 region:colonial_hispaniola:it ISA
-region:colonial_hispaniola:lt AZE
+region:colonial_hispaniola:ja SHJ
+region:colonial_hispaniola:ko SJJ
+region:colonial_hispaniola:lt AZI
 region:colonial_hispaniola:nl NHI
 region:colonial_hispaniola:no NIS
 region:colonial_hispaniola:pl CAZ
@@ -687,6 +779,7 @@ region:colonial_hispaniola:se SAH
 region:colonial_hispaniola:ua OAB
 region:colonial_hispaniola:wl BAW
 region:colonial_hispaniola:yu NBC
+region:colonial_hispaniola:zh XNQ
 region:colonial_honduras:bq OND
 region:colonial_honduras:ct OVD
 region:colonial_honduras:cu AZS
@@ -701,6 +794,8 @@ region:colonial_honduras:gr HOU
 region:colonial_honduras:hu UFE
 region:colonial_honduras:ie NDU
 region:colonial_honduras:it VMA
+region:colonial_honduras:ja HOS
+region:colonial_honduras:ko SEJ
 region:colonial_honduras:lt KRE
 region:colonial_honduras:nl NHO
 region:colonial_honduras:no NLF
@@ -713,6 +808,7 @@ region:colonial_honduras:se NML
 region:colonial_honduras:ua INY
 region:colonial_honduras:wl MAC
 region:colonial_honduras:yu VIK
+region:colonial_honduras:zh XIE
 region:colonial_jersey:bq GET
 region:colonial_jersey:ct OVV
 region:colonial_jersey:cu JAE
@@ -727,6 +823,8 @@ region:colonial_jersey:gr NTK
 region:colonial_jersey:hu UJK
 region:colonial_jersey:ie NAU
 region:colonial_jersey:it VAR
+region:colonial_jersey:ja SMU
+region:colonial_jersey:ko SGW
 region:colonial_jersey:lt JIT
 region:colonial_jersey:nl NJE
 region:colonial_jersey:no NSF
@@ -739,6 +837,7 @@ region:colonial_jersey:se NYL
 region:colonial_jersey:ua VYO
 region:colonial_jersey:wl CAF
 region:colonial_jersey:yu OIZ
+region:colonial_jersey:zh XIS
 region:colonial_la_plata:bq BUE
 region:colonial_la_plata:ct NON
 region:colonial_la_plata:cu SUD
@@ -753,6 +852,8 @@ region:colonial_la_plata:gr ASG
 region:colonial_la_plata:hu CZE
 region:colonial_la_plata:ie TIN
 region:colonial_la_plata:it VAV
+region:colonial_la_plata:ja GIK
+region:colonial_la_plata:ko EUG
 region:colonial_la_plata:lt SID
 region:colonial_la_plata:nl NLA
 region:colonial_la_plata:no SLV
@@ -765,6 +866,7 @@ region:colonial_la_plata:se SIV
 region:colonial_la_plata:ua APS
 region:colonial_la_plata:wl YWL
 region:colonial_la_plata:yu SRE
+region:colonial_la_plata:zh YIH
 region:colonial_louisiana:bq BAO
 region:colonial_louisiana:ct JAO
 region:colonial_louisiana:cu NDV
@@ -779,6 +881,8 @@ region:colonial_louisiana:gr ANG
 region:colonial_louisiana:hu IST
 region:colonial_louisiana:ie TUI
 region:colonial_louisiana:it TRR
+region:colonial_louisiana:ja OKW
+region:colonial_louisiana:ko DGA
 region:colonial_louisiana:lt SEM
 region:colonial_louisiana:nl NLU
 region:colonial_louisiana:no LOS
@@ -791,6 +895,7 @@ region:colonial_louisiana:se GUS
 region:colonial_louisiana:ua VYD
 region:colonial_louisiana:wl MAO
 region:colonial_louisiana:yu PLQ
+region:colonial_louisiana:zh DHE
 region:colonial_lowercanada:bq NRB
 region:colonial_lowercanada:ct CEA
 region:colonial_lowercanada:cu NVZ
@@ -805,6 +910,8 @@ region:colonial_lowercanada:gr NPY
 region:colonial_lowercanada:hu UJD
 region:colonial_lowercanada:ie NUC
 region:colonial_lowercanada:it VAB
+region:colonial_lowercanada:ja SHG
+region:colonial_lowercanada:ko SMH
 region:colonial_lowercanada:lt STI
 region:colonial_lowercanada:nl NLO
 region:colonial_lowercanada:no MRL
@@ -817,6 +924,7 @@ region:colonial_lowercanada:se NYD
 region:colonial_lowercanada:ua IDL
 region:colonial_lowercanada:wl LLY
 region:colonial_lowercanada:yu LAV
+region:colonial_lowercanada:zh BEH
 region:colonial_maine:bq LAD
 region:colonial_maine:ct VAA
 region:colonial_maine:cu NIU
@@ -831,6 +939,8 @@ region:colonial_maine:gr NNC
 region:colonial_maine:hu UJB
 region:colonial_maine:ie NUG
 region:colonial_maine:it NOZ
+region:colonial_maine:ja SHB
+region:colonial_maine:ko SNJ
 region:colonial_maine:lt OJU
 region:colonial_maine:nl NMI
 region:colonial_maine:no MIE
@@ -843,6 +953,7 @@ region:colonial_maine:se NYN
 region:colonial_maine:ua YPO
 region:colonial_maine:wl DYF
 region:colonial_maine:yu AKU
+region:colonial_maine:zh XIN
 region:colonial_maranhao:bq PAS
 region:colonial_maranhao:ct CSE
 region:colonial_maranhao:cu ANO
@@ -857,6 +968,8 @@ region:colonial_maranhao:gr NFK
 region:colonial_maranhao:hu UZE
 region:colonial_maranhao:ie NHE
 region:colonial_maranhao:it ATN
+region:colonial_maranhao:ja MRH
+region:colonial_maranhao:ko SWN
 region:colonial_maranhao:lt IKU
 region:colonial_maranhao:nl NMR
 region:colonial_maranhao:no NJA
@@ -869,6 +982,7 @@ region:colonial_maranhao:se NVL
 region:colonial_maranhao:ua ZHY
 region:colonial_maranhao:wl MLD
 region:colonial_maranhao:yu ANV
+region:colonial_maranhao:zh XNZ
 region:colonial_maryland:bq MRR
 region:colonial_maryland:ct TED
 region:colonial_maryland:cu MRJ
@@ -883,6 +997,8 @@ region:colonial_maryland:gr MRD
 region:colonial_maryland:hu MRF
 region:colonial_maryland:ie WIR
 region:colonial_maryland:it TEI
+region:colonial_maryland:ja SHZ
+region:colonial_maryland:ko SGJ
 region:colonial_maryland:lt MRO
 region:colonial_maryland:nl NMA
 region:colonial_maryland:no MRY
@@ -895,6 +1011,7 @@ region:colonial_maryland:se NYI
 region:colonial_maryland:ua ZML
 region:colonial_maryland:wl TII
 region:colonial_maryland:yu MRZ
+region:colonial_maryland:zh XIO
 region:colonial_massachusetts:bq DON
 region:colonial_massachusetts:ct ADL
 region:colonial_massachusetts:cu NLP
@@ -909,6 +1026,8 @@ region:colonial_massachusetts:gr MSH
 region:colonial_massachusetts:hu UJP
 region:colonial_massachusetts:ie NAA
 region:colonial_massachusetts:it VAE
+region:colonial_massachusetts:ja SHT
+region:colonial_massachusetts:ko MSU
 region:colonial_massachusetts:lt KLA
 region:colonial_massachusetts:nl NMS
 region:colonial_massachusetts:no LEF
@@ -921,6 +1040,7 @@ region:colonial_massachusetts:se NYM
 region:colonial_massachusetts:ua HEH
 region:colonial_massachusetts:wl CER
 region:colonial_massachusetts:yu UBR
+region:colonial_massachusetts:zh XID
 region:colonial_matogrosso:bq IRA
 region:colonial_matogrosso:ct GRN
 region:colonial_matogrosso:cu LIL
@@ -935,6 +1055,8 @@ region:colonial_matogrosso:gr NPD
 region:colonial_matogrosso:hu SZN
 region:colonial_matogrosso:ie NCM
 region:colonial_matogrosso:it AMM
+region:colonial_matogrosso:ja OMO
+region:colonial_matogrosso:ko KEU
 region:colonial_matogrosso:lt DID
 region:colonial_matogrosso:nl NMT
 region:colonial_matogrosso:no STG
@@ -947,6 +1069,7 @@ region:colonial_matogrosso:se STO
 region:colonial_matogrosso:ua AHC
 region:colonial_matogrosso:wl COA
 region:colonial_matogrosso:yu ARJ
+region:colonial_matogrosso:zh MTO
 region:colonial_mexico:bq EUS
 region:colonial_mexico:ct OUU
 region:colonial_mexico:cu LIO
@@ -961,6 +1084,8 @@ region:colonial_mexico:gr NPP
 region:colonial_mexico:hu UJN
 region:colonial_mexico:ie DEA
 region:colonial_mexico:it VII
+region:colonial_mexico:ja NBP
+region:colonial_mexico:ko MXI
 region:colonial_mexico:lt ILE
 region:colonial_mexico:nl NME
 region:colonial_mexico:no OLN
@@ -973,6 +1098,7 @@ region:colonial_mexico:se MEK
 region:colonial_mexico:ua AKN
 region:colonial_mexico:wl LLO
 region:colonial_mexico:yu AIL
+region:colonial_mexico:zh FUS
 region:colonial_minasgerais:bq SOT
 region:colonial_minasgerais:ct NST
 region:colonial_minasgerais:cu SKR
@@ -987,6 +1113,8 @@ region:colonial_minasgerais:gr NDK
 region:colonial_minasgerais:hu UKM
 region:colonial_minasgerais:ie NOC
 region:colonial_minasgerais:it IGL
+region:colonial_minasgerais:ja TAY
+region:colonial_minasgerais:ko BSN
 region:colonial_minasgerais:lt SIU
 region:colonial_minasgerais:nl NMN
 region:colonial_minasgerais:no NCG
@@ -999,6 +1127,7 @@ region:colonial_minasgerais:se NKP
 region:colonial_minasgerais:ua OLO
 region:colonial_minasgerais:wl MEH
 region:colonial_minasgerais:yu EBR
+region:colonial_minasgerais:zh BSA
 region:colonial_new_mexico:bq ONR
 region:colonial_new_mexico:ct ONT
 region:colonial_new_mexico:cu AUL
@@ -1013,6 +1142,8 @@ region:colonial_new_mexico:gr NWX
 region:colonial_new_mexico:hu XAN
 region:colonial_new_mexico:ie NAB
 region:colonial_new_mexico:it VAO
+region:colonial_new_mexico:ja AKW
+region:colonial_new_mexico:ko JEO
 region:colonial_new_mexico:lt IDZ
 region:colonial_new_mexico:nl NNM
 region:colonial_new_mexico:no NHD
@@ -1025,6 +1156,7 @@ region:colonial_new_mexico:se NDL
 region:colonial_new_mexico:ua POK
 region:colonial_new_mexico:wl MAF
 region:colonial_new_mexico:yu CEG
+region:colonial_new_mexico:zh DAY
 region:colonial_new_south_wales:bq HEG
 region:colonial_new_south_wales:ct CTA
 region:colonial_new_south_wales:cu JAT
@@ -1039,6 +1171,8 @@ region:colonial_new_south_wales:gr AAQ
 region:colonial_new_south_wales:hu UOP
 region:colonial_new_south_wales:ie VIN
 region:colonial_new_south_wales:it AUA
+region:colonial_new_south_wales:ja AAX
+region:colonial_new_south_wales:ko ABF
 region:colonial_new_south_wales:lt IPI
 region:colonial_new_south_wales:nl NNS
 region:colonial_new_south_wales:no NDT
@@ -1051,6 +1185,7 @@ region:colonial_new_south_wales:se NTT
 region:colonial_new_south_wales:ua VYP
 region:colonial_new_south_wales:wl DCY
 region:colonial_new_south_wales:yu ASJ
+region:colonial_new_south_wales:zh XNX
 region:colonial_new_zealand:bq ZEE
 region:colonial_new_zealand:ct CTL
 region:colonial_new_zealand:cu ANR
@@ -1065,6 +1200,8 @@ region:colonial_new_zealand:gr NZD
 region:colonial_new_zealand:hu UHJ
 region:colonial_new_zealand:ie WMU
 region:colonial_new_zealand:it UOA
+region:colonial_new_zealand:ja STM
+region:colonial_new_zealand:ko SGM
 region:colonial_new_zealand:lt LIU
 region:colonial_new_zealand:nl NNZ
 region:colonial_new_zealand:no NSW
@@ -1077,6 +1214,7 @@ region:colonial_new_zealand:se SOD
 region:colonial_new_zealand:ua IYA
 region:colonial_new_zealand:wl SEL
 region:colonial_new_zealand:yu APD
+region:colonial_new_zealand:zh CNY
 region:colonial_newbiscay:bq DUG
 region:colonial_newbiscay:ct NOJ
 region:colonial_newbiscay:cu NLB
@@ -1091,6 +1229,8 @@ region:colonial_newbiscay:gr NBY
 region:colonial_newbiscay:hu UCS
 region:colonial_newbiscay:ie NAF
 region:colonial_newbiscay:it APM
+region:colonial_newbiscay:ja GIN
+region:colonial_newbiscay:ko EUN
 region:colonial_newbiscay:lt JIV
 region:colonial_newbiscay:nl NNB
 region:colonial_newbiscay:no NWI
@@ -1103,6 +1243,7 @@ region:colonial_newbiscay:se NHG
 region:colonial_newbiscay:ua HOA
 region:colonial_newbiscay:wl DIB
 region:colonial_newbiscay:yu RAK
+region:colonial_newbiscay:zh YIN
 region:colonial_newbrunswick:bq AAR
 region:colonial_newbrunswick:ct AEM
 region:colonial_newbrunswick:cu NKV
@@ -1117,6 +1258,8 @@ region:colonial_newbrunswick:gr NBW
 region:colonial_newbrunswick:hu UJH
 region:colonial_newbrunswick:ie NUS
 region:colonial_newbrunswick:it VAC
+region:colonial_newbrunswick:ja SHS
+region:colonial_newbrunswick:ko SGN
 region:colonial_newbrunswick:lt SSK
 region:colonial_newbrunswick:nl NNE
 region:colonial_newbrunswick:no NWB
@@ -1129,7 +1272,8 @@ region:colonial_newbrunswick:se NYS
 region:colonial_newbrunswick:ua POA
 region:colonial_newbrunswick:wl PEF
 region:colonial_newbrunswick:yu IKV
-region:colonial_newfoundland:bq TRN
+region:colonial_newbrunswick:zh SOG
+region:colonial_newfoundland:bq TNU
 region:colonial_newfoundland:ct EBC
 region:colonial_newfoundland:cu JAU
 region:colonial_newfoundland:cz NZI
@@ -1143,6 +1287,8 @@ region:colonial_newfoundland:gr NWF
 region:colonial_newfoundland:hu PAE
 region:colonial_newfoundland:ie TAL
 region:colonial_newfoundland:it TEV
+region:colonial_newfoundland:ja TRJ
+region:colonial_newfoundland:ko DEO
 region:colonial_newfoundland:lt INE
 region:colonial_newfoundland:nl NNF
 region:colonial_newfoundland:no VID
@@ -1155,6 +1301,7 @@ region:colonial_newfoundland:se NYW
 region:colonial_newfoundland:ua VYI
 region:colonial_newfoundland:wl CMB
 region:colonial_newfoundland:yu NHV
+region:colonial_newfoundland:zh XUE
 region:colonial_newgalicia:bq URO
 region:colonial_newgalicia:ct NVA
 region:colonial_newgalicia:cu JUN
@@ -1169,6 +1316,8 @@ region:colonial_newgalicia:gr NGC
 region:colonial_newgalicia:hu USZ
 region:colonial_newgalicia:ie NOS
 region:colonial_newgalicia:it AGA
+region:colonial_newgalicia:ja AAV
+region:colonial_newgalicia:ko SLS
 region:colonial_newgalicia:lt UVA
 region:colonial_newgalicia:nl NNA
 region:colonial_newgalicia:no NWG
@@ -1181,6 +1330,7 @@ region:colonial_newgalicia:se NSM
 region:colonial_newgalicia:ua OYT
 region:colonial_newgalicia:wl CEN
 region:colonial_newgalicia:yu SUM
+region:colonial_newgalicia:zh XIQ
 region:colonial_newhampshire:bq BAZ
 region:colonial_newhampshire:ct RIP
 region:colonial_newhampshire:cu NLK
@@ -1195,6 +1345,8 @@ region:colonial_newhampshire:gr NKT
 region:colonial_newhampshire:hu UJU
 region:colonial_newhampshire:ie NUO
 region:colonial_newhampshire:it OVO
+region:colonial_newhampshire:ja SIY
+region:colonial_newhampshire:ko BEK
 region:colonial_newhampshire:lt IMO
 region:colonial_newhampshire:nl NNW
 region:colonial_newhampshire:no NTM
@@ -1207,6 +1359,7 @@ region:colonial_newhampshire:se NYH
 region:colonial_newhampshire:ua VIB
 region:colonial_newhampshire:wl MOG
 region:colonial_newhampshire:yu TAJ
+region:colonial_newhampshire:zh BIH
 region:colonial_newnavarra:bq SOU
 region:colonial_newnavarra:ct ALI
 region:colonial_newnavarra:cu UNM
@@ -1221,6 +1374,8 @@ region:colonial_newnavarra:gr NNP
 region:colonial_newnavarra:hu UJI
 region:colonial_newnavarra:ie NUF
 region:colonial_newnavarra:it TEC
+region:colonial_newnavarra:ja STC
+region:colonial_newnavarra:ko SYJ
 region:colonial_newnavarra:lt ISY
 region:colonial_newnavarra:nl NNN
 region:colonial_newnavarra:no NWA
@@ -1233,6 +1388,7 @@ region:colonial_newnavarra:se NYP
 region:colonial_newnavarra:ua OYI
 region:colonial_newnavarra:wl GWY
 region:colonial_newnavarra:yu KOA
+region:colonial_newnavarra:zh XNG
 region:colonial_newyork:bq BIL
 region:colonial_newyork:ct AAM
 region:colonial_newyork:cu JAG
@@ -1247,6 +1403,8 @@ region:colonial_newyork:gr AAH
 region:colonial_newyork:hu UJY
 region:colonial_newyork:ie EIR
 region:colonial_newyork:it SNH
+region:colonial_newyork:ja SEO
+region:colonial_newyork:ko AAY
 region:colonial_newyork:lt SVL
 region:colonial_newyork:nl NNY
 region:colonial_newyork:no NWY
@@ -1259,6 +1417,7 @@ region:colonial_newyork:se NYT
 region:colonial_newyork:ua AAF
 region:colonial_newyork:wl ABR
 region:colonial_newyork:yu IBE
+region:colonial_newyork:zh XIH
 region:colonial_nicaragua:bq ELR
 region:colonial_nicaragua:ct VAM
 region:colonial_nicaragua:cu NLZ
@@ -1273,6 +1432,8 @@ region:colonial_nicaragua:gr NFP
 region:colonial_nicaragua:hu UVE
 region:colonial_nicaragua:ie NMH
 region:colonial_nicaragua:it VMO
+region:colonial_nicaragua:ja FUT
+region:colonial_nicaragua:ko YAG
 region:colonial_nicaragua:lt JIP
 region:colonial_nicaragua:nl NNI
 region:colonial_nicaragua:no NIG
@@ -1285,6 +1446,7 @@ region:colonial_nicaragua:se NIC
 region:colonial_nicaragua:ua OYD
 region:colonial_nicaragua:wl EML
 region:colonial_nicaragua:yu AAG
+region:colonial_nicaragua:zh LIN
 region:colonial_northcarolina:bq BEM
 region:colonial_northcarolina:ct OVT
 region:colonial_northcarolina:cu UNT
@@ -1298,7 +1460,9 @@ region:colonial_northcarolina:fr FNO
 region:colonial_northcarolina:gr NKF
 region:colonial_northcarolina:hu UJZ
 region:colonial_northcarolina:ie NAS
-region:colonial_northcarolina:it SEV
+region:colonial_northcarolina:it SLD
+region:colonial_northcarolina:ja SIK
+region:colonial_northcarolina:ko SJU
 region:colonial_northcarolina:lt JIS
 region:colonial_northcarolina:nl NNO
 region:colonial_northcarolina:no NVF
@@ -1306,16 +1470,17 @@ region:colonial_northcarolina:pl NWZ
 region:colonial_northcarolina:pt PNO
 region:colonial_northcarolina:ro ACV
 region:colonial_northcarolina:ru KOT
-region:colonial_northcarolina:sc CAP
+region:colonial_northcarolina:sc CPE
 region:colonial_northcarolina:se NSG
-region:colonial_northcarolina:ua BRL
+region:colonial_northcarolina:ua BRV
 region:colonial_northcarolina:wl COE
 region:colonial_northcarolina:yu CTN
+region:colonial_northcarolina:zh XIW
 region:colonial_northwest_territory:bq ARO
 region:colonial_northwest_territory:ct VAU
 region:colonial_northwest_territory:cu ZIE
 region:colonial_northwest_territory:cz SEE
-region:colonial_northwest_territory:de HER
+region:colonial_northwest_territory:de HEA
 region:colonial_northwest_territory:dk NOY
 region:colonial_northwest_territory:en ENR
 region:colonial_northwest_territory:es SNR
@@ -1325,6 +1490,8 @@ region:colonial_northwest_territory:gr NLY
 region:colonial_northwest_territory:hu ESZ
 region:colonial_northwest_territory:ie NTU
 region:colonial_northwest_territory:it TLL
+region:colonial_northwest_territory:ja SRY
+region:colonial_northwest_territory:ko SKS
 region:colonial_northwest_territory:lt SIZ
 region:colonial_northwest_territory:nl NNR
 region:colonial_northwest_territory:no NOW
@@ -1337,6 +1504,7 @@ region:colonial_northwest_territory:se NNT
 region:colonial_northwest_territory:ua PIN
 region:colonial_northwest_territory:wl AWR
 region:colonial_northwest_territory:yu SJV
+region:colonial_northwest_territory:zh YUO
 region:colonial_nueva_extremadura:bq SAI
 region:colonial_nueva_extremadura:ct VAD
 region:colonial_nueva_extremadura:cu UND
@@ -1351,6 +1519,8 @@ region:colonial_nueva_extremadura:gr NXT
 region:colonial_nueva_extremadura:hu UEG
 region:colonial_nueva_extremadura:ie NIA
 region:colonial_nueva_extremadura:it SII
+region:colonial_nueva_extremadura:ja SDA
+region:colonial_nueva_extremadura:ko SDG
 region:colonial_nueva_extremadura:lt JIE
 region:colonial_nueva_extremadura:nl NNX
 region:colonial_nueva_extremadura:no NVM
@@ -1363,6 +1533,7 @@ region:colonial_nueva_extremadura:se NFU
 region:colonial_nueva_extremadura:ua REM
 region:colonial_nueva_extremadura:wl ELF
 region:colonial_nueva_extremadura:yu VOK
+region:colonial_nueva_extremadura:zh XND
 region:colonial_nuevo_leon:bq MOI
 region:colonial_nuevo_leon:ct APL
 region:colonial_nuevo_leon:cu AUI
@@ -1377,6 +1548,8 @@ region:colonial_nuevo_leon:gr AAJ
 region:colonial_nuevo_leon:hu UAR
 region:colonial_nuevo_leon:ie NLI
 region:colonial_nuevo_leon:it OVP
+region:colonial_nuevo_leon:ja SSH
+region:colonial_nuevo_leon:ko SDN
 region:colonial_nuevo_leon:lt IMR
 region:colonial_nuevo_leon:nl NNU
 region:colonial_nuevo_leon:no NHK
@@ -1389,6 +1562,7 @@ region:colonial_nuevo_leon:se NMD
 region:colonial_nuevo_leon:ua VAH
 region:colonial_nuevo_leon:wl HAE
 region:colonial_nuevo_leon:yu OAS
+region:colonial_nuevo_leon:zh XIY
 region:colonial_nuevo_santander:bq URD
 region:colonial_nuevo_santander:ct AMO
 region:colonial_nuevo_santander:cu NAZ
@@ -1403,6 +1577,8 @@ region:colonial_nuevo_santander:gr NDP
 region:colonial_nuevo_santander:hu UTE
 region:colonial_nuevo_santander:ie NIB
 region:colonial_nuevo_santander:it VNC
+region:colonial_nuevo_santander:ja SSR
+region:colonial_nuevo_santander:ko SPO
 region:colonial_nuevo_santander:lt OJP
 region:colonial_nuevo_santander:nl NNV
 region:colonial_nuevo_santander:no NTO
@@ -1415,6 +1591,7 @@ region:colonial_nuevo_santander:se NSV
 region:colonial_nuevo_santander:ua YOC
 region:colonial_nuevo_santander:wl COY
 region:colonial_nuevo_santander:yu OIK
+region:colonial_nuevo_santander:zh XNL
 region:colonial_ohio:bq ONA
 region:colonial_ohio:ct PEP
 region:colonial_ohio:cu NZK
@@ -1429,6 +1606,8 @@ region:colonial_ohio:gr NIT
 region:colonial_ohio:hu UJE
 region:colonial_ohio:ie NAM
 region:colonial_ohio:it TEG
+region:colonial_ohio:ja OIO
+region:colonial_ohio:ko SCJ
 region:colonial_ohio:lt CIK
 region:colonial_ohio:nl NOH
 region:colonial_ohio:no KOO
@@ -1441,6 +1620,7 @@ region:colonial_ohio:se NVT
 region:colonial_ohio:ua NHC
 region:colonial_ohio:wl GWL
 region:colonial_ohio:yu BAJ
+region:colonial_ohio:zh XIB
 region:colonial_oregon:bq BUS
 region:colonial_oregon:ct POD
 region:colonial_oregon:cu UNA
@@ -1448,16 +1628,18 @@ region:colonial_oregon:cz JES
 region:colonial_oregon:de AUO
 region:colonial_oregon:dk NFM
 region:colonial_oregon:en EOE
-region:colonial_oregon:es SOE
+region:colonial_oregon:es ORE
 region:colonial_oregon:fi SIN
 region:colonial_oregon:fr LLE
 region:colonial_oregon:gr GIT
 region:colonial_oregon:hu UJL
 region:colonial_oregon:ie NDH
 region:colonial_oregon:it ATR
+region:colonial_oregon:ja KAG
+region:colonial_oregon:ko SEH
 region:colonial_oregon:lt JIB
 region:colonial_oregon:nl NOE
-region:colonial_oregon:no BEL
+region:colonial_oregon:no BEA
 region:colonial_oregon:pl NDC
 region:colonial_oregon:pt POE
 region:colonial_oregon:ro NUJ
@@ -1467,6 +1649,7 @@ region:colonial_oregon:se NRS
 region:colonial_oregon:ua AKI
 region:colonial_oregon:wl MEO
 region:colonial_oregon:yu NIK
+region:colonial_oregon:zh XAZ
 region:colonial_paraguay:bq ERR
 region:colonial_paraguay:ct VAX
 region:colonial_paraguay:cu AUK
@@ -1481,6 +1664,8 @@ region:colonial_paraguay:gr PAU
 region:colonial_paraguay:hu ORS
 region:colonial_paraguay:ie NHA
 region:colonial_paraguay:it VOM
+region:colonial_paraguay:ja SKG
+region:colonial_paraguay:ko SBE
 region:colonial_paraguay:lt IJA
 region:colonial_paraguay:nl NPA
 region:colonial_paraguay:no PAG
@@ -1493,6 +1678,7 @@ region:colonial_paraguay:se NRR
 region:colonial_paraguay:ua ENC
 region:colonial_paraguay:wl TIC
 region:colonial_paraguay:yu OJO
+region:colonial_paraguay:zh XIJ
 region:colonial_pennsylvania:bq NFA
 region:colonial_pennsylvania:ct ASE
 region:colonial_pennsylvania:cu NZE
@@ -1507,6 +1693,8 @@ region:colonial_pennsylvania:gr NIF
 region:colonial_pennsylvania:hu UJC
 region:colonial_pennsylvania:ie NAD
 region:colonial_pennsylvania:it VAP
+region:colonial_pennsylvania:ja SHK
+region:colonial_pennsylvania:ko SCG
 region:colonial_pennsylvania:lt SEA
 region:colonial_pennsylvania:nl NPE
 region:colonial_pennsylvania:no OLE
@@ -1519,9 +1707,10 @@ region:colonial_pennsylvania:se NYG
 region:colonial_pennsylvania:ua SHH
 region:colonial_pennsylvania:wl CAA
 region:colonial_pennsylvania:yu ASL
+region:colonial_pennsylvania:zh XII
 region:colonial_pernambuco:bq DEB
 region:colonial_pernambuco:ct ACE
-region:colonial_pernambuco:cu JAL
+region:colonial_pernambuco:cu JAD
 region:colonial_pernambuco:cz PEM
 region:colonial_pernambuco:de NWR
 region:colonial_pernambuco:dk NDG
@@ -1533,6 +1722,8 @@ region:colonial_pernambuco:gr PEB
 region:colonial_pernambuco:hu UZO
 region:colonial_pernambuco:ie NDA
 region:colonial_pernambuco:it AOR
+region:colonial_pernambuco:ja SGT
+region:colonial_pernambuco:ko DOT
 region:colonial_pernambuco:lt GAG
 region:colonial_pernambuco:nl NPR
 region:colonial_pernambuco:no PEA
@@ -1545,6 +1736,7 @@ region:colonial_pernambuco:se NVU
 region:colonial_pernambuco:ua VKO
 region:colonial_pernambuco:wl ACA
 region:colonial_pernambuco:yu AGR
+region:colonial_pernambuco:zh DOG
 region:colonial_peru:bq GIU
 region:colonial_peru:ct TEE
 region:colonial_peru:cu ANI
@@ -1559,6 +1751,8 @@ region:colonial_peru:gr AAO
 region:colonial_peru:hu KAP
 region:colonial_peru:ie NCT
 region:colonial_peru:it ISP
+region:colonial_peru:ja SSM
+region:colonial_peru:ko SSI
 region:colonial_peru:lt DOE
 region:colonial_peru:nl NPU
 region:colonial_peru:no HYL
@@ -1571,6 +1765,7 @@ region:colonial_peru:se HOG
 region:colonial_peru:ua VYY
 region:colonial_peru:wl CLW
 region:colonial_peru:yu VRG
+region:colonial_peru:zh XNC
 region:colonial_queensland:bq ERN
 region:colonial_queensland:ct TEL
 region:colonial_queensland:cu KAE
@@ -1585,6 +1780,8 @@ region:colonial_queensland:gr GII
 region:colonial_queensland:hu KIR
 region:colonial_queensland:ie NBR
 region:colonial_queensland:it TRD
+region:colonial_queensland:ja SBU
+region:colonial_queensland:ko SJN
 region:colonial_queensland:lt KRI
 region:colonial_queensland:nl NQU
 region:colonial_queensland:no QUN
@@ -1597,6 +1794,7 @@ region:colonial_queensland:se DRO
 region:colonial_queensland:ua ZEK
 region:colonial_queensland:wl TIY
 region:colonial_queensland:yu KRZ
+region:colonial_queensland:zh WEI
 region:colonial_quito:bq ARI
 region:colonial_quito:ct NTS
 region:colonial_quito:cu NGI
@@ -1611,6 +1809,8 @@ region:colonial_quito:gr NTB
 region:colonial_quito:hu UHA
 region:colonial_quito:ie NCB
 region:colonial_quito:it TAE
+region:colonial_quito:ja SKD
+region:colonial_quito:ko JEK
 region:colonial_quito:lt DII
 region:colonial_quito:nl NQI
 region:colonial_quito:no NJO
@@ -1618,11 +1818,12 @@ region:colonial_quito:pl GOR
 region:colonial_quito:pt PQI
 region:colonial_quito:ro NIP
 region:colonial_quito:ru OYA
-region:colonial_quito:sc CAU
+region:colonial_quito:sc CRG
 region:colonial_quito:se NGV
 region:colonial_quito:ua IKA
 region:colonial_quito:wl CDA
 region:colonial_quito:yu APN
+region:colonial_quito:zh CID
 region:colonial_rhodeisland:bq IZA
 region:colonial_rhodeisland:ct NOA
 region:colonial_rhodeisland:cu AUN
@@ -1637,6 +1838,8 @@ region:colonial_rhodeisland:gr RHE
 region:colonial_rhodeisland:hu UJA
 region:colonial_rhodeisland:ie NAE
 region:colonial_rhodeisland:it ISO
+region:colonial_rhodeisland:ja KJI
+region:colonial_rhodeisland:ko JGE
 region:colonial_rhodeisland:lt ODK
 region:colonial_rhodeisland:nl NRH
 region:colonial_rhodeisland:no NKM
@@ -1649,6 +1852,7 @@ region:colonial_rhodeisland:se NYE
 region:colonial_rhodeisland:ua ORT
 region:colonial_rhodeisland:wl YNY
 region:colonial_rhodeisland:yu RHD
+region:colonial_rhodeisland:zh PNL
 region:colonial_rio:bq PLN
 region:colonial_rio:ct OVR
 region:colonial_rio:cu NIV
@@ -1663,6 +1867,8 @@ region:colonial_rio:gr AAP
 region:colonial_rio:hu UEZ
 region:colonial_rio:ie NBE
 region:colonial_rio:it VNA
+region:colonial_rio:ja SGS
+region:colonial_rio:ko SGI
 region:colonial_rio:lt IZR
 region:colonial_rio:nl NRI
 region:colonial_rio:no AAB
@@ -1675,6 +1881,7 @@ region:colonial_rio:se RIO
 region:colonial_rio:ua OAY
 region:colonial_rio:wl ABT
 region:colonial_rio:yu VAF
+region:colonial_rio:zh CYU
 region:colonial_riograndedosul:bq BID
 region:colonial_riograndedosul:ct RIU
 region:colonial_riograndedosul:cu UNL
@@ -1689,6 +1896,8 @@ region:colonial_riograndedosul:gr NTP
 region:colonial_riograndedosul:hu UGO
 region:colonial_riograndedosul:ie NGL
 region:colonial_riograndedosul:it VOV
+region:colonial_riograndedosul:ja SZU
+region:colonial_riograndedosul:ko NMW
 region:colonial_riograndedosul:lt IZI
 region:colonial_riograndedosul:nl NRO
 region:colonial_riograndedosul:no NJN
@@ -1701,6 +1910,7 @@ region:colonial_riograndedosul:se NTL
 region:colonial_riograndedosul:ua PRE
 region:colonial_riograndedosul:wl PET
 region:colonial_riograndedosul:yu ATK
+region:colonial_riograndedosul:zh RIN
 region:colonial_ruperts_land:bq ZUB
 region:colonial_ruperts_land:ct NOU
 region:colonial_ruperts_land:cu MOJ
@@ -1715,6 +1925,8 @@ region:colonial_ruperts_land:gr YPR
 region:colonial_ruperts_land:hu UJM
 region:colonial_ruperts_land:ie NUI
 region:colonial_ruperts_land:it AGO
+region:colonial_ruperts_land:ja KIA
+region:colonial_ruperts_land:ko BUJ
 region:colonial_ruperts_land:lt NKC
 region:colonial_ruperts_land:nl NRU
 region:colonial_ruperts_land:no HEU
@@ -1727,6 +1939,7 @@ region:colonial_ruperts_land:se NYJ
 region:colonial_ruperts_land:ua KAK
 region:colonial_ruperts_land:wl ERY
 region:colonial_ruperts_land:yu ITR
+region:colonial_ruperts_land:zh ZHO
 region:colonial_san_salvador:bq SAB
 region:colonial_san_salvador:ct SAS
 region:colonial_san_salvador:cu PEJ
@@ -1741,6 +1954,8 @@ region:colonial_san_salvador:gr AGS
 region:colonial_san_salvador:hu SZE
 region:colonial_san_salvador:ie NLN
 region:colonial_san_salvador:it SSL
+region:colonial_san_salvador:ja SSN
+region:colonial_san_salvador:ko SSV
 region:colonial_san_salvador:lt ISG
 region:colonial_san_salvador:nl NSN
 region:colonial_san_salvador:no SKT
@@ -1753,6 +1968,7 @@ region:colonial_san_salvador:se SNT
 region:colonial_san_salvador:ua SYA
 region:colonial_san_salvador:wl IAL
 region:colonial_san_salvador:yu SET
+region:colonial_san_salvador:zh XIC
 region:colonial_sao_paulo:bq SAP
 region:colonial_sao_paulo:ct NOF
 region:colonial_sao_paulo:cu VRP
@@ -1767,6 +1983,8 @@ region:colonial_sao_paulo:gr AGV
 region:colonial_sao_paulo:hu ARF
 region:colonial_sao_paulo:ie NGH
 region:colonial_sao_paulo:it VMI
+region:colonial_sao_paulo:ja KSA
+region:colonial_sao_paulo:ko SOP
 region:colonial_sao_paulo:lt VIZ
 region:colonial_sao_paulo:nl NSP
 region:colonial_sao_paulo:no NJI
@@ -1779,6 +1997,7 @@ region:colonial_sao_paulo:se NYC
 region:colonial_sao_paulo:ua SYT
 region:colonial_sao_paulo:wl CEI
 region:colonial_sao_paulo:yu SEI
+region:colonial_sao_paulo:zh XNA
 region:colonial_south_australia:bq HEO
 region:colonial_south_australia:ct AUT
 region:colonial_south_australia:cu NPN
@@ -1793,6 +2012,8 @@ region:colonial_south_australia:gr SUH
 region:colonial_south_australia:hu DEF
 region:colonial_south_australia:ie NDI
 region:colonial_south_australia:it CLR
+region:colonial_south_australia:ja MIM
+region:colonial_south_australia:ko SUI
 region:colonial_south_australia:lt PIE
 region:colonial_south_australia:nl NUY
 region:colonial_south_australia:no SOI
@@ -1805,6 +2026,7 @@ region:colonial_south_australia:se NAY
 region:colonial_south_australia:ua PIV
 region:colonial_south_australia:wl AWS
 region:colonial_south_australia:yu JUZ
+region:colonial_south_australia:zh SUA
 region:colonial_southcarolina:bq GEA
 region:colonial_southcarolina:ct VAG
 region:colonial_southcarolina:cu UNS
@@ -1819,6 +2041,8 @@ region:colonial_southcarolina:gr NMV
 region:colonial_southcarolina:hu KOV
 region:colonial_southcarolina:ie NAO
 region:colonial_southcarolina:it VAN
+region:colonial_southcarolina:ja SSE
+region:colonial_southcarolina:ko SIP
 region:colonial_southcarolina:lt ITU
 region:colonial_southcarolina:nl NSO
 region:colonial_southcarolina:no NTV
@@ -1831,6 +2055,7 @@ region:colonial_southcarolina:se NBK
 region:colonial_southcarolina:ua SUT
 region:colonial_southcarolina:wl LLN
 region:colonial_southcarolina:yu AKJ
+region:colonial_southcarolina:zh XIT
 region:colonial_tasmania:bq ELK
 region:colonial_tasmania:ct AAU
 region:colonial_tasmania:cu JUM
@@ -1845,6 +2070,8 @@ region:colonial_tasmania:gr TSA
 region:colonial_tasmania:hu UFR
 region:colonial_tasmania:ie NRE
 region:colonial_tasmania:it SRD
+region:colonial_tasmania:ja SSD
+region:colonial_tasmania:ko SLL
 region:colonial_tasmania:lt ASM
 region:colonial_tasmania:nl NTA
 region:colonial_tasmania:no TAM
@@ -1857,7 +2084,8 @@ region:colonial_tasmania:se NGN
 region:colonial_tasmania:ua YBE
 region:colonial_tasmania:wl YNS
 region:colonial_tasmania:yu TSM
-region:colonial_texas:bq TOL
+region:colonial_tasmania:zh CUY
+region:colonial_texas:bq TOO
 region:colonial_texas:ct ARG
 region:colonial_texas:cu JAK
 region:colonial_texas:cz TES
@@ -1871,6 +2099,8 @@ region:colonial_texas:gr AAI
 region:colonial_texas:hu UJT
 region:colonial_texas:ie SAN
 region:colonial_texas:it VPU
+region:colonial_texas:ja MUS
+region:colonial_texas:ko SNP
 region:colonial_texas:lt KOU
 region:colonial_texas:nl NTE
 region:colonial_texas:no BOQ
@@ -1883,6 +2113,7 @@ region:colonial_texas:se SVS
 region:colonial_texas:ua RIZ
 region:colonial_texas:wl TRF
 region:colonial_texas:yu PSV
+region:colonial_texas:zh HEX
 region:colonial_upper_peru:bq POO
 region:colonial_upper_peru:ct AMN
 region:colonial_upper_peru:cu UNN
@@ -1897,7 +2128,9 @@ region:colonial_upper_peru:gr UPU
 region:colonial_upper_peru:hu USC
 region:colonial_upper_peru:ie NHR
 region:colonial_upper_peru:it ACR
-region:colonial_upper_peru:lt UKS
+region:colonial_upper_peru:ja OKI
+region:colonial_upper_peru:ko GOW
+region:colonial_upper_peru:lt UKT
 region:colonial_upper_peru:nl NUU
 region:colonial_upper_peru:no UPE
 region:colonial_upper_peru:pl NZA
@@ -1909,6 +2142,7 @@ region:colonial_upper_peru:se UPP
 region:colonial_upper_peru:ua ROH
 region:colonial_upper_peru:wl BWC
 region:colonial_upper_peru:yu UPR
+region:colonial_upper_peru:zh GAY
 region:colonial_uppercanada:bq ARE
 region:colonial_uppercanada:ct OVA
 region:colonial_uppercanada:cu NTG
@@ -1923,6 +2157,8 @@ region:colonial_uppercanada:gr UPC
 region:colonial_uppercanada:hu UJS
 region:colonial_uppercanada:ie NUT
 region:colonial_uppercanada:it OMB
+region:colonial_uppercanada:ja GOO
+region:colonial_uppercanada:ko UPA
 region:colonial_uppercanada:lt EMJ
 region:colonial_uppercanada:nl NUE
 region:colonial_uppercanada:no NGD
@@ -1935,6 +2171,7 @@ region:colonial_uppercanada:se NYK
 region:colonial_uppercanada:ua BUO
 region:colonial_uppercanada:wl POS
 region:colonial_uppercanada:yu KAJ
+region:colonial_uppercanada:zh WUH
 region:colonial_uruguay:bq MOB
 region:colonial_uruguay:ct NOI
 region:colonial_uruguay:cu LAG
@@ -1949,6 +2186,8 @@ region:colonial_uruguay:gr ANK
 region:colonial_uruguay:hu UMO
 region:colonial_uruguay:ie NBN
 region:colonial_uruguay:it REU
+region:colonial_uruguay:ja UUG
+region:colonial_uruguay:ko DOA
 region:colonial_uruguay:lt KAV
 region:colonial_uruguay:nl NUR
 region:colonial_uruguay:no URA
@@ -1959,8 +2198,9 @@ region:colonial_uruguay:ru SKH
 region:colonial_uruguay:sc WBE
 region:colonial_uruguay:se NKR
 region:colonial_uruguay:ua SAJ
-region:colonial_uruguay:wl GLU
+region:colonial_uruguay:wl GLR
 region:colonial_uruguay:yu URY
+region:colonial_uruguay:zh XNY
 region:colonial_venezuela:bq CAC
 region:colonial_venezuela:ct ARC
 region:colonial_venezuela:cu TOB
@@ -1975,7 +2215,9 @@ region:colonial_venezuela:gr MII
 region:colonial_venezuela:hu KIS
 region:colonial_venezuela:ie NTH
 region:colonial_venezuela:it PIO
-region:colonial_venezuela:lt MAV
+region:colonial_venezuela:ja SSS
+region:colonial_venezuela:ko SSG
+region:colonial_venezuela:lt MZO
 region:colonial_venezuela:nl NVN
 region:colonial_venezuela:no NFJ
 region:colonial_venezuela:pl MLA
@@ -1987,6 +2229,7 @@ region:colonial_venezuela:se BRM
 region:colonial_venezuela:ua MLV
 region:colonial_venezuela:wl GWN
 region:colonial_venezuela:yu MLN
+region:colonial_venezuela:zh SHC
 region:colonial_vermont:bq MEB
 region:colonial_vermont:ct MUT
 region:colonial_vermont:cu ZAL
@@ -2001,6 +2244,8 @@ region:colonial_vermont:gr PRA
 region:colonial_vermont:hu ZOL
 region:colonial_vermont:ie NUN
 region:colonial_vermont:it MOV
+region:colonial_vermont:ja AOY
+region:colonial_vermont:ko CEO
 region:colonial_vermont:lt ZAI
 region:colonial_vermont:nl NVE
 region:colonial_vermont:no GRF
@@ -2013,6 +2258,7 @@ region:colonial_vermont:se GRB
 region:colonial_vermont:ua ZEI
 region:colonial_vermont:wl MYN
 region:colonial_vermont:yu ZEG
+region:colonial_vermont:zh QIG
 region:colonial_victoria:bq LIZ
 region:colonial_victoria:ct NVV
 region:colonial_victoria:cu AUU
@@ -2027,8 +2273,10 @@ region:colonial_victoria:gr VIC
 region:colonial_victoria:hu UTK
 region:colonial_victoria:ie EUK
 region:colonial_victoria:it OVS
+region:colonial_victoria:ja SDO
+region:colonial_victoria:ko GEU
 region:colonial_victoria:lt JOI
-region:colonial_victoria:nl NVC
+region:colonial_victoria:nl VIR
 region:colonial_victoria:no NHU
 region:colonial_victoria:pl GOK
 region:colonial_victoria:pt PVC
@@ -2039,6 +2287,7 @@ region:colonial_victoria:se NSJ
 region:colonial_victoria:ua OAR
 region:colonial_victoria:wl BAA
 region:colonial_victoria:yu IPO
+region:colonial_victoria:zh XNJ
 region:colonial_virginia:bq GAS
 region:colonial_virginia:ct ARR
 region:colonial_virginia:cu VLM
@@ -2053,6 +2302,8 @@ region:colonial_virginia:gr NLC
 region:colonial_virginia:hu UJO
 region:colonial_virginia:ie NAI
 region:colonial_virginia:it ACI
+region:colonial_virginia:ja SHW
+region:colonial_virginia:ko SJO
 region:colonial_virginia:lt IKR
 region:colonial_virginia:nl NVI
 region:colonial_virginia:no HVI
@@ -2065,6 +2316,7 @@ region:colonial_virginia:se NYB
 region:colonial_virginia:ua NIH
 region:colonial_virginia:wl AFO
 region:colonial_virginia:yu HRV
+region:colonial_virginia:zh XIZ
 region:colonial_western_australia:bq MEE
 region:colonial_western_australia:ct AUR
 region:colonial_western_australia:cu RIE
@@ -2079,6 +2331,8 @@ region:colonial_western_australia:gr WEA
 region:colonial_western_australia:hu NGF
 region:colonial_western_australia:ie NIR
 region:colonial_western_australia:it CAG
+region:colonial_western_australia:ja BUM
+region:colonial_western_australia:ko SOB
 region:colonial_western_australia:lt VAK
 region:colonial_western_australia:nl NWE
 region:colonial_western_australia:no WER
@@ -2091,6 +2345,7 @@ region:colonial_western_australia:se NVD
 region:colonial_western_australia:ua ZAH
 region:colonial_western_australia:wl AWT
 region:colonial_western_australia:yu ZAE
+region:colonial_western_australia:zh ZHU
 region:colonial_yucatan:bq MUD
 region:colonial_yucatan:ct AEI
 region:colonial_yucatan:cu JAA
@@ -2105,6 +2360,8 @@ region:colonial_yucatan:gr YUN
 region:colonial_yucatan:hu UBL
 region:colonial_yucatan:ie NBH
 region:colonial_yucatan:it OVM
+region:colonial_yucatan:ja SIW
+region:colonial_yucatan:ko AEN
 region:colonial_yucatan:lt OJV
 region:colonial_yucatan:nl NYU
 region:colonial_yucatan:no YUT
@@ -2117,5 +2374,6 @@ region:colonial_yucatan:se NYX
 region:colonial_yucatan:ua ATI
 region:colonial_yucatan:wl SAE
 region:colonial_yucatan:yu PAI
+region:colonial_yucatan:zh YUH
 special:lusitania:pt LUS
 special:plantagenia:fr PLG

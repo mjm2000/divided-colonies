@@ -1854,7 +1854,7 @@ country_decisions = {
 				primary_culture = cocoliche
 				primary_culture = italo_american
 			}
-			NOT = { exists = SEV }
+			NOT = { exists = SLD }
 			any_owned_province = { colonial_region = colonial_northcarolina }
 			OR = {
 				ai = no
@@ -1866,7 +1866,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = SEV }
+			NOT = { exists = SLD }
 			capital_scope = {
 				colonial_region = colonial_northcarolina
 				is_core = ROOT
@@ -1913,7 +1913,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = SEV
+			change_tag = SLD
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -5694,7 +5694,7 @@ country_decisions = {
 				primary_culture = cocoliche
 				primary_culture = italo_american
 			}
-			NOT = { exists = BAG }
+			NOT = { exists = BII }
 			any_owned_province = { colonial_region = colonial_bahia }
 			OR = {
 				ai = no
@@ -5706,7 +5706,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = BAG }
+			NOT = { exists = BII }
 			capital_scope = {
 				colonial_region = colonial_bahia
 				is_core = ROOT
@@ -5753,7 +5753,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = BAG
+			change_tag = BII
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

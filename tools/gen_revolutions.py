@@ -147,8 +147,33 @@ dc_rev_empire = {
 	}
 }
 """)
+    o.append("""# a crown of Europe with a realm across the ocean, and a revolution at home
+dc_rev_king_in_danger = {
+	government = monarchy
+	is_revolutionary = no
+	# a regent does not reign across the ocean, but the child he rules for does
+	OR = {
+		has_regency = no
+		has_heir = yes
+	}
+	dc_rev_empire = yes
+	OR = {
+		has_disaster = french_revolution
+		has_disaster = revolution
+		# has_disaster was seen to miss a running revolution (1.37.5, Portugal), so also ask for the mark it leaves on its first day
+		AND = {
+			has_any_disaster = yes
+			has_country_flag = had_revolution
+			NOT = { had_country_flag = { flag = had_revolution days = 1095 } }
+		}
+	}
+	capital_scope = { continent = europe }
+	any_subject_country = { dc_rev_loyal_shore = yes }
+}
+""")
+    o.append(shores())
     o.append("# a name is free for the realm the court would leave behind (ROOT: the crown)\ndc_rev_realm_free = {\n\tOR = {\n" + "".join(
-        f"\t\tAND = {{ has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }} }}\n" for (g, f), t in realm_tags().items()) + "\t}\n}\n")
+        f"\t\tAND = {{ has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }} }}\n" for (g, f), t in realm_tags().items()) + "".join(f"\t\tdc_rev_realm_free_{p} = yes\n" for p in C.PACKS if not C.PACK) + "\t}\n}\n")
     o.append("# every condition of the region's congress is met (ROOT: a free state)\ndc_rev_can_call = {\n\tis_at_war = no\n\tOR = {\n" + "".join(f"""		AND = {{
 			dc_conf_state_{g} = yes
 			NOT = {{ has_global_flag = dc_conf_{g}_active }}
@@ -162,10 +187,45 @@ dc_rev_empire = {
 """ for g in REGIONS) + "\t}\n}\n")
     return "".join(o)
 
+def shores():
+    """the colonies a king would flee to: 4 cities or more; of those he prefers a big one, then one settled by his own people"""
+    peoples = [("dc_conf_british", ["en", "sc", "ie", "wl"]), ("dc_conf_spanish", ["es", "ct", "bq"])]
+    peoples += [(f"dc_conf_fam_{f}", [f]) for f in C.FAMILIES if f not in ("en", "sc", "ie", "wl", "es", "ct", "bq")]
+    o = "# a province settled by the people of its overlord's crown\ndc_rev_crown_people = {\n\tis_city = yes\n\tOR = {\n" + "".join(
+        f"\t\tAND = {{\n\t\t\towner = {{ overlord = {{ {t} = yes }} }}\n\t\t\tOR = {{ " + " ".join(f"culture = {c}" for f in fams for c in C.FAMILIES[f]["cultures"]) + " }\n\t\t}\n" for t, fams in peoples) + "\t}\n}\n"
+    # more than half: there is no trigger for a share, so every size has its own line
+    sizes = [(n, n) for n in range(4, 41)] + [(n, n + 9) for n in range(41, 101, 10)]
+    most = lambda what: "\tOR = {\n" + "".join(f"\t\tAND = {{ num_of_cities = {a} NOT = {{ num_of_cities = {b + 1} }} num_of_owned_provinces_with = {{ value = {b // 2 + 1} {what} = yes }} }}\n" for a, b in sizes) + "\t}\n"
+    o += "dc_rev_mostly_crown_people = {\n" + most("dc_rev_crown_people") + "}\n"
+    return o + "dc_rev_loyal_shore = {\n\tis_colonial_nation = yes\n\tnum_of_cities = 4\n}\n"
+
+def base_trigger():
+    """EU4 keeps the first definition of a scripted trigger, so this file must come before 00_scripted_triggers.txt"""
+    return HEAD + """# takes the place of the base game's trigger of this name (00_scripted_triggers.txt, 1.37.5), which lets the republic
+# come the day after the revolution starts: here it waits until the king has decided whether to sail (dc_rev.47)
+revolution_event_can_happen_trigger = {
+	OR = {
+		revolution_target_exists = no
+		has_dlc = "Emperor"
+	}
+	OR = {
+		capital_scope = { controlled_by = revolutionary_rebels }
+		has_country_modifier = just_lost_to_revolutionary_rebels
+		has_country_flag = revolution_disaster_immediate_revolution
+	}
+	is_revolutionary = no
+	OR = {
+		has_country_flag = dc_rev_king_decided
+		NOT = { dc_rev_king_in_danger = yes }
+	}
+}
+"""
+
 def realm_tags():
     """the realm a court leaves behind: the union's own tag, Brazil's for the Portuguese"""
     out = {k: t for k, t in T.items() if k[0] in REGIONS}
-    out["brazilian_territory", "pt"] = "BRZ"
+    if not C.PACK:
+        out["brazilian_territory", "pt"] = "BRZ"
     return out
 
 # ---------------------------------------------------------------- effects
@@ -324,8 +384,9 @@ clr_country_flag = dc_rev_court_moved
 remove_country_modifier = dc_rev_court
 """
     first = True
+    goes = ""
     for (g, f), t in realm_tags().items():
-        home += when(f"has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }}", f"""every_owned_province = {{
+        goes += when(f"has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }}", f"""every_owned_province = {{
 	limit = {{ {in_group(g)} }}
 	add_core = {t}
 }}
@@ -336,8 +397,77 @@ release = {t}
 	change_government = monarchy
 """ + ("\tdefine_ruler = { name = \"Pedro\" dynasty = \"de Bragança\" adm = 3 dip = 4 mil = 4 }\n" if t == "BRZ" else "\tdefine_ruler = { dynasty = ROOT adm = 3 dip = 4 mil = 4 }\n") + "}\n", "if" if first else "else_if")
         first = False
+    home += C.packed("dc_rev_go_home", lambda: goes)
     home += "".join(f"clr_country_flag = dc_rev_court_{g}\n" for g in REGIONS) + log("the court goes home")
     o.append("# ROOT's court goes home; the realm it leaves is flagged dc_rev_new_realm\n" + scope("dc_rev_go_home", home))
+    # the king flees a revolution at home: here the crown leaves and the country stays
+    go = lambda cond: f"random_subject_country = {{\n\tlimit = {{ {cond}dc_rev_loyal_shore = yes }}\n\tsave_event_target_as = dc_rev_haven\n}}\n"
+    shore = go("")
+    for want in ("dc_rev_mostly_crown_people = yes ", "total_development = 100 ", "total_development = 100 dc_rev_mostly_crown_people = yes "):   # the last that fits wins
+        shore += when(f"any_subject_country = {{ {want}dc_rev_loyal_shore = yes }}", go(want))
+    brazil = "capital_scope = { province_group = brazilian_territory } "
+    shore += when(f"dc_conf_fam_pt = yes any_subject_country = {{ {brazil}dc_rev_loyal_shore = yes }}", go(brazil))
+    o.append("# ROOT marks the region its king would sail to\n" + scope("dc_rev_mark_haven", when("any_subject_country = { dc_rev_loyal_shore = yes }", shore + "".join(
+        when(f"event_target:dc_rev_haven = {{ capital_scope = {{ {in_group(g)} }} }}", f"set_country_flag = dc_rev_court_{g}\n") for g in REGIONS))))
+    o.append("# ROOT forgets it again\n" + scope("dc_rev_unmark_haven", "".join(f"clr_country_flag = dc_rev_court_{g}\n" for g in REGIONS)))
+    sail = when("has_regency = no", "exile_ruler_as = { name = dc_rev_exile_king }\nset_country_flag = dc_rev_king_himself\n")
+    sail = when("has_heir = yes", "exile_heir_as = dc_rev_exile_heir\nset_country_flag = dc_rev_heir_sails\n") + sail
+    for g in REGIONS:
+        sail += when(f"has_country_flag = dc_rev_court_{g}", f"""every_subject_country = {{
+	limit = {{
+		is_colonial_nation = yes
+		capital_scope = {{ {in_group(g)} }}
+	}}
+	ROOT = {{ inherit = PREV }}
+}}
+""")
+    # the other colonies: most quiet ones follow the king, few angry ones do
+    sail += """every_subject_country = {
+	limit = { is_colonial_nation = yes }
+	if = {
+		limit = { NOT = { liberty_desire = 50 } }
+		random = { chance = 65 set_country_flag = dc_rev_follows }
+	}
+	else = {
+		random = { chance = 20 set_country_flag = dc_rev_follows }
+	}
+}
+"""
+    sails = ""
+    for i, ((g, f), t) in enumerate(realm_tags().items()):
+        sails += when(f"has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }}", f"""every_owned_province = {{
+	limit = {{ {in_group(g)} }}
+	add_core = {t}
+}}
+release = {t}
+{t} = {{
+	set_country_flag = dc_rev_new_realm
+	set_country_flag = dc_rev_nation
+	# whose king he was: read when the old country has a throne again (dc_rev.54)
+	set_country_flag = dc_rev_exile_from_@ROOT
+	change_government = monarchy
+	if = {{
+		limit = {{ ROOT = {{ has_country_flag = dc_rev_king_himself }} }}
+		set_ruler = dc_rev_exile_king
+	}}
+	if = {{
+		limit = {{ ROOT = {{ has_country_flag = dc_rev_heir_sails }} }}
+		set_heir = dc_rev_exile_heir
+	}}
+	# under a regency the heir comes alone, and the throne is his
+	if = {{
+		limit = {{ ROOT = {{ NOT = {{ has_country_flag = dc_rev_king_himself }} }} }}
+		kill_ruler = yes
+	}}
+	override_country_name = dc_rev_ex_{f}_{g}
+}}
+""", "if" if i == 0 else "else_if")
+    sail += C.packed("dc_rev_king_sails", lambda: sails)
+    sail += "set_country_flag = dc_rev_lost_king\nclr_country_flag = dc_rev_king_himself\nclr_country_flag = dc_rev_heir_sails\ndc_rev_unmark_haven = yes\n" + log("the king flees the revolution")
+    o.append("# ROOT's king sails to the marked region and reigns there; ROOT keeps the old country\n" + scope("dc_rev_king_sails", sail))
+    # whatever comes after switch_tag happens to the new country, so this must be the last thing done
+    o.append("# a player goes with the king\n" + scope("dc_rev_go_with_king", "clr_country_flag = dc_rev_with_king\n" + C.packed("dc_rev_go_with_king", lambda: "".join(
+        when(f"{t} = {{ has_country_flag = dc_rev_new_realm }}", f"switch_tag = {t}\n", "if" if i == 0 else "else_if") for i, t in enumerate(sorted(set(realm_tags().values())))))))
     return "".join(o)
 
 # ---------------------------------------------------------------- events
@@ -491,7 +621,7 @@ def events():
 		}
 	}
 """
-    a(ev(13, "Bloodshed in [dc_rev_city.GetName]", tempered(13, lambda l, e: BLOOD[l] + " " + BLOOD_ECON[e], "overlord", "", SPECIAL[13]),
+    a(ev(13, "Blood in the Streets", tempered(13, lambda l, e: BLOOD[l] + " " + BLOOD_ECON[e], "overlord", "", SPECIAL[13]),
          opt(13, "a", "Let every colony hear of it.", grow(22, 20) + "event_target:dc_rev_city = { add_province_modifier = { name = dc_rev_outrage duration = 1825 } }\noverlord = { " + send(14, 30).strip() + " }\n" + log("the massacre is told everywhere"),
              ai(60, [(1.5, "liberty_desire = 50")]))
          + opt(13, "b", "Let the courts judge the soldiers.", grow(6, 5) + "overlord = { " + send(14, 30).strip() + " }\n" + log("the courts judge"), ai(30, [(1.5, "NOT = { liberty_desire = 50 }")]))
@@ -645,7 +775,8 @@ def events():
 	}}
 }}
 """ for g in REGIONS)
-    a(hidden(43, "the news of the empty throne reaches one colony in every region", juntas + log("the news crosses the ocean")))
+    a(hidden(43, "the news of the empty throne reaches one colony in every region", when("OR = { is_year = 1750 dc_rev_capital_lost = yes has_country_flag = dc_rev_false_king }", juntas + log("the news crosses the ocean"))
+        + scope("else", log("the news is old: the crown has its capital back"))))
     plan = lambda k, body: when(f"has_country_flag = dc_rev_plan_{k}", f"clr_country_flag = dc_rev_plan_{k}\nrandom_country = {{\n\tlimit = {{ has_country_flag = dc_rev_new_realm }}\n\tclr_country_flag = dc_rev_new_realm\n" + ind(body, 1) + "}\n")
     # a country a day old can't be made a subject, so this comes some days later
     a(hidden(44, "what becomes of the realm the court left behind (ROOT: the crown)",
@@ -654,19 +785,81 @@ def events():
         + plan("colony", "clr_country_flag = dc_rev_nation\nROOT = { create_subject = { subject_type = colony subject = PREV } }\nset_variable = { which = dc_griev value = 80 }\nadd_liberty_desire = 60\nhidden_effect = { log = \"DCR a realm made a colony again\" }\n")))
     a(ev(45, "The Prince Stays", "The fleet is a line of sails on the horizon, and the king is aboard. His heir stands on the quay among a people who will not be a colony again. For the good of all, and the happiness of the nation, he stays.",
          opt(45, "a", "Tell the people that I am staying.", "add_prestige = 20\nadd_legitimacy = 20\n", ""), "GOOD_WITH_MONARCH_eventPicture"))
+    # ---- 46-49, 52-53: a revolution at home
+    a(hidden(46, "a revolution in Europe: is there a place across the ocean for the king?", "set_country_flag = dc_rev_king_asked\ndc_rev_mark_haven = yes\n"
+        + when("dc_rev_realm_free = yes", send(47)) + scope("else", "dc_rev_unmark_haven = yes\nset_country_flag = dc_rev_king_decided\n" + log("the king has nowhere to go")),
+        "\ttrigger = {\n\t\tNOT = { has_country_flag = dc_rev_king_asked }\n\t\tdc_rev_king_in_danger = yes\n\t}\n\tmean_time_to_happen = { days = 10 }\n"))
+    a(ev(47, "A Carriage at Midnight", tempered(47, lambda l, e: MIDNIGHT[l], ""),
+         opt(47, "a", "Sail with the king. Our story goes on across the ocean.", "custom_tooltip = dc_rev_sail_with_tt\nhidden_effect = {\n\tset_country_flag = dc_rev_with_king\n\t" + send(48).strip() + "\n}\n", "ai_chance = { factor = 0 }\n", "ai = no")
+         + opt(47, "b", "The king may go. We stay, and the country is ours now.", "custom_tooltip = dc_rev_sail_tt\nhidden_effect = { " + send(48).strip() + " }\n",
+               ai(20, [(4, "dc_rev_portuguese = yes"), (1.5, "dc_rev_dutch = yes"), (0.5, "dc_rev_spanish = yes"), (2, "capital_scope = { controlled_by = REB }"), (1.5, "NOT = { stability = 0 }"), (0.3, "stability = 2")]))
+         + opt(47, "c", "A king does not leave his people.", "add_legitimacy = 10\ncustom_tooltip = dc_rev_king_stays_tt\nhidden_effect = { dc_rev_unmark_haven = yes set_country_flag = dc_rev_king_decided }\n" + log("the king stays"), ai(50, [])),
+         "REVOLUTION_eventPicture"))
+    # the old country is a republic from this day; its own events must not find the king a second time
+    a(hidden(48, "the king sails, and the revolution takes the old country", "set_country_flag = dc_rev_king_decided\ndc_rev_king_sails = yes\nenact_revolution_effect = yes\ndefine_ruler = { min_age = 30 max_age = 55 }\nclr_country_flag = ruler_of_france_exiled\nclr_country_flag = heir_of_france_exiled\nset_country_flag = had_execution_of_king_louis_event_flag\n"
+        # a country a day old can't have subjects, and a colony must be free before it can change hands
+        + send(49, 4) + when("ai = no has_country_flag = dc_rev_with_king", "dc_rev_go_with_king = yes\n") + "clr_country_flag = dc_rev_with_king\n"))
+    a(hidden(49, "the colonies that follow the king leave the old country", "every_subject_country = {\n\tlimit = { has_country_flag = dc_rev_follows }\n\tgrant_independence = yes\n}\n" + send(52, 2)))
+    a(hidden(52, "...and join him", """random_country = {
+	limit = { has_country_flag = dc_rev_new_realm }
+	save_event_target_as = dc_rev_king
+	clr_country_flag = dc_rev_new_realm
+	set_country_flag = dc_nat_single
+	set_variable = { which = dc_central value = 4 }
+	dc_nat_begin = yes
+	set_country_flag = dc_regional_nation
+}
+every_country = {
+	limit = { has_country_flag = dc_rev_follows }
+	clr_country_flag = dc_rev_follows
+	if = {
+		limit = { is_subject = no }
+		event_target:dc_rev_king = { create_subject = { subject_type = colony subject = PREV } }
+		hidden_effect = { log = "DCR a colony follows the king" }
+	}
+}
+event_target:dc_rev_king = { country_event = { id = dc_rev.53 } }
+"""))
+    a(ev(53, "A Crown Across the Water", "The guns of the harbour fort fire their salute, and the king steps ashore in a town that has never seen one. Behind him lies a country that has struck his name from its coins. Before him are rivers without bridges, a palace that was a customs house last week, and a people who are not sure whether to cheer. It is still a kingdom.",
+         opt(53, "a", "Long live the king!", "add_prestige = 20\nadd_legitimacy = 30\nadd_stability = 1\nadd_country_modifier = { name = dc_rev_court duration = 7300 }\n", ""), "SHIP_SAILING_eventPicture"))
+    # ---- 54-59: the old country has a king again, and its old king still reigns across the ocean
+    exile = "has_country_flag = dc_rev_exile_from_@ROOT government = monarchy is_subject = no has_regency = no"
+    a(hidden(54, "a throne at home again: ask for the old king back? (ROOT: the old country)", "set_country_flag = dc_rev_home_asked\nrandom_country = {\n\tlimit = { " + exile + " }\n\tsave_event_target_as = dc_rev_exile_realm\n}\n" + send(55),
+        "\ttrigger = {\n\t\thas_country_flag = dc_rev_lost_king\n\t\tNOT = { has_country_flag = dc_rev_home_asked }\n\t\tgovernment = monarchy\n\t\tis_revolutionary = no\n\t\tis_subject = no\n\t\tany_country = { " + exile + " }\n\t}\n\tmean_time_to_happen = { days = 30 }\n"))
+    a(ev(55, "The King Over the Water", "The republic is gone and the crown is back in its case, but the head it was made for is an ocean away, in [dc_rev_exile_realm.GetName]. Old servants drink his health over a bowl of water. Others point out that the throne is not empty, and that a man who left once may leave again.",
+         opt(55, "a", "Send a ship. The throne is his.", "custom_tooltip = dc_rev_invite_tt\nhidden_effect = { event_target:dc_rev_exile_realm = { " + send(56, 10).strip() + " } }\n", ai(75, []))
+         + opt(55, "b", "We have a king, and he did not run.", "add_legitimacy = 10\n" + log("the old king is not wanted"), ai(25, [])), "GOOD_WITH_MONARCH_eventPicture"))
+    a(ev(56, "A Letter from Home", "The ship carries a letter with a seal that no one has used since the revolution. The republic has fallen, [From.GetName] has a throne again, and its people ask for their king. The court begins to pack that same evening. The merchants of the harbour do not: they have had a king of their own for some time now, and have grown used to it.",
+         opt(56, "a", "We go home. One king, two crowns.", "custom_tooltip = dc_rev_home_tt\nhidden_effect = { FROM = { " + send(57).strip() + " } }\n",
+             ai(50, [(1.5, "FROM = { total_development = 400 }"), (0.5, "total_development = 400"), (0.4, "NOT = { has_country_modifier = dc_rev_court }")]),
+             "FROM = { government = monarchy is_revolutionary = no is_subject = no } is_subject = no has_regency = no")
+         + opt(56, "b", "This is home now.", "add_legitimacy = 20\nadd_prestige = 10\nremove_country_modifier = dc_rev_court\ncustom_tooltip = dc_rev_stay_away_tt\nhidden_effect = { FROM = { " + send(58).strip() + " } }\n" + log("the exiled king stays where he is"), ai(50, [])),
+         "SHIP_SAILING_eventPicture"))
+    # a player who reigns across the ocean goes home with his king; switch_tag must be the last thing done
+    a(hidden(57, "the king comes home (ROOT: the old country, FROM: his realm across the ocean)",
+        when("war_with = FROM", "white_peace = FROM\n")
+        + "FROM = {\n" + ind(when("has_heir = yes", "exile_heir_as = dc_rev_home_heir\nROOT = { set_country_flag = dc_rev_heir_comes }\n") + "exile_ruler_as = { name = dc_rev_home_king }\nremove_country_modifier = dc_rev_court\nclr_country_flag = dc_rev_nation\nclr_country_flag = dc_rev_exile_from_@ROOT\n", 1) + "}\n"
+        + "set_ruler = dc_rev_home_king\n"
+        + when("has_country_flag = dc_rev_heir_comes", when("has_heir = yes", "kill_heir = { }\n") + "set_heir = dc_rev_home_heir\nclr_country_flag = dc_rev_heir_comes\n")
+        + "create_union = FROM\nFROM = { add_liberty_desire = -20 }\nclr_country_flag = dc_rev_lost_king\n" + log("the king comes home: two crowns, one head") + send(59, 1)
+        + when("ai = yes FROM = { ai = no }", "FROM = { switch_tag = ROOT }\n")))
+    a(ev(58, "He Will Not Come", "The ship is back, and the king is not on it. He thanks his old people for their love, and he sends a painting of himself under a palm tree. He has a kingdom to look after.",
+         opt(58, "a", "Then we have the king we have.", "add_legitimacy = 10\nadd_truce_with = FROM\nclr_country_flag = dc_rev_lost_king\n", ""), "DIPLOMACY_eventPicture"))
+    a(ev(59, "One King, Two Crowns", "He looks older than on the coins. The bells ring, the crowd pushes against the guards, and somewhere behind him in the procession walk people from across the ocean who have never been so cold. He wears one crown today. The other is in his luggage.",
+         opt(59, "a", "Welcome home, Your Majesty.", "add_prestige = 20\nadd_legitimacy = 30\nadd_stability = 1\n", ""), "GOOD_WITH_MONARCH_eventPicture"))
     # ---- 50-51: juntas
     a(ev(50, "The Throne is Empty", variants(50, JUNTA_SPECIAL + JUNTA),
          opt(50, "a", "Form a junta, in the name of the true king.", grow(20, 20) + "add_country_modifier = { name = dc_rev_junta duration = 1460 }\n" + send(51, 400) + log("a junta forms"),
-             ai(30, [(1.5, "overlord = { dc_rev_spanish = yes }"), (1.3, "overlord = { has_country_flag = dc_rev_false_king }")]))
+             ai(30, [(1.5, "overlord = { dc_rev_spanish = yes }"), (1.3, "overlord = { has_country_flag = dc_rev_false_king }"), (0.5, "NOT = { is_year = 1750 }")]))
          + opt(50, "b", "Why wait for a king at all? Independence!", "dc_rev_declare = yes\n",
-               ai(6, [(2, "liberty_desire = 50"), (2, "liberty_desire = 75"), (0.2, "NOT = { liberty_desire = 25 }"), (1.5, "check_variable = { which = dc_griev value = 50 }"), (0.3, "NOT = { is_year = 1700 }"), (0.4, "capital_scope = { province_group = peruvian_territory }"), (1.5, "has_global_flag = dc_rev_example")]))
+               ai(6, [(2, "liberty_desire = 50"), (2, "liberty_desire = 75"), (0.2, "NOT = { liberty_desire = 25 }"), (1.5, "check_variable = { which = dc_griev value = 50 }"), (0.2, "NOT = { is_year = 1750 }"), (0.4, "capital_scope = { province_group = peruvian_territory }"), (1.5, "has_global_flag = dc_rev_example")]))
          + opt(50, "c", "We hold the colony for the crown.", grow(-15, -15) + "dc_rev_calm = yes\n" + log("a colony holds for the crown"),
                ai(55, [(3, "capital_scope = { province_group = peruvian_territory }"), (2, "capital_scope = { province_group = caribbean_territory }"), (1.5, "overlord = { dc_rev_british = yes }"), (1.7, "NOT = { is_year = 1700 }"), (0.3, "liberty_desire = 50")])),
          "KINGS_CHOICE_eventPicture", crisis))
     a(ev(51, "The Junta Must Choose", variants(51, [("overlord = { dc_rev_capital_lost = yes }", "lost", "A year has passed, and the enemy still sits in the old capital. We govern ourselves, collect our own taxes and command our own soldiers, all in the name of a crown that cannot answer our letters. How long can we pretend?"),
          ("", "back", "The crown has its capital back, and its first letters are not of thanks. The junta is to dissolve itself, the governors are to return, and everything is to be as it was. But we have governed ourselves for a year, and we did it well.")]),
          opt(51, "a", "Drop the mask. We are independent.", "dc_rev_declare = yes\n",
-             ai(30, [(2, "liberty_desire = 60"), (1.5, "overlord = { dc_rev_capital_lost = yes }"), (0.3, "NOT = { liberty_desire = 35 }"), (0.5, "NOT = { is_year = 1700 }"), (0.5, "capital_scope = { province_group = peruvian_territory }")]))
+             ai(30, [(2, "liberty_desire = 60"), (1.5, "overlord = { dc_rev_capital_lost = yes }"), (0.3, "NOT = { liberty_desire = 35 }"), (0.25, "NOT = { is_year = 1750 }"), (0.5, "capital_scope = { province_group = peruvian_territory }")]))
          + opt(51, "b", "Ask the crown to recognise the junta.", "overlord = { " + send(16, 60).strip() + " }\n", ai(25, []))
          + opt(51, "c", "Dissolve the junta.", grow(-20, -10) + "remove_country_modifier = dc_rev_junta\ndc_rev_calm = yes\n" + log("a junta dissolves"), ai(25, [(0.4, "liberty_desire = 50")])),
          "DEBATE_REPUBLICAN_eventPicture", crisis))
@@ -733,8 +926,19 @@ MODIFIERS = {
 }
 
 def main():
+    if C.PACK:
+        effects()
+        free = "OR = {\n" + "".join(f"\tAND = {{ has_country_flag = dc_rev_court_{g} dc_conf_fam_{f} = yes NOT = {{ exists = {t} }} }}\n" for (g, f), t in realm_tags().items()) + "}\n"
+        files = C.slot_files("rev", {"dc_rev_realm_free": free if realm_tags() else ""})
+        prev = set(open(C.main_list(OUTPUT_LIST), encoding="utf-8").read().split())
+        for rel, text in files.items():
+            assert rel in prev, rel
+            with open(os.path.join(MOD, rel), "w", encoding="cp1252", newline="\n") as f:
+                f.write(text)
+        return print(f"{len(files)} files for the pack {C.PACK}")
     files = {
         "common/scripted_triggers/dc_revolution.txt": triggers(),
+        "common/scripted_triggers/000_dc_revolution.txt": base_trigger(),
         # a name placeholder in a scripted effect's log line crashes EU4 on load: there are none
         "common/scripted_effects/dc_revolution.txt": effects(),
         "events/dc_revolution.txt": events(),
@@ -746,17 +950,26 @@ def main():
     for k, (name, _) in MODIFIERS.items():
         L(k, name)
     L("dc_rev_brothers", "Brothers in Arms")
+    L("dc_rev_sail_with_tt", "The king and his heir found a kingdom in our colonies, and you play on as that kingdom. Some of our other colonies follow the king. The old country becomes a revolutionary republic.")
+    L("dc_rev_sail_tt", "The king and his heir found a kingdom of their own in our colonies, and some of our other colonies follow them. We become a revolutionary republic.")
+    L("dc_rev_invite_tt", "We ask our old king to come back from [dc_rev_exile_realm.GetName]. If he does, he and his heir take our throne, and his kingdom across the ocean enters a personal union under us.")
+    L("dc_rev_home_tt", "Our king and his heir take the throne of [From.GetName], and we become the junior partner in a personal union under it. Any war between us ends. If you play this country, you play on as [From.GetName].")
+    L("dc_rev_stay_away_tt", "The two crowns stay apart.")
+    L("dc_rev_king_stays_tt", "The king faces the revolution at home. We keep our colonies.")
     for f, (home, adj) in HOMES.items():
         for g in REGIONS:
             L(f"dc_rev_uk_{f}_{g}", f"United Kingdom of {home} and {LANDS[g]}")
             L(f"dc_rev_uk_{f}_{g}_ADJ", adj)
             L(f"dc_rev_un_{f}_{g}", f"Union of {home} and {LANDS[g]}")
             L(f"dc_rev_un_{f}_{g}_ADJ", adj)
+            L(f"dc_rev_ex_{f}_{g}", f"{adj} Kingdom of {LANDS[g]}")
+            L(f"dc_rev_ex_{f}_{g}_ADJ", adj)
     keys = [k for k, _ in LOC]
     assert len(keys) == len(set(keys)), [k for k in set(keys) if keys.count(k) > 1]
     for lang in LANGS:
         files[f"localisation/dc_revolution_l_{lang}.yml"] = C.loc_file(lang, LOC)
-    prev = set(open(OUTPUT_LIST, encoding="utf-8").read().split()) if os.path.exists(OUTPUT_LIST) else set()
+    files.update(C.slot_files("rev", {"dc_rev_realm_free": ""}))
+    prev = {r for l in (OUTPUT_LIST,) if os.path.exists(l) for r in open(l, encoding="utf-8").read().split("\n") if r}
     for rel, text in files.items():
         path = os.path.join(MOD, rel)
         if os.path.exists(path) and rel not in prev:

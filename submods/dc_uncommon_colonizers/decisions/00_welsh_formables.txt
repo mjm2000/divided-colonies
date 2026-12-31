@@ -4389,7 +4389,7 @@ country_decisions = {
 				primary_culture = welsh
 				primary_culture = wladfan
 			}
-			NOT = { exists = GLU }
+			NOT = { exists = GLR }
 			any_owned_province = { colonial_region = colonial_uruguay }
 			OR = {
 				ai = no
@@ -4401,7 +4401,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = GLU }
+			NOT = { exists = GLR }
 			capital_scope = {
 				colonial_region = colonial_uruguay
 				is_core = ROOT
@@ -4448,7 +4448,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = GLU
+			change_tag = GLR
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

@@ -365,11 +365,25 @@ def nations():
             out[tag] = {"lusitania": ("texas", "mexican_territory"), "plantagenia": ("lowercanada", "canadian_territory")}[k] + (fam, own_)
     return out
 
+def listed(tags, more=()):
+    return "".join(f"tag = {t}\n" for t in sorted(tags)) + "".join(more)
+
 def anyof(tags, more=()):
     return block("OR", "".join(f"tag = {t}\n" for t in sorted(tags)) + "".join(more))
 
 def main():
     N = nations()
+    PACK, ACTIVE = C.PACK, C.ACTIVE
+    # a nation of a pack takes its place in the mod's columns through the pack's own triggers
+    # dc_mc_COLUMN_PACK, which the mod has empty; its people's column comes with the pack
+    joins = {}
+    def members(col, who):
+        name = "dc_mc_" + col
+        if PACK:
+            joins[name] = block("OR", who) if who else ""
+            return ""
+        joins[name] = ""
+        return block("OR", who + "".join(f"{name}_{p} = yes\n" for p in C.PACKS))
     politics = {f: next((p for p, fs in C.LEANS.items() if f in fs), "other") for f in FAMILIES}
     by = collections.defaultdict(set)
     columns = {}
@@ -387,31 +401,42 @@ def main():
     assert set(NATIONS) <= set(hand)
     without = {t for t in hand if t not in SPECIALS}
     o = {n: HEAD for n in ("area", "people", "economy", "politics", "own", "land")}
+    if PACK:       # the hand-made nations are in the mod's lists
+        for c in by:
+            by[c] -= set(hand)
+    def shared(kind, col, slot, text, who, **where):
+        who = members(col, who)
+        if not PACK:
+            o[kind] += "\n" + column(col, slot, text, who, **where)
     for a, text in GROUPS.items():
-        if by[("area", a)]:
-            o["area"] += "\n" + column("area_" + a, 1, text, anyof(by[("area", a)]), area=a)
+        if by[("area", a)] or PACK:
+            shared("area", "area_" + a, 1, text, listed(by[("area", a)]), area=a)
     for f, text in PEOPLES.items():
-        if f in FAMILIES and (C.F["ALL"] or by[("people", f)]):
+        if f in ACTIVE:
             o["people"] += "\n" + column("people_" + f, 2, text, anyof(by[("people", f)], [block("AND", C.fam_test(f) + "\n" + anyof(hand))]), fam=f)
     for e, (_, text) in ECONOMIES.items():
-        o["economy"] += "\n" + column("economy_" + e, 3, text, anyof(by[("economy", e)]))
+        shared("economy", "economy_" + e, 3, text, listed(by[("economy", e)]))
     for p, text in POLITICS.items():
-        fams = [f for f in FAMILIES if politics[f] == p and (C.F["ALL"] or by[("people", f)])]
-        if fams:
-            o["politics"] += "\n" + column("politics_" + p, 4, text, anyof(by[("politics", p)], [block("AND", block("OR", "".join(C.fam_test(f) + "\n" for f in fams)) + anyof(without))]))
+        fams = [f for f in ACTIVE if politics[f] == p]
+        shared("politics", "politics_" + p, 4, text, listed(by[("politics", p)], [block("AND", block("OR", "".join(C.fam_test(f) + "\n" for f in fams)) + anyof(without))] if fams else []))
     for s, text in SPECIALS.items():
         if by[("own", s)]:
             t = next(iter(by[("own", s)]))
             land, area, fam = (N[t][0], N[t][1], N[t][2]) if t in N else (*hand[t], None)
             o["own"] += "\n" + column("own_" + (t.lower()), 4, text, f"tag = {t}\n", land=land, area=area, fam=fam)
-        else:
-            assert not C.F["ALL"], f"nobody has the column {s}"
     for r, text in LANDS.items():
-        o["land"] += "\n" + column("land_" + r, 5, text, anyof(by[("land", r)]), land=r)
+        shared("land", "land_" + r, 5, text, listed(by[("land", r)]), land=r)
+    slots = C.slot_files("missions", joins)
+    if PACK:
+        files = {f"missions/dc_missions_{PACK}.txt": HEAD + o["people"].removeprefix(HEAD) + o["own"].removeprefix(HEAD),
+                 f"common/event_modifiers/dc_missions_{PACK}.txt": HEAD + "".join(block(k, v) for k, v in MODS.items()), **slots}
+        write_files(files, LOC, f"dc_missions_{PACK}", OUTPUT_LIST)
+        return print(f"{len(N)} generated nations of the pack {PACK}, {len(KEYS)} missions of their own")
     L("dc_m_cmd_tt", "Has a commander in chief, or two generals and an army tradition of at least §Y20§!")
     L("dc_m_union_tt", "Is independent with a stability of at least §Y+1§!, and either has a constitution or an administrative technology of at least §Y16§!")
     files = {f"missions/dc_missions_{k}.txt": v for k, v in o.items()}
     files["common/event_modifiers/dc_missions.txt"] = HEAD + "".join(block(k, v) for k, v in MODS.items())
+    files.update(slots)
     if MISSING:
         print("no such picture:", " ".join(sorted(MISSING)))
     for s in SOFT:

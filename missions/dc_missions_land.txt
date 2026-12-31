@@ -19,6 +19,12 @@ dc_m_land_acadia = {
 			tag = PEI
 			tag = SAC
 			tag = VAS
+			dc_mc_land_acadia_celtic = yes
+			dc_mc_land_acadia_iberian = yes
+			dc_mc_land_acadia_eastern = yes
+			dc_mc_land_acadia_german = yes
+			dc_mc_land_acadia_italian = yes
+			dc_mc_land_acadia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -159,6 +165,12 @@ dc_m_land_newbrunswick = {
 			tag = PNE
 			tag = SNE
 			tag = VYA
+			dc_mc_land_newbrunswick_celtic = yes
+			dc_mc_land_newbrunswick_iberian = yes
+			dc_mc_land_newbrunswick_eastern = yes
+			dc_mc_land_newbrunswick_german = yes
+			dc_mc_land_newbrunswick_italian = yes
+			dc_mc_land_newbrunswick_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -273,6 +285,12 @@ dc_m_land_newfoundland = {
 			tag = PNF
 			tag = SNF
 			tag = VID
+			dc_mc_land_newfoundland_celtic = yes
+			dc_mc_land_newfoundland_iberian = yes
+			dc_mc_land_newfoundland_eastern = yes
+			dc_mc_land_newfoundland_german = yes
+			dc_mc_land_newfoundland_italian = yes
+			dc_mc_land_newfoundland_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -396,6 +414,12 @@ dc_m_land_lowercanada = {
 			tag = PLO
 			tag = QUE
 			tag = SLW
+			dc_mc_land_lowercanada_celtic = yes
+			dc_mc_land_lowercanada_iberian = yes
+			dc_mc_land_lowercanada_eastern = yes
+			dc_mc_land_lowercanada_german = yes
+			dc_mc_land_lowercanada_italian = yes
+			dc_mc_land_lowercanada_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -536,6 +560,12 @@ dc_m_land_uppercanada = {
 			tag = NYK
 			tag = PUP
 			tag = SUP
+			dc_mc_land_uppercanada_celtic = yes
+			dc_mc_land_uppercanada_iberian = yes
+			dc_mc_land_uppercanada_eastern = yes
+			dc_mc_land_uppercanada_german = yes
+			dc_mc_land_uppercanada_italian = yes
+			dc_mc_land_uppercanada_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -655,6 +685,12 @@ dc_m_land_ruperts_land = {
 			tag = OVN
 			tag = PRP
 			tag = SRP
+			dc_mc_land_ruperts_land_celtic = yes
+			dc_mc_land_ruperts_land_iberian = yes
+			dc_mc_land_ruperts_land_eastern = yes
+			dc_mc_land_ruperts_land_german = yes
+			dc_mc_land_ruperts_land_italian = yes
+			dc_mc_land_ruperts_land_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -775,6 +811,12 @@ dc_m_land_greenland = {
 			tag = PGL
 			tag = SGR
 			tag = SHE
+			dc_mc_land_greenland_celtic = yes
+			dc_mc_land_greenland_iberian = yes
+			dc_mc_land_greenland_eastern = yes
+			dc_mc_land_greenland_german = yes
+			dc_mc_land_greenland_italian = yes
+			dc_mc_land_greenland_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -898,6 +940,12 @@ dc_m_land_maine = {
 			tag = NYN
 			tag = PMI
 			tag = SMN
+			dc_mc_land_maine_celtic = yes
+			dc_mc_land_maine_iberian = yes
+			dc_mc_land_maine_eastern = yes
+			dc_mc_land_maine_german = yes
+			dc_mc_land_maine_italian = yes
+			dc_mc_land_maine_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1014,6 +1062,12 @@ dc_m_land_newhampshire = {
 			tag = PNW
 			tag = SNW
 			tag = VYV
+			dc_mc_land_newhampshire_celtic = yes
+			dc_mc_land_newhampshire_iberian = yes
+			dc_mc_land_newhampshire_eastern = yes
+			dc_mc_land_newhampshire_german = yes
+			dc_mc_land_newhampshire_italian = yes
+			dc_mc_land_newhampshire_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1139,6 +1193,12 @@ dc_m_land_vermont = {
 			tag = SVE
 			tag = VRM
 			tag = ZEY
+			dc_mc_land_vermont_celtic = yes
+			dc_mc_land_vermont_iberian = yes
+			dc_mc_land_vermont_eastern = yes
+			dc_mc_land_vermont_german = yes
+			dc_mc_land_vermont_italian = yes
+			dc_mc_land_vermont_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1253,6 +1313,12 @@ dc_m_land_massachusetts = {
 			tag = PMS
 			tag = SMS
 			tag = TEB
+			dc_mc_land_massachusetts_celtic = yes
+			dc_mc_land_massachusetts_iberian = yes
+			dc_mc_land_massachusetts_eastern = yes
+			dc_mc_land_massachusetts_german = yes
+			dc_mc_land_massachusetts_italian = yes
+			dc_mc_land_massachusetts_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1380,6 +1446,12 @@ dc_m_land_rhodeisland = {
 			tag = RHO
 			tag = SRO
 			tag = VYM
+			dc_mc_land_rhodeisland_celtic = yes
+			dc_mc_land_rhodeisland_iberian = yes
+			dc_mc_land_rhodeisland_eastern = yes
+			dc_mc_land_rhodeisland_german = yes
+			dc_mc_land_rhodeisland_italian = yes
+			dc_mc_land_rhodeisland_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1487,6 +1559,12 @@ dc_m_land_connecticut = {
 			tag = PCO
 			tag = SCN
 			tag = VAY
+			dc_mc_land_connecticut_celtic = yes
+			dc_mc_land_connecticut_iberian = yes
+			dc_mc_land_connecticut_eastern = yes
+			dc_mc_land_connecticut_german = yes
+			dc_mc_land_connecticut_italian = yes
+			dc_mc_land_connecticut_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1593,6 +1671,12 @@ dc_m_land_newyork = {
 			tag = NYT
 			tag = PNY
 			tag = SNY
+			dc_mc_land_newyork_celtic = yes
+			dc_mc_land_newyork_iberian = yes
+			dc_mc_land_newyork_eastern = yes
+			dc_mc_land_newyork_german = yes
+			dc_mc_land_newyork_italian = yes
+			dc_mc_land_newyork_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1734,6 +1818,12 @@ dc_m_land_jersey = {
 			tag = NYL
 			tag = PJE
 			tag = SJE
+			dc_mc_land_jersey_celtic = yes
+			dc_mc_land_jersey_iberian = yes
+			dc_mc_land_jersey_eastern = yes
+			dc_mc_land_jersey_german = yes
+			dc_mc_land_jersey_italian = yes
+			dc_mc_land_jersey_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1863,6 +1953,12 @@ dc_m_land_delaware = {
 			tag = NYR
 			tag = PDE
 			tag = SDE
+			dc_mc_land_delaware_celtic = yes
+			dc_mc_land_delaware_iberian = yes
+			dc_mc_land_delaware_eastern = yes
+			dc_mc_land_delaware_german = yes
+			dc_mc_land_delaware_italian = yes
+			dc_mc_land_delaware_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1978,6 +2074,12 @@ dc_m_land_pennsylvania = {
 			tag = SPE
 			tag = WLO
 			tag = ZEM
+			dc_mc_land_pennsylvania_celtic = yes
+			dc_mc_land_pennsylvania_iberian = yes
+			dc_mc_land_pennsylvania_eastern = yes
+			dc_mc_land_pennsylvania_german = yes
+			dc_mc_land_pennsylvania_italian = yes
+			dc_mc_land_pennsylvania_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2112,6 +2214,12 @@ dc_m_land_maryland = {
 			tag = SMA
 			tag = STU
 			tag = ZEA
+			dc_mc_land_maryland_celtic = yes
+			dc_mc_land_maryland_iberian = yes
+			dc_mc_land_maryland_eastern = yes
+			dc_mc_land_maryland_german = yes
+			dc_mc_land_maryland_italian = yes
+			dc_mc_land_maryland_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2233,6 +2341,12 @@ dc_m_land_virginia = {
 			tag = PVI
 			tag = SVI
 			tag = YAY
+			dc_mc_land_virginia_celtic = yes
+			dc_mc_land_virginia_iberian = yes
+			dc_mc_land_virginia_eastern = yes
+			dc_mc_land_virginia_german = yes
+			dc_mc_land_virginia_italian = yes
+			dc_mc_land_virginia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2358,7 +2472,7 @@ dc_m_land_northcarolina = {
 	potential = {
 		NOT = { map_setup = map_setup_random }
 		OR = {
-			tag = CAP
+			tag = CPE
 			tag = ENO
 			tag = FNO
 			tag = KOT
@@ -2368,6 +2482,12 @@ dc_m_land_northcarolina = {
 			tag = NVF
 			tag = PNO
 			tag = SNO
+			dc_mc_land_northcarolina_celtic = yes
+			dc_mc_land_northcarolina_iberian = yes
+			dc_mc_land_northcarolina_eastern = yes
+			dc_mc_land_northcarolina_german = yes
+			dc_mc_land_northcarolina_italian = yes
+			dc_mc_land_northcarolina_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2486,6 +2606,12 @@ dc_m_land_southcarolina = {
 			tag = SSO
 			tag = STR
 			tag = VOR
+			dc_mc_land_southcarolina_celtic = yes
+			dc_mc_land_southcarolina_iberian = yes
+			dc_mc_land_southcarolina_eastern = yes
+			dc_mc_land_southcarolina_german = yes
+			dc_mc_land_southcarolina_italian = yes
+			dc_mc_land_southcarolina_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2608,6 +2734,12 @@ dc_m_land_georgia = {
 			tag = NYF
 			tag = PGE
 			tag = SGE
+			dc_mc_land_georgia_celtic = yes
+			dc_mc_land_georgia_iberian = yes
+			dc_mc_land_georgia_eastern = yes
+			dc_mc_land_georgia_german = yes
+			dc_mc_land_georgia_italian = yes
+			dc_mc_land_georgia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2745,6 +2877,12 @@ dc_m_land_florida = {
 			tag = SFL
 			tag = WCA
 			tag = WFL
+			dc_mc_land_florida_celtic = yes
+			dc_mc_land_florida_iberian = yes
+			dc_mc_land_florida_eastern = yes
+			dc_mc_land_florida_german = yes
+			dc_mc_land_florida_italian = yes
+			dc_mc_land_florida_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2870,6 +3008,12 @@ dc_m_land_ohio = {
 			tag = POH
 			tag = SOH
 			tag = YAA
+			dc_mc_land_ohio_celtic = yes
+			dc_mc_land_ohio_iberian = yes
+			dc_mc_land_ohio_eastern = yes
+			dc_mc_land_ohio_german = yes
+			dc_mc_land_ohio_italian = yes
+			dc_mc_land_ohio_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -2987,6 +3131,12 @@ dc_m_land_louisiana = {
 			tag = NLU
 			tag = PLU
 			tag = SLU
+			dc_mc_land_louisiana_celtic = yes
+			dc_mc_land_louisiana_iberian = yes
+			dc_mc_land_louisiana_eastern = yes
+			dc_mc_land_louisiana_german = yes
+			dc_mc_land_louisiana_italian = yes
+			dc_mc_land_louisiana_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3128,6 +3278,12 @@ dc_m_land_texas = {
 			tag = THR
 			tag = TXA
 			tag = TXS
+			dc_mc_land_texas_celtic = yes
+			dc_mc_land_texas_iberian = yes
+			dc_mc_land_texas_eastern = yes
+			dc_mc_land_texas_german = yes
+			dc_mc_land_texas_italian = yes
+			dc_mc_land_texas_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3251,6 +3407,12 @@ dc_m_land_new_mexico = {
 			tag = NNM
 			tag = PNM
 			tag = SNM
+			dc_mc_land_new_mexico_celtic = yes
+			dc_mc_land_new_mexico_iberian = yes
+			dc_mc_land_new_mexico_eastern = yes
+			dc_mc_land_new_mexico_german = yes
+			dc_mc_land_new_mexico_italian = yes
+			dc_mc_land_new_mexico_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3385,6 +3547,12 @@ dc_m_land_california = {
 			tag = SCL
 			tag = SOV
 			tag = VET
+			dc_mc_land_california_celtic = yes
+			dc_mc_land_california_iberian = yes
+			dc_mc_land_california_eastern = yes
+			dc_mc_land_california_german = yes
+			dc_mc_land_california_italian = yes
+			dc_mc_land_california_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3519,16 +3687,22 @@ dc_m_land_oregon = {
 		NOT = { map_setup = map_setup_random }
 		OR = {
 			tag = ALD
-			tag = BEL
+			tag = BEA
 			tag = CSC
 			tag = EOE
 			tag = LLE
 			tag = NFM
 			tag = NOE
 			tag = NRS
+			tag = ORE
 			tag = POE
-			tag = SOE
 			tag = ZER
+			dc_mc_land_oregon_celtic = yes
+			dc_mc_land_oregon_iberian = yes
+			dc_mc_land_oregon_eastern = yes
+			dc_mc_land_oregon_german = yes
+			dc_mc_land_oregon_italian = yes
+			dc_mc_land_oregon_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3650,6 +3824,12 @@ dc_m_land_alaska = {
 			tag = PAA
 			tag = RUK
 			tag = SAA
+			dc_mc_land_alaska_celtic = yes
+			dc_mc_land_alaska_iberian = yes
+			dc_mc_land_alaska_eastern = yes
+			dc_mc_land_alaska_german = yes
+			dc_mc_land_alaska_italian = yes
+			dc_mc_land_alaska_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3785,6 +3965,12 @@ dc_m_land_mexico = {
 			tag = OLN
 			tag = PME
 			tag = SMX
+			dc_mc_land_mexico_celtic = yes
+			dc_mc_land_mexico_iberian = yes
+			dc_mc_land_mexico_eastern = yes
+			dc_mc_land_mexico_german = yes
+			dc_mc_land_mexico_italian = yes
+			dc_mc_land_mexico_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -3917,6 +4103,12 @@ dc_m_land_guatemala = {
 			tag = PGU
 			tag = SGU
 			tag = VYU
+			dc_mc_land_guatemala_celtic = yes
+			dc_mc_land_guatemala_iberian = yes
+			dc_mc_land_guatemala_eastern = yes
+			dc_mc_land_guatemala_german = yes
+			dc_mc_land_guatemala_italian = yes
+			dc_mc_land_guatemala_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4036,6 +4228,12 @@ dc_m_land_chiapas = {
 			tag = PCI
 			tag = SCH
 			tag = YBR
+			dc_mc_land_chiapas_celtic = yes
+			dc_mc_land_chiapas_iberian = yes
+			dc_mc_land_chiapas_eastern = yes
+			dc_mc_land_chiapas_german = yes
+			dc_mc_land_chiapas_italian = yes
+			dc_mc_land_chiapas_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4155,6 +4353,12 @@ dc_m_land_honduras = {
 			tag = OYR
 			tag = PHO
 			tag = SHD
+			dc_mc_land_honduras_celtic = yes
+			dc_mc_land_honduras_iberian = yes
+			dc_mc_land_honduras_eastern = yes
+			dc_mc_land_honduras_german = yes
+			dc_mc_land_honduras_italian = yes
+			dc_mc_land_honduras_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4278,6 +4482,12 @@ dc_m_land_san_salvador = {
 			tag = SNT
 			tag = SSA
 			tag = SVP
+			dc_mc_land_san_salvador_celtic = yes
+			dc_mc_land_san_salvador_iberian = yes
+			dc_mc_land_san_salvador_eastern = yes
+			dc_mc_land_san_salvador_german = yes
+			dc_mc_land_san_salvador_italian = yes
+			dc_mc_land_san_salvador_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4405,6 +4615,12 @@ dc_m_land_nicaragua = {
 			tag = POY
 			tag = SNI
 			tag = VYR
+			dc_mc_land_nicaragua_celtic = yes
+			dc_mc_land_nicaragua_iberian = yes
+			dc_mc_land_nicaragua_eastern = yes
+			dc_mc_land_nicaragua_german = yes
+			dc_mc_land_nicaragua_italian = yes
+			dc_mc_land_nicaragua_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4529,6 +4745,12 @@ dc_m_land_costa_rica = {
 			tag = PCS
 			tag = RIK
 			tag = SCS
+			dc_mc_land_costa_rica_celtic = yes
+			dc_mc_land_costa_rica_iberian = yes
+			dc_mc_land_costa_rica_eastern = yes
+			dc_mc_land_costa_rica_german = yes
+			dc_mc_land_costa_rica_italian = yes
+			dc_mc_land_costa_rica_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4644,6 +4866,12 @@ dc_m_land_newgalicia = {
 			tag = PNG
 			tag = SML
 			tag = SNG
+			dc_mc_land_newgalicia_celtic = yes
+			dc_mc_land_newgalicia_iberian = yes
+			dc_mc_land_newgalicia_eastern = yes
+			dc_mc_land_newgalicia_german = yes
+			dc_mc_land_newgalicia_italian = yes
+			dc_mc_land_newgalicia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4760,6 +4988,12 @@ dc_m_land_newnavarra = {
 			tag = PNN
 			tag = SNN
 			tag = STH
+			dc_mc_land_newnavarra_celtic = yes
+			dc_mc_land_newnavarra_iberian = yes
+			dc_mc_land_newnavarra_eastern = yes
+			dc_mc_land_newnavarra_german = yes
+			dc_mc_land_newnavarra_italian = yes
+			dc_mc_land_newnavarra_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -4899,6 +5133,12 @@ dc_m_land_newbiscay = {
 			tag = SNB
 			tag = VYT
 			tag = WEE
+			dc_mc_land_newbiscay_celtic = yes
+			dc_mc_land_newbiscay_iberian = yes
+			dc_mc_land_newbiscay_eastern = yes
+			dc_mc_land_newbiscay_german = yes
+			dc_mc_land_newbiscay_italian = yes
+			dc_mc_land_newbiscay_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5021,6 +5261,12 @@ dc_m_land_nuevo_leon = {
 			tag = SNU
 			tag = WKI
 			tag = YSA
+			dc_mc_land_nuevo_leon_celtic = yes
+			dc_mc_land_nuevo_leon_iberian = yes
+			dc_mc_land_nuevo_leon_eastern = yes
+			dc_mc_land_nuevo_leon_german = yes
+			dc_mc_land_nuevo_leon_italian = yes
+			dc_mc_land_nuevo_leon_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5151,6 +5397,12 @@ dc_m_land_nuevo_santander = {
 			tag = NZO
 			tag = PNV
 			tag = SNV
+			dc_mc_land_nuevo_santander_celtic = yes
+			dc_mc_land_nuevo_santander_iberian = yes
+			dc_mc_land_nuevo_santander_eastern = yes
+			dc_mc_land_nuevo_santander_german = yes
+			dc_mc_land_nuevo_santander_italian = yes
+			dc_mc_land_nuevo_santander_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5267,6 +5519,12 @@ dc_m_land_nueva_extremadura = {
 			tag = RAT
 			tag = RGR
 			tag = SNX
+			dc_mc_land_nueva_extremadura_celtic = yes
+			dc_mc_land_nueva_extremadura_iberian = yes
+			dc_mc_land_nueva_extremadura_eastern = yes
+			dc_mc_land_nueva_extremadura_german = yes
+			dc_mc_land_nueva_extremadura_italian = yes
+			dc_mc_land_nueva_extremadura_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5385,6 +5643,12 @@ dc_m_land_yucatan = {
 			tag = SYU
 			tag = YUC
 			tag = YUT
+			dc_mc_land_yucatan_celtic = yes
+			dc_mc_land_yucatan_iberian = yes
+			dc_mc_land_yucatan_eastern = yes
+			dc_mc_land_yucatan_german = yes
+			dc_mc_land_yucatan_italian = yes
+			dc_mc_land_yucatan_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5506,6 +5770,12 @@ dc_m_land_cuba = {
 			tag = SCU
 			tag = VAT
 			tag = VEI
+			dc_mc_land_cuba_celtic = yes
+			dc_mc_land_cuba_iberian = yes
+			dc_mc_land_cuba_eastern = yes
+			dc_mc_land_cuba_german = yes
+			dc_mc_land_cuba_italian = yes
+			dc_mc_land_cuba_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5639,6 +5909,12 @@ dc_m_land_hispaniola = {
 			tag = SAH
 			tag = SHI
 			tag = SNC
+			dc_mc_land_hispaniola_celtic = yes
+			dc_mc_land_hispaniola_iberian = yes
+			dc_mc_land_hispaniola_eastern = yes
+			dc_mc_land_hispaniola_german = yes
+			dc_mc_land_hispaniola_italian = yes
+			dc_mc_land_hispaniola_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5761,6 +6037,12 @@ dc_m_land_guyana = {
 			tag = NYY
 			tag = PGY
 			tag = SGY
+			dc_mc_land_guyana_celtic = yes
+			dc_mc_land_guyana_iberian = yes
+			dc_mc_land_guyana_eastern = yes
+			dc_mc_land_guyana_german = yes
+			dc_mc_land_guyana_italian = yes
+			dc_mc_land_guyana_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -5865,7 +6147,7 @@ dc_m_land_graopara = {
 			tag = AMZ
 			tag = EGO
 			tag = FGA
-			tag = GRP
+			tag = GOP
 			tag = NGO
 			tag = NVJ
 			tag = PGO
@@ -5873,6 +6155,12 @@ dc_m_land_graopara = {
 			tag = TIA
 			tag = TUP
 			tag = VYK
+			dc_mc_land_graopara_celtic = yes
+			dc_mc_land_graopara_iberian = yes
+			dc_mc_land_graopara_eastern = yes
+			dc_mc_land_graopara_german = yes
+			dc_mc_land_graopara_italian = yes
+			dc_mc_land_graopara_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6008,6 +6296,12 @@ dc_m_land_maranhao = {
 			tag = PMR
 			tag = SMR
 			tag = SPS
+			dc_mc_land_maranhao_celtic = yes
+			dc_mc_land_maranhao_iberian = yes
+			dc_mc_land_maranhao_eastern = yes
+			dc_mc_land_maranhao_german = yes
+			dc_mc_land_maranhao_italian = yes
+			dc_mc_land_maranhao_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6142,6 +6436,12 @@ dc_m_land_pernambuco = {
 			tag = PPR
 			tag = SPR
 			tag = SRT
+			dc_mc_land_pernambuco_celtic = yes
+			dc_mc_land_pernambuco_iberian = yes
+			dc_mc_land_pernambuco_eastern = yes
+			dc_mc_land_pernambuco_german = yes
+			dc_mc_land_pernambuco_italian = yes
+			dc_mc_land_pernambuco_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6282,6 +6582,12 @@ dc_m_land_bahia = {
 			tag = PBA
 			tag = SBH
 			tag = ZAV
+			dc_mc_land_bahia_celtic = yes
+			dc_mc_land_bahia_iberian = yes
+			dc_mc_land_bahia_eastern = yes
+			dc_mc_land_bahia_german = yes
+			dc_mc_land_bahia_italian = yes
+			dc_mc_land_bahia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6412,6 +6718,12 @@ dc_m_land_espirito_santo = {
 			tag = PES
 			tag = SES
 			tag = SVD
+			dc_mc_land_espirito_santo_celtic = yes
+			dc_mc_land_espirito_santo_iberian = yes
+			dc_mc_land_espirito_santo_eastern = yes
+			dc_mc_land_espirito_santo_german = yes
+			dc_mc_land_espirito_santo_italian = yes
+			dc_mc_land_espirito_santo_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6531,6 +6843,12 @@ dc_m_land_rio = {
 			tag = PRI
 			tag = RIO
 			tag = SRI
+			dc_mc_land_rio_celtic = yes
+			dc_mc_land_rio_iberian = yes
+			dc_mc_land_rio_eastern = yes
+			dc_mc_land_rio_german = yes
+			dc_mc_land_rio_italian = yes
+			dc_mc_land_rio_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6656,6 +6974,12 @@ dc_m_land_sao_paulo = {
 			tag = SAU
 			tag = SSP
 			tag = SVV
+			dc_mc_land_sao_paulo_celtic = yes
+			dc_mc_land_sao_paulo_iberian = yes
+			dc_mc_land_sao_paulo_eastern = yes
+			dc_mc_land_sao_paulo_german = yes
+			dc_mc_land_sao_paulo_italian = yes
+			dc_mc_land_sao_paulo_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6794,6 +7118,12 @@ dc_m_land_minasgerais = {
 			tag = NMN
 			tag = PMN
 			tag = SMG
+			dc_mc_land_minasgerais_celtic = yes
+			dc_mc_land_minasgerais_iberian = yes
+			dc_mc_land_minasgerais_eastern = yes
+			dc_mc_land_minasgerais_german = yes
+			dc_mc_land_minasgerais_italian = yes
+			dc_mc_land_minasgerais_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -6908,6 +7238,12 @@ dc_m_land_goyaz = {
 			tag = SGO
 			tag = SIM
 			tag = WRA
+			dc_mc_land_goyaz_celtic = yes
+			dc_mc_land_goyaz_iberian = yes
+			dc_mc_land_goyaz_eastern = yes
+			dc_mc_land_goyaz_german = yes
+			dc_mc_land_goyaz_italian = yes
+			dc_mc_land_goyaz_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7042,6 +7378,12 @@ dc_m_land_matogrosso = {
 			tag = STG
 			tag = STO
 			tag = ZES
+			dc_mc_land_matogrosso_celtic = yes
+			dc_mc_land_matogrosso_iberian = yes
+			dc_mc_land_matogrosso_eastern = yes
+			dc_mc_land_matogrosso_german = yes
+			dc_mc_land_matogrosso_italian = yes
+			dc_mc_land_matogrosso_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7159,6 +7501,12 @@ dc_m_land_riograndedosul = {
 			tag = PRR
 			tag = RGS
 			tag = SRR
+			dc_mc_land_riograndedosul_celtic = yes
+			dc_mc_land_riograndedosul_iberian = yes
+			dc_mc_land_riograndedosul_eastern = yes
+			dc_mc_land_riograndedosul_german = yes
+			dc_mc_land_riograndedosul_italian = yes
+			dc_mc_land_riograndedosul_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7274,6 +7622,12 @@ dc_m_land_colombia = {
 			tag = PCM
 			tag = SCM
 			tag = SYV
+			dc_mc_land_colombia_celtic = yes
+			dc_mc_land_colombia_iberian = yes
+			dc_mc_land_colombia_eastern = yes
+			dc_mc_land_colombia_german = yes
+			dc_mc_land_colombia_italian = yes
+			dc_mc_land_colombia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7418,6 +7772,12 @@ dc_m_land_venezuela = {
 			tag = TOP
 			tag = VEE
 			tag = VNZ
+			dc_mc_land_venezuela_celtic = yes
+			dc_mc_land_venezuela_iberian = yes
+			dc_mc_land_venezuela_eastern = yes
+			dc_mc_land_venezuela_german = yes
+			dc_mc_land_venezuela_italian = yes
+			dc_mc_land_venezuela_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7537,7 +7897,7 @@ dc_m_land_quito = {
 	potential = {
 		NOT = { map_setup = map_setup_random }
 		OR = {
-			tag = CAU
+			tag = CRG
 			tag = ECU
 			tag = EQI
 			tag = FQI
@@ -7548,6 +7908,12 @@ dc_m_land_quito = {
 			tag = OYA
 			tag = PQI
 			tag = SQI
+			dc_mc_land_quito_celtic = yes
+			dc_mc_land_quito_iberian = yes
+			dc_mc_land_quito_eastern = yes
+			dc_mc_land_quito_german = yes
+			dc_mc_land_quito_italian = yes
+			dc_mc_land_quito_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7671,6 +8037,12 @@ dc_m_land_peru = {
 			tag = PEU
 			tag = PPU
 			tag = SPU
+			dc_mc_land_peru_celtic = yes
+			dc_mc_land_peru_iberian = yes
+			dc_mc_land_peru_eastern = yes
+			dc_mc_land_peru_german = yes
+			dc_mc_land_peru_italian = yes
+			dc_mc_land_peru_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7810,6 +8182,12 @@ dc_m_land_upper_peru = {
 			tag = UPE
 			tag = UPP
 			tag = WHI
+			dc_mc_land_upper_peru_celtic = yes
+			dc_mc_land_upper_peru_iberian = yes
+			dc_mc_land_upper_peru_eastern = yes
+			dc_mc_land_upper_peru_german = yes
+			dc_mc_land_upper_peru_italian = yes
+			dc_mc_land_upper_peru_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -7943,6 +8321,12 @@ dc_m_land_chile = {
 			tag = PCL
 			tag = SCI
 			tag = WDU
+			dc_mc_land_chile_celtic = yes
+			dc_mc_land_chile_iberian = yes
+			dc_mc_land_chile_eastern = yes
+			dc_mc_land_chile_german = yes
+			dc_mc_land_chile_italian = yes
+			dc_mc_land_chile_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8063,6 +8447,12 @@ dc_m_land_la_plata = {
 			tag = SLA
 			tag = SLV
 			tag = TAD
+			dc_mc_land_la_plata_celtic = yes
+			dc_mc_land_la_plata_iberian = yes
+			dc_mc_land_la_plata_eastern = yes
+			dc_mc_land_la_plata_german = yes
+			dc_mc_land_la_plata_italian = yes
+			dc_mc_land_la_plata_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8220,6 +8610,12 @@ dc_m_land_uruguay = {
 			tag = URG
 			tag = URU
 			tag = WBE
+			dc_mc_land_uruguay_celtic = yes
+			dc_mc_land_uruguay_iberian = yes
+			dc_mc_land_uruguay_eastern = yes
+			dc_mc_land_uruguay_german = yes
+			dc_mc_land_uruguay_italian = yes
+			dc_mc_land_uruguay_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8337,6 +8733,12 @@ dc_m_land_paraguay = {
 			tag = PRG
 			tag = RUY
 			tag = SPG
+			dc_mc_land_paraguay_celtic = yes
+			dc_mc_land_paraguay_iberian = yes
+			dc_mc_land_paraguay_eastern = yes
+			dc_mc_land_paraguay_german = yes
+			dc_mc_land_paraguay_italian = yes
+			dc_mc_land_paraguay_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8459,6 +8861,12 @@ dc_m_land_new_south_wales = {
 			tag = PNS
 			tag = RSS
 			tag = SNS
+			dc_mc_land_new_south_wales_celtic = yes
+			dc_mc_land_new_south_wales_iberian = yes
+			dc_mc_land_new_south_wales_eastern = yes
+			dc_mc_land_new_south_wales_german = yes
+			dc_mc_land_new_south_wales_italian = yes
+			dc_mc_land_new_south_wales_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8588,10 +8996,16 @@ dc_m_land_victoria = {
 			tag = NBG
 			tag = NHU
 			tag = NSJ
-			tag = NVC
 			tag = PVC
 			tag = SVC
+			tag = VIR
 			tag = VYZ
+			dc_mc_land_victoria_celtic = yes
+			dc_mc_land_victoria_iberian = yes
+			dc_mc_land_victoria_eastern = yes
+			dc_mc_land_victoria_german = yes
+			dc_mc_land_victoria_italian = yes
+			dc_mc_land_victoria_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8698,6 +9112,12 @@ dc_m_land_queensland = {
 			tag = PQU
 			tag = QUN
 			tag = SQU
+			dc_mc_land_queensland_celtic = yes
+			dc_mc_land_queensland_iberian = yes
+			dc_mc_land_queensland_eastern = yes
+			dc_mc_land_queensland_german = yes
+			dc_mc_land_queensland_italian = yes
+			dc_mc_land_queensland_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8809,6 +9229,12 @@ dc_m_land_south_australia = {
 			tag = SSU
 			tag = SYD
 			tag = YUZ
+			dc_mc_land_south_australia_celtic = yes
+			dc_mc_land_south_australia_iberian = yes
+			dc_mc_land_south_australia_eastern = yes
+			dc_mc_land_south_australia_german = yes
+			dc_mc_land_south_australia_italian = yes
+			dc_mc_land_south_australia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -8928,6 +9354,12 @@ dc_m_land_western_australia = {
 			tag = VES
 			tag = WER
 			tag = ZAD
+			dc_mc_land_western_australia_celtic = yes
+			dc_mc_land_western_australia_iberian = yes
+			dc_mc_land_western_australia_eastern = yes
+			dc_mc_land_western_australia_german = yes
+			dc_mc_land_western_australia_italian = yes
+			dc_mc_land_western_australia_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -9045,6 +9477,12 @@ dc_m_land_northwest_territory = {
 			tag = SEY
 			tag = SNR
 			tag = WWI
+			dc_mc_land_northwest_territory_celtic = yes
+			dc_mc_land_northwest_territory_iberian = yes
+			dc_mc_land_northwest_territory_eastern = yes
+			dc_mc_land_northwest_territory_german = yes
+			dc_mc_land_northwest_territory_italian = yes
+			dc_mc_land_northwest_territory_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -9160,6 +9598,12 @@ dc_m_land_tasmania = {
 			tag = STS
 			tag = TAM
 			tag = TAS
+			dc_mc_land_tasmania_celtic = yes
+			dc_mc_land_tasmania_iberian = yes
+			dc_mc_land_tasmania_eastern = yes
+			dc_mc_land_tasmania_german = yes
+			dc_mc_land_tasmania_italian = yes
+			dc_mc_land_tasmania_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -9277,6 +9721,12 @@ dc_m_land_new_zealand = {
 			tag = SNZ
 			tag = SOD
 			tag = ZEB
+			dc_mc_land_new_zealand_celtic = yes
+			dc_mc_land_new_zealand_iberian = yes
+			dc_mc_land_new_zealand_eastern = yes
+			dc_mc_land_new_zealand_german = yes
+			dc_mc_land_new_zealand_italian = yes
+			dc_mc_land_new_zealand_eastasian = yes
 		}
 	}
 	has_country_shield = yes

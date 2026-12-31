@@ -72,6 +72,9 @@ SETS = {
     "gr": ("gr", "", "Alexandros|Notaras", "Dimitrios|Palaiologos", "Georgios|Vlachos"),
     "fi": ("fi", "", "Juhana|Wright", "Göran|Sprengtporten", "Matti|Hakala"),
     "ua": ("ua", "", "Ivan|Sulyma", "Petro|Doroshenko", "Ostap|Kovalenko"),
+    "zh": ("zh", "", "Zheng|Shouren", "Li|Zongtang", "Hong|Yunshan"),
+    "ja": ("ja", "", "Katsumoto|Hasekura", "Takeaki|Enomoto", "Kanbei|Takagi"),
+    "ko": ("ko", "", "Yi|Sungyeong", "Kim|Jwaseong", "Hong|Gildong"),
 }
 assert {s[0] for s in SETS.values()} == set(C.FAMILIES), {s[0] for s in SETS.values()} ^ set(C.FAMILIES)
 MEN = {"a": dict(gen=(3, 4, 4, 1), rule=(4, 5, 5), fame=45, amb=15),     # fire shock manuever siege; adm dip mil
@@ -381,14 +384,14 @@ def modifiers(loc):
         loc += [(f"dc_army_{k}", n), (f"desc_dc_army_{k}", d)]
     return HEAD + "".join(block(f"dc_army_{k}", "".join(f"{a} = {b}\n" for a, b in m.items())) for k, (_, m, _) in MODS.items())
 
-def write_files(files, loc, name, output_list):
+def write_files(files, loc, name, output_list, texts=True):
     """shared with gen_divergences.py"""
-    for lang in LANGS:
+    for lang in LANGS if texts else ():
         files[f"localisation/{name}_l_{lang}.yml"] = C.loc_file(lang, loc)
     dup = {k for k, _ in loc if [x for x, _ in loc].count(k) > 1}
     assert not dup, dup
-    # the full build starts from a copy of the mod: what the mod's own build wrote is ours too
-    lists = [l for l in (output_list, output_list.replace("_all.txt", ".txt")) if os.path.exists(l)]
+    # a pack is built in a copy of the mod: what the mod's own build wrote is ours too
+    lists = [l for l in (output_list, C.main_list(output_list)) if os.path.exists(l)]
     prev = {r for l in lists for r in open(l, encoding="utf-8").read().split("\n") if r}
     for rel in files:
         if os.path.exists(os.path.join(MOD, rel)) and rel not in prev:

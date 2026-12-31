@@ -1,5 +1,5 @@
 name="Divided Colonies: Uncommon Colonizers"
-version="1.0"
+version="2.0"
 tags={
 	"New Nations"
 	"Expansion"
@@ -7,4 +7,6 @@ tags={
 dependencies={
 	"Divided Colonies"
 }
+picture="thumbnail.jpg"
 supported_version="1.37.*"
+remote_file_id="3863098150"

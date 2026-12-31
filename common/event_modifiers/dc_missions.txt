@@ -171,6 +171,11 @@ dc_m_politics_french_5_mod = {
 	legitimacy = 0.5
 	republican_tradition = 0.25
 }
+dc_m_politics_other_5_mod = {
+	diplomatic_reputation = 1
+	defensiveness = 0.1
+	global_colonial_growth = 15
+}
 dc_m_own_ptx_5_mod = {
 	land_morale = 0.05
 	defensiveness = 0.1

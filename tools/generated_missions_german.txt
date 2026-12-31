@@ -1,0 +1,7 @@
+missions/dc_missions_german.txt
+common/event_modifiers/dc_missions_german.txt
+common/scripted_triggers/dc_pack_german_missions.txt
+localisation/dc_missions_german_l_english.yml
+localisation/dc_missions_german_l_french.yml
+localisation/dc_missions_german_l_german.yml
+localisation/dc_missions_german_l_spanish.yml

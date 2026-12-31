@@ -5,6 +5,12 @@ missions/dc_missions_politics.txt
 missions/dc_missions_own.txt
 missions/dc_missions_land.txt
 common/event_modifiers/dc_missions.txt
+common/scripted_triggers/dc_pack_celtic_missions.txt
+common/scripted_triggers/dc_pack_iberian_missions.txt
+common/scripted_triggers/dc_pack_eastern_missions.txt
+common/scripted_triggers/dc_pack_german_missions.txt
+common/scripted_triggers/dc_pack_italian_missions.txt
+common/scripted_triggers/dc_pack_eastasian_missions.txt
 localisation/dc_missions_l_english.yml
 localisation/dc_missions_l_french.yml
 localisation/dc_missions_l_german.yml

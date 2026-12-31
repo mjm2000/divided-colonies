@@ -1574,7 +1574,7 @@ country_decisions = {
 				primary_culture = highland_scottish
 				primary_culture = caledonian
 			}
-			NOT = { exists = CAP }
+			NOT = { exists = CPE }
 			any_owned_province = { colonial_region = colonial_northcarolina }
 			OR = {
 				ai = no
@@ -1586,7 +1586,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = CAP }
+			NOT = { exists = CPE }
 			capital_scope = {
 				colonial_region = colonial_northcarolina
 				is_core = ROOT
@@ -1633,7 +1633,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = CAP
+			change_tag = CPE
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -3952,7 +3952,7 @@ country_decisions = {
 				primary_culture = highland_scottish
 				primary_culture = caledonian
 			}
-			NOT = { exists = CAU }
+			NOT = { exists = CRG }
 			any_owned_province = { colonial_region = colonial_quito }
 			OR = {
 				ai = no
@@ -3964,7 +3964,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = CAU }
+			NOT = { exists = CRG }
 			capital_scope = {
 				colonial_region = colonial_quito
 				is_core = ROOT
@@ -4011,7 +4011,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = CAU
+			change_tag = CRG
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -6166,7 +6166,7 @@ country_decisions = {
 				primary_culture = highland_scottish
 				primary_culture = caledonian
 			}
-			NOT = { exists = ABA }
+			NOT = { exists = ABN }
 			any_owned_province = { province_group = american_territory }
 			OR = {
 				ai = no
@@ -6181,7 +6181,7 @@ country_decisions = {
 			}
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = ABA }
+			NOT = { exists = ABN }
 			capital_scope = {
 				province_group = american_territory
 				is_core = ROOT
@@ -6249,7 +6249,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 3 } }
 				set_government_rank = 3
 			}
-			change_tag = ABA
+			change_tag = ABN
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -6366,7 +6366,7 @@ country_decisions = {
 				primary_culture = highland_scottish
 				primary_culture = caledonian
 			}
-			NOT = { exists = GRC }
+			NOT = { exists = GEE }
 			any_owned_province = { province_group = gran_colombian_territory }
 			OR = {
 				ai = no
@@ -6381,7 +6381,7 @@ country_decisions = {
 			}
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = GRC }
+			NOT = { exists = GEE }
 			capital_scope = {
 				province_group = gran_colombian_territory
 				is_core = ROOT
@@ -6434,7 +6434,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 3 } }
 				set_government_rank = 3
 			}
-			change_tag = GRC
+			change_tag = GEE
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

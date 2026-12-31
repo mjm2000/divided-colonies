@@ -4,6 +4,8 @@ Each culture has nine lines, in the order of ORDER. A name starting with *
 is based on something historical: a colony, a claim, a settlement, or a name
 the region really had. + is from the mod "New World Colony Names Fan Fork"
 (Steam workshop 2776989437) or from Divided Colonies' own colonial_regions.
+= is from the Victoria 2 mod "Divergences of Darkness" (Fan Fork): Qingqiu, the Chinese
+of the Pacific coast, Zhourao, the Chinese of Australia, and Hokkaigan, the Japanese of Alaska.
 The others are invented, mostly "New" + a home region.
 EU4's font only has Western European letters; others are simplified.
 """
@@ -325,6 +327,40 @@ Nea Chios|Nea Lesvos|+Nea Limani|Agios Sotiras|Nea Nafplio|Plousia Akti|Nea Kypr
 *Amazones|Nea Lefkada|Nea Patra|Kolpos Agion Panton|+Nea Selefkia|Nea Pindos|Agio Pnevma|Agios Pavlos|Nea Thessaloniki|+Nea Iostinianopolis|Nea Siderokafsia
 Nea Avstralia Ellinon|Nea Ithaki|Gi tis Vasilissas|Notia Gi|*Neo Kastellorizo|*Nea Kalymnos|Nea Kythira|+Nea Anchialos
 """,
+# ------------------------------------------------------------ East Asia (dc_east_asian_colonizers)
+"zh": """
+Haidong|Songlin|Xueyu|Beihe|Wuhu|=Zhongrong|Bingzhou
+Xin Liaodong|Baishan|Qingshan|Xin Dengzhou|Penglai|Xin Laizhou|Xin Hangzhou|Xin Songjiang
+Xin Huizhou|Xin Ningbo|Xin Shaoxing|Xin Suzhou|Xin Wenzhou|Xin Taizhou|Xin Fuzhou|Huazhou
+Xin Hubei|Dahe|=Hexu|=Dayan|=Sanbao|=Xiazhou|=Tangwan
+*Fusang|Xin Quanzhou|=Xingtian|=Yinshan|Xin Taiyuan|Xin Luoyang|Xin Datong|Yucheng
+Huoshan|Xin Guilin|Xin Leizhou|Xin Chaozhou|Liangyang|Jin'an|Tangdao|Xin Qiongzhou
+Cuiling|Shuicheng|Chidao|Xin Chang'an|Gaoyuan|Changhai|Yinhe|Xin Jiangxi|Xin Yangzhou|Xin Guangxi
+Dajiang|Xin Zhangzhou|Dongjiao|Haiwan|Xin Guizhou|Milin|Xin Xiamen|Xin Guangzhou|*Chayuan|Nanyuan|Baoshan
+=Xinxiang|*Xin Jinshan|=Weizhou|=Nanshan|=Zhusha|=Yuzhou|=Cuiyan|=Changyun
+""",
+"ja": """
+Higashijima|Shin-Sendai|Tarajima|Shin-Echigo|Goko|Kitano|Yukiguni
+Shin-Nanbu|Shirayama|Aoyama|Shin-Mito|Kojima|Shin-Shimosa|Shin-Edo|Shin-Musashi
+Shin-Kai|Shin-Sagami|Shin-Izu|Shin-Owari|Shin-Mikawa|Shin-Ise|Shin-Kii|Hanashima
+Shin-Mino|Okawa|Musashino|Akaiwa|*Wakamatsu|=Kaigan|=Hokkaigan
+*Nobisupan|Shin-Tosa|Shin-Hitachi|Ginzan|Shin-Shinano|Shin-Suruga|Shin-Hida|Shin-Awa
+Hinoyama|*Enomoto|Shin-Iyo|Shin-Sanuki|Futaumi|Shin-Hyuga|Satojima|Shin-Awaji
+Shin-Bizen|Shin-Settsu|Sekido|Shin-Satsuma|*Okinawa-mura|Nagahama|Ginkawa|Shin-Kaga|Shin-Noto|Shin-Higo
+*Tomeasu|Shin-Hizen|Shin-Nagato|Shin-Harima|Shin-Tanba|Omori|Shin-Tango|*Kasato|Shin-Nagasaki|Shin-Izumo|Takarayama
+Shin-Choshu|Shin-Hirado|Shin-Bungo|Minamihama|*Burumu|Shin-Ryukyu|Shin-Sado|Shin-Tsushima
+""",
+"ko": """
+Sin-Haeju|Sin-Ganggye|Daeguseom|Sin-Hamheung|Oho|Bukji|Bingdo
+Sin-Uiju|Baeksan|Cheongsan|Sin-Incheon|Jageunseom|Sin-Suwon|Sin-Hanyang|Sin-Gwangju
+Sin-Cheongju|Sin-Ganghwa|Sin-Gongju|Sin-Jeonju|Sin-Naju|Sin-Mokpo|Sin-Yeosu|Kkotseom
+Sin-Chungju|Daegang|Sin-Pyongan|Jeokto|*Pachappa|Seohaean|Sin-Hamgyeong
+Sin-Goryeo|Sin-Ulsan|Sin-Gyeongju|Eunsan|Sin-Andong|Sin-Pohang|Sin-Daegu|*Aenikkaeng
+Hwasan|Sin-Jinju|Sin-Geoje|Sin-Namhae|Yangyang|Sin-Tongyeong|Seoltangdo|Sin-Jeju
+Nokok|Susang|Jeokdo|Sin-Silla|Gowon|Ginhaean|Eungang|Sin-Baekje|Dongan|Sin-Gaya
+Daemilim|Sin-Wando|Donggot|Sin-Busan|Sin-Gangneung|Keunsup|Sin-Samcheok|Sin-Hanseong|Sin-Gimhae|Namwon|Bosan
+Sin-Gaeseong|Geumsan|Sin-Jindo|Namhaean|Seobu|Sin-Heuksan|Sin-Ulleung|Ssangseom
+""",
 }
 
 # ------------------------------------------------------------ province groups
@@ -352,6 +388,9 @@ GROUP_NAMES = {
 "cu": "Kurzemes Amerika|Kurzemes Kanada|Kurzemes Kolumbija|Kurzemes Peru|Kurzemes Gvajana|Maza Gvajana|Kurzemes Brazilija|Kurzemes Vidusamerika|Kurzemes Australija|*Kurzemes Karibas|Kurzemes Meksika",
 "pl": "Rzeczpospolita Amerykańska|Kanada Polska|Kolumbia Polska|Peru Polskie|Gujana Polska|Mała Gujana|Brazylia Polska|Ameryka Środkowa Polska|Ziemia Południowa Polska|+Nowa Kurlandia|+Meksyk",
 "ru": "Soyuz Novoy Rossii|Russkaya Kanada|Russkaya Kolumbiya|Russkoye Peru|Russkaya Gviana|Malaya Gviana|Russkaya Braziliya|Russkaya Tsentralnaya Amerika|Russkaya Avstraliya|Russkiye Karibskiye Ostrova|Russkaya Meksika",
+"zh": "=Qingqiu|Beiming|Jindi|Huaxia Bilu|Xi Liangguang|Dong Liangguang|Nan Fusang|Zhongdi|=Zhourao|Qiandao|Da Fusang",
+"ja": "Shin-Nippon|=Kita Kaigan|Ogon|Andesu Renpo|Nishi-Giana|Higashi-Giana|Shin-Yamato|Chubei|*Goshu|Shin-Chishima|*Dai-Nobisupan",
+"ko": "Sin-Joseon|Bukmi|Hwanggeum|Sin-Goguryeo|Seo-Gaiana|Dong-Gaiana|Sin-Daehan|Jungmi|*Hoju|Dadohae|*Mukseoga",
 }
 
 # the ones the mod already has; a regional nation of the British (en) or
@@ -428,6 +467,13 @@ russian_creole|Russian Creole|ru|russian|*
 new_ruthenian|New Ruthenian|ua|ruthenian|*
 neo_illyrian|Neo-Illyrian|yu|croatian|*
 neo_hellene|Neo-Hellene|gr|greek|*
+qingqiuan|Qingqiuan|zh|wu|@north
+zhourao|Zhourao|zh|chimin|australia_territory new_zealand
+tusan|Tusán|zh|cantonese|peruvian_territory
+huaqiao|Huaqiao|zh|cantonese|*
+kaiganese|Kaiganese|ja|togoku|@north
+nikkei|Nikkei|ja|togoku|*
+gyopo|Gyopo|ko|korean|*
 spanish_american|Spanish American|es|castillian|-
 spanish_mestizo|Mestizo|es|castillian|-
 portuguese_american|Portuguese American|pt|portugese|-

@@ -97,6 +97,15 @@ country_decisions = {
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 0 NOT = { is_year = 1700 } }
+			# where a union with the neighbours is likely, leave them ten years to call a congress first (gen_fates.py)
+			modifier = {
+				factor = 0
+				dc_fate_home = yes
+				OR = {
+					AND = { has_country_flag = dc_regional_nation NOT = { had_country_flag = { flag = dc_regional_nation days = 3650 } } }
+					AND = { has_country_flag = dc_rev_nation NOT = { had_country_flag = { flag = dc_rev_nation days = 3650 } } }
+				}
+			}
 		}
 	}
 }

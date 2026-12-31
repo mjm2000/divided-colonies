@@ -1,0 +1,5 @@
+government = republic
+technology_group = chinese
+primary_culture = huaqiao
+religion = confucianism
+capital = 481

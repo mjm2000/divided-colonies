@@ -2341,7 +2341,7 @@ country_decisions = {
 				primary_culture = norse
 				primary_culture = vinlander
 			}
-			NOT = { exists = BEL }
+			NOT = { exists = BEA }
 			any_owned_province = { colonial_region = colonial_oregon }
 			OR = {
 				ai = no
@@ -2353,7 +2353,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = BEL }
+			NOT = { exists = BEA }
 			capital_scope = {
 				colonial_region = colonial_oregon
 				is_core = ROOT
@@ -2400,7 +2400,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = BEL
+			change_tag = BEA
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

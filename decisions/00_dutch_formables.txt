@@ -5799,7 +5799,7 @@ country_decisions = {
 				primary_culture = antillean
 				primary_culture = boer
 			}
-			NOT = { exists = NVC }
+			NOT = { exists = VIR }
 			any_owned_province = { colonial_region = colonial_victoria }
 			OR = {
 				ai = no
@@ -5811,7 +5811,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = NVC }
+			NOT = { exists = VIR }
 			capital_scope = {
 				colonial_region = colonial_victoria
 				is_core = ROOT
@@ -5858,7 +5858,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = NVC
+			change_tag = VIR
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

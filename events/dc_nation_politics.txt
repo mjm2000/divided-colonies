@@ -15,6 +15,7 @@ country_event = {
 		else = { subtract_variable = { which = dc_tension value = 2 } }
 		if = { limit = { has_country_modifier = dc_conf_stable_union } subtract_variable = { which = dc_tension value = 1 } }
 		if = { limit = { has_country_modifier = dc_nat_compromise } subtract_variable = { which = dc_tension value = 1 } }
+		if = { limit = { has_country_modifier = dc_fate_settled } subtract_variable = { which = dc_tension value = 3 } }	# gen_fates.py
 		if = { limit = { dc_conf_british = yes } subtract_variable = { which = dc_tension value = 1 } }
 		if = {
 			# Spanish America: the pendulum swings hard between federation and centralism

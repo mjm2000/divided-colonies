@@ -1,0 +1,5 @@
+government = republic
+technology_group = chinese
+primary_culture = nikkei
+religion = shinto
+capital = 2927

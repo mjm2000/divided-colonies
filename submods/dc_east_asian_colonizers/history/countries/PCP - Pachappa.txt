@@ -1,0 +1,5 @@
+government = republic
+technology_group = chinese
+primary_culture = gyopo
+religion = confucianism
+capital = 868

@@ -1,0 +1,5 @@
+government = republic
+technology_group = western
+primary_culture = new_ruthenian
+religion = orthodox
+capital = 2668

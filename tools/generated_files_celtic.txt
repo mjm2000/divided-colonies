@@ -1,0 +1,490 @@
+common/countries/NuaChiarrai.txt
+history/countries/NUA - NuaChiarrai.txt
+gfx/flags/NUA.tga
+common/countries/NuaShligeach.txt
+history/countries/NUS - NuaShligeach.txt
+gfx/flags/NUS.tga
+common/countries/Talamh an Eisc.txt
+history/countries/TAL - Talamh an Eisc.txt
+gfx/flags/TAL.tga
+common/countries/NuaChonnacht.txt
+history/countries/NUC - NuaChonnacht.txt
+gfx/flags/NUC.tga
+common/countries/NuaThir Eoghain.txt
+history/countries/NUT - NuaThir Eoghain.txt
+gfx/flags/NUT.tga
+common/countries/NuaArainn.txt
+history/countries/NUI - NuaArainn.txt
+gfx/flags/NUI.tga
+common/countries/NuaThoraigh.txt
+history/countries/NUH - NuaThoraigh.txt
+gfx/flags/NUH.tga
+common/countries/NuaMhaigh Eo.txt
+history/countries/NUG - NuaMhaigh Eo.txt
+gfx/flags/NUG.tga
+common/countries/NuaLiatroim.txt
+history/countries/NUO - NuaLiatroim.txt
+gfx/flags/NUO.tga
+common/countries/NuaChill Mhantain.txt
+history/countries/NUN - NuaChill Mhantain.txt
+gfx/flags/NUN.tga
+common/countries/NuaGhaillimh.txt
+history/countries/NAA - NuaGhaillimh.txt
+gfx/flags/NAA.tga
+common/countries/NuaChleire.txt
+history/countries/NAE - NuaChleire.txt
+gfx/flags/NAE.tga
+common/countries/NuaChill Dara.txt
+history/countries/NUD - NuaChill Dara.txt
+gfx/flags/NUD.tga
+common/countries/Eire Nua.txt
+history/countries/EIR - Eire Nua.txt
+gfx/flags/EIR.tga
+common/countries/NuaLu.txt
+history/countries/NAU - NuaLu.txt
+gfx/flags/NAU.tga
+common/countries/NuaUladh.txt
+history/countries/NAD - NuaUladh.txt
+gfx/flags/NAD.tga
+common/countries/NuaLagan.txt
+history/countries/NAN - NuaLagan.txt
+gfx/flags/NAN.tga
+common/countries/New Ireland.txt
+history/countries/WIR - New Ireland.txt
+gfx/flags/WIR.tga
+common/countries/NuaLaighin.txt
+history/countries/NAI - NuaLaighin.txt
+gfx/flags/NAI.tga
+common/countries/NuaInis Eoghain.txt
+history/countries/NAS - NuaInis Eoghain.txt
+gfx/flags/NAS.tga
+common/countries/NuaPhort Lairge.txt
+history/countries/NAO - NuaPhort Lairge.txt
+gfx/flags/NAO.tga
+common/countries/NuaLoch Garman.txt
+history/countries/NAR - NuaLoch Garman.txt
+gfx/flags/NAR.tga
+common/countries/NuaChorcaigh.txt
+history/countries/NCC - NuaChorcaigh.txt
+gfx/flags/NCC.tga
+common/countries/NuaMhi.txt
+history/countries/NAM - NuaMhi.txt
+gfx/flags/NAM.tga
+common/countries/Tuilemha.txt
+history/countries/TUI - Tuilemha.txt
+gfx/flags/TUI.tga
+common/countries/San Patricio.txt
+history/countries/SAN - San Patricio.txt
+gfx/flags/SAN.tga
+common/countries/NuaThiobraid Arann.txt
+history/countries/NAB - NuaThiobraid Arann.txt
+gfx/flags/NAB.tga
+common/countries/Costa Oir.txt
+history/countries/COT - Costa Oir.txt
+gfx/flags/COT.tga
+common/countries/NuaDhun na nGall.txt
+history/countries/NDH - NuaDhun na nGall.txt
+gfx/flags/NDH.tga
+common/countries/Sleibhte Creagacha.txt
+history/countries/SLI - Sleibhte Creagacha.txt
+gfx/flags/SLI.tga
+common/countries/Deasmhumhain Nua.txt
+history/countries/DEA - Deasmhumhain Nua.txt
+gfx/flags/DEA.tga
+common/countries/NuaOsrai.txt
+history/countries/NOS - NuaOsrai.txt
+gfx/flags/NOS.tga
+common/countries/NuaBhreifne.txt
+history/countries/NUF - NuaBhreifne.txt
+gfx/flags/NUF.tga
+common/countries/NuaFhear Manach.txt
+history/countries/NAF - NuaFhear Manach.txt
+gfx/flags/NAF.tga
+common/countries/NuaLaois.txt
+history/countries/NLI - NuaLaois.txt
+gfx/flags/NLI.tga
+common/countries/NuaUibh Fhaili.txt
+history/countries/NIB - NuaUibh Fhaili.txt
+gfx/flags/NIB.tga
+common/countries/NuaIarmhi.txt
+history/countries/NIA - NuaIarmhi.txt
+gfx/flags/NIA.tga
+common/countries/NuaBhearra.txt
+history/countries/NBH - NuaBhearra.txt
+gfx/flags/NBH.tga
+common/countries/NuaCheatharlach.txt
+history/countries/NCE - NuaCheatharlach.txt
+gfx/flags/NCE.tga
+common/countries/NuaChill Chainnigh.txt
+history/countries/NCN - NuaChill Chainnigh.txt
+gfx/flags/NCN.tga
+common/countries/NuaDhun.txt
+history/countries/NDU - NuaDhun.txt
+gfx/flags/NDU.tga
+common/countries/NuaLongfort.txt
+history/countries/NLN - NuaLongfort.txt
+gfx/flags/NLN.tga
+common/countries/NuaMhuineachan.txt
+history/countries/NMH - NuaMhuineachan.txt
+gfx/flags/NMH.tga
+common/countries/NuaArd Mhacha.txt
+history/countries/NRD - NuaArd Mhacha.txt
+gfx/flags/NRD.tga
+common/countries/NuaLuimneach.txt
+history/countries/NLM - NuaLuimneach.txt
+gfx/flags/NLM.tga
+common/countries/Oileain Naomh Padraig.txt
+history/countries/OIL - Oileain Naomh Padraig.txt
+gfx/flags/OIL.tga
+common/countries/Uladh Nua.txt
+history/countries/ULA - Uladh Nua.txt
+gfx/flags/ULA.tga
+common/countries/NuaAth Luain.txt
+history/countries/NTH - NuaAth Luain.txt
+gfx/flags/NTH.tga
+common/countries/NuaChaban.txt
+history/countries/NCB - NuaChaban.txt
+gfx/flags/NCB.tga
+common/countries/Na Ceithre Cuige.txt
+history/countries/NCT - Na Ceithre Cuige.txt
+gfx/flags/NCT.tga
+common/countries/NuaChruachan.txt
+history/countries/NHR - NuaChruachan.txt
+gfx/flags/NHR.tga
+common/countries/OHiggins.txt
+history/countries/OHI - OHiggins.txt
+gfx/flags/OHI.tga
+common/countries/Tir an Bhrunaigh.txt
+history/countries/TIN - Tir an Bhrunaigh.txt
+gfx/flags/TIN.tga
+common/countries/NuaChaiseal.txt
+history/countries/NHA - NuaChaiseal.txt
+gfx/flags/NHA.tga
+common/countries/NuaBhanda.txt
+history/countries/NBN - NuaBhanda.txt
+gfx/flags/NBN.tga
+common/countries/NuaMhonsarat.txt
+history/countries/NMO - NuaMhonsarat.txt
+gfx/flags/NMO.tga
+common/countries/Irish Amazon.txt
+history/countries/IRI - Irish Amazon.txt
+gfx/flags/IRI.tga
+common/countries/NuaCheann Saile.txt
+history/countries/NHE - NuaCheann Saile.txt
+gfx/flags/NHE.tga
+common/countries/NuaDhairbhre.txt
+history/countries/NDA - NuaDhairbhre.txt
+gfx/flags/NDA.tga
+common/countries/NuaBha Bheanntrai.txt
+history/countries/NBB - NuaBha Bheanntrai.txt
+gfx/flags/NBB.tga
+common/countries/Ui Breasail.txt
+history/countries/UIB - Ui Breasail.txt
+gfx/flags/UIB.tga
+common/countries/NuaChoill Mhor.txt
+history/countries/NCM - NuaChoill Mhor.txt
+gfx/flags/NCM.tga
+common/countries/NuaNaomh Padraig.txt
+history/countries/NNH - NuaNaomh Padraig.txt
+gfx/flags/NNH.tga
+common/countries/NuaGhleann Da Loch.txt
+history/countries/NGH - NuaGhleann Da Loch.txt
+gfx/flags/NGH.tga
+common/countries/NuaBhinn Eadair.txt
+history/countries/NBE - NuaBhinn Eadair.txt
+gfx/flags/NBE.tga
+common/countries/NuaGhalltacht.txt
+history/countries/NGL - NuaGhalltacht.txt
+gfx/flags/NGL.tga
+common/countries/NuaEochaill.txt
+history/countries/NOC - NuaEochaill.txt
+gfx/flags/NOC.tga
+common/countries/Vinegar Hill.txt
+history/countries/VIN - Vinegar Hill.txt
+gfx/flags/VIN.tga
+common/countries/Eureka.txt
+history/countries/EUK - Eureka.txt
+gfx/flags/EUK.tga
+common/countries/NuaBhanrion.txt
+history/countries/NBR - NuaBhanrion.txt
+gfx/flags/NBR.tga
+common/countries/NuaDheisceart.txt
+history/countries/NDI - NuaDheisceart.txt
+gfx/flags/NDI.tga
+common/countries/NuaIarthar.txt
+history/countries/NIR - NuaIarthar.txt
+gfx/flags/NIR.tga
+common/countries/NuaThuaisceart.txt
+history/countries/NTU - NuaThuaisceart.txt
+gfx/flags/NTU.tga
+common/countries/NuaReachlainn.txt
+history/countries/NRE - NuaReachlainn.txt
+gfx/flags/NRE.tga
+common/countries/New Munster.txt
+history/countries/WMU - New Munster.txt
+gfx/flags/WMU.tga
+common/countries/Yr Alban Newydd.txt
+history/countries/YRA - Yr Alban Newydd.txt
+gfx/flags/YRA.tga
+common/countries/Penfro Newydd.txt
+history/countries/PEF - Penfro Newydd.txt
+gfx/flags/PEF.tga
+common/countries/Cambriol.txt
+history/countries/CMB - Cambriol.txt
+gfx/flags/CMB.tga
+common/countries/Llydaw Newydd.txt
+history/countries/LLY - Llydaw Newydd.txt
+gfx/flags/LLY.tga
+common/countries/Powys Newydd.txt
+history/countries/POS - Powys Newydd.txt
+gfx/flags/POS.tga
+common/countries/Eryri Newydd.txt
+history/countries/ERY - Eryri Newydd.txt
+gfx/flags/ERY.tga
+common/countries/Yr Ynys Las.txt
+history/countries/YRY - Yr Ynys Las.txt
+gfx/flags/YRY.tga
+common/countries/Dyfed Newydd.txt
+history/countries/DYF - Dyfed Newydd.txt
+gfx/flags/DYF.tga
+common/countries/Morgannwg Newydd.txt
+history/countries/MOG - Morgannwg Newydd.txt
+gfx/flags/MOG.tga
+common/countries/Mynyddoedd Gwyrddion.txt
+history/countries/MYN - Mynyddoedd Gwyrddion.txt
+gfx/flags/MYN.tga
+common/countries/Ceredigion Newydd.txt
+history/countries/CER - Ceredigion Newydd.txt
+gfx/flags/CER.tga
+common/countries/Ynys Enlli Newydd.txt
+history/countries/YNY - Ynys Enlli Newydd.txt
+gfx/flags/YNY.tga
+common/countries/Hafan Newydd.txt
+history/countries/HAF - Hafan Newydd.txt
+gfx/flags/HAF.tga
+common/countries/Aberystwyth Newydd.txt
+history/countries/ABR - Aberystwyth Newydd.txt
+gfx/flags/ABR.tga
+common/countries/Caerfyrddin Newydd.txt
+history/countries/CAF - Caerfyrddin Newydd.txt
+gfx/flags/CAF.tga
+common/countries/Cambria.txt
+history/countries/CAA - Cambria.txt
+gfx/flags/CAA.tga
+common/countries/Aberhonddu Newydd.txt
+history/countries/ABH - Aberhonddu Newydd.txt
+gfx/flags/ABH.tga
+common/countries/Tir Mair.txt
+history/countries/TII - Tir Mair.txt
+gfx/flags/TII.tga
+common/countries/Afon Newydd.txt
+history/countries/AFO - Afon Newydd.txt
+gfx/flags/AFO.tga
+common/countries/Coety Newydd.txt
+history/countries/COE - Coety Newydd.txt
+gfx/flags/COE.tga
+common/countries/Llyn Newydd.txt
+history/countries/LLN - Llyn Newydd.txt
+gfx/flags/LLN.tga
+common/countries/Caeredin Newydd.txt
+history/countries/CAW - Caeredin Newydd.txt
+gfx/flags/CAW.tga
+common/countries/Fflorida Gymreig.txt
+history/countries/FFO - Fflorida Gymreig.txt
+gfx/flags/FFO.tga
+common/countries/Gwlad Madog.txt
+history/countries/GWL - Gwlad Madog.txt
+gfx/flags/GWL.tga
+common/countries/Madogwys.txt
+history/countries/MAO - Madogwys.txt
+gfx/flags/MAO.tga
+common/countries/Trefaldwyn Newydd.txt
+history/countries/TRF - Trefaldwyn Newydd.txt
+gfx/flags/TRF.tga
+common/countries/Maesyfed Newydd.txt
+history/countries/MAF - Maesyfed Newydd.txt
+gfx/flags/MAF.tga
+common/countries/Caerdydd Newydd.txt
+history/countries/CED - Caerdydd Newydd.txt
+gfx/flags/CED.tga
+common/countries/Meirionnydd Newydd.txt
+history/countries/MEO - Meirionnydd Newydd.txt
+gfx/flags/MEO.tga
+common/countries/Gwlad yr Eira.txt
+history/countries/GWD - Gwlad yr Eira.txt
+gfx/flags/GWD.tga
+common/countries/Lloegr Newydd.txt
+history/countries/LLO - Lloegr Newydd.txt
+gfx/flags/LLO.tga
+common/countries/Caer Newydd.txt
+history/countries/CEN - Caer Newydd.txt
+gfx/flags/CEN.tga
+common/countries/Gwynedd Newydd.txt
+history/countries/GWY - Gwynedd Newydd.txt
+gfx/flags/GWY.tga
+common/countries/Dinbych Newydd.txt
+history/countries/DIB - Dinbych Newydd.txt
+gfx/flags/DIB.tga
+common/countries/Harlech Newydd.txt
+history/countries/HAE - Harlech Newydd.txt
+gfx/flags/HAE.tga
+common/countries/Conwy Newydd.txt
+history/countries/COY - Conwy Newydd.txt
+gfx/flags/COY.tga
+common/countries/Elfael Newydd.txt
+history/countries/ELF - Elfael Newydd.txt
+gfx/flags/ELF.tga
+common/countries/Sancler Newydd.txt
+history/countries/SAE - Sancler Newydd.txt
+gfx/flags/SAE.tga
+common/countries/Rhydychyn Newydd.txt
+history/countries/RHY - Rhydychyn Newydd.txt
+gfx/flags/RHY.tga
+common/countries/Bryn Newydd.txt
+history/countries/BRY - Bryn Newydd.txt
+gfx/flags/BRY.tga
+common/countries/Machynlleth Newydd.txt
+history/countries/MAC - Machynlleth Newydd.txt
+gfx/flags/MAC.tga
+common/countries/Ial Newydd.txt
+history/countries/IAL - Ial Newydd.txt
+gfx/flags/IAL.tga
+common/countries/Emlyn Newydd.txt
+history/countries/EML - Emlyn Newydd.txt
+gfx/flags/EML.tga
+common/countries/Llandaf Newydd.txt
+history/countries/LLA - Llandaf Newydd.txt
+gfx/flags/LLA.tga
+common/countries/Morganiaid.txt
+history/countries/MOA - Morganiaid.txt
+gfx/flags/MOA.tga
+common/countries/Barri Newydd.txt
+history/countries/BAW - Barri Newydd.txt
+gfx/flags/BAW.tga
+common/countries/Glyndwr.txt
+history/countries/GLY - Glyndwr.txt
+gfx/flags/GLY.tga
+common/countries/Gwlad y Llynnoedd.txt
+history/countries/GWN - Gwlad y Llynnoedd.txt
+gfx/flags/GWN.tga
+common/countries/Cadair Newydd.txt
+history/countries/CDA - Cadair Newydd.txt
+gfx/flags/CDA.tga
+common/countries/Clwyd Newydd.txt
+history/countries/CLW - Clwyd Newydd.txt
+gfx/flags/CLW.tga
+common/countries/Bwcle Newydd.txt
+history/countries/BWC - Bwcle Newydd.txt
+gfx/flags/BWC.tga
+common/countries/Gwalia Bell.txt
+history/countries/GWI - Gwalia Bell.txt
+gfx/flags/GWI.tga
+common/countries/Y Wladfa.txt
+history/countries/YWL - Y Wladfa.txt
+gfx/flags/YWL.tga
+common/countries/Tir Coch.txt
+history/countries/TIC - Tir Coch.txt
+gfx/flags/TIC.tga
+common/countries/Glannaur Dwyrain.txt
+history/countries/GLR - Glannaur Dwyrain.txt
+gfx/flags/GLR.tga
+common/countries/Glamorgan Newydd.txt
+history/countries/GLM - Glamorgan Newydd.txt
+gfx/flags/GLM.tga
+common/countries/Yr Amason.txt
+history/countries/YRM - Yr Amason.txt
+gfx/flags/YRM.tga
+common/countries/Maldwyn Newydd.txt
+history/countries/MLD - Maldwyn Newydd.txt
+gfx/flags/MLD.tga
+common/countries/Nova Cambria.txt
+history/countries/ACA - Nova Cambria.txt
+gfx/flags/ACA.tga
+common/countries/Lerpwl Newydd.txt
+history/countries/LER - Lerpwl Newydd.txt
+gfx/flags/LER.tga
+common/countries/Dyfnaint Newydd.txt
+history/countries/DYN - Dyfnaint Newydd.txt
+gfx/flags/DYN.tga
+common/countries/Coed Mawr.txt
+history/countries/COA - Coed Mawr.txt
+gfx/flags/COA.tga
+common/countries/Ysbryd Glan.txt
+history/countries/YSB - Ysbryd Glan.txt
+gfx/flags/YSB.tga
+common/countries/Ceridigion Newydd.txt
+history/countries/CEI - Ceridigion Newydd.txt
+gfx/flags/CEI.tga
+common/countries/Abertawe Newydd.txt
+history/countries/ABT - Abertawe Newydd.txt
+gfx/flags/ABT.tga
+common/countries/Peithiaur De.txt
+history/countries/PET - Peithiaur De.txt
+gfx/flags/PET.tga
+common/countries/Merthyr Newydd.txt
+history/countries/MEH - Merthyr Newydd.txt
+gfx/flags/MEH.tga
+common/countries/De Cymru Newydd.txt
+history/countries/DCY - De Cymru Newydd.txt
+gfx/flags/DCY.tga
+common/countries/Ballarat Gymreig.txt
+history/countries/BAA - Ballarat Gymreig.txt
+gfx/flags/BAA.tga
+common/countries/Tir y Frenhines.txt
+history/countries/TIY - Tir y Frenhines.txt
+gfx/flags/TIY.tga
+common/countries/Awstraliar De.txt
+history/countries/AWS - Awstraliar De.txt
+gfx/flags/AWS.tga
+common/countries/Awstraliar Gorllewin.txt
+history/countries/AWT - Awstraliar Gorllewin.txt
+gfx/flags/AWT.tga
+common/countries/Awstraliar Gogledd.txt
+history/countries/AWR - Awstraliar Gogledd.txt
+gfx/flags/AWR.tga
+common/countries/Ynys y De.txt
+history/countries/YNS - Ynys y De.txt
+gfx/flags/YNS.tga
+common/countries/Seland Gymreig.txt
+history/countries/SEL - Seland Gymreig.txt
+gfx/flags/SEL.tga
+common/countries/Stait Aontaithe Eire Nua.txt
+history/countries/STT - Stait Aontaithe Eire Nua.txt
+gfx/flags/STT.tga
+common/countries/Ceanada na nGael.txt
+history/countries/CEE - Ceanada na nGael.txt
+gfx/flags/CEE.tga
+common/countries/Coloim na nGael.txt
+history/countries/CLN - Coloim na nGael.txt
+gfx/flags/CLN.tga
+common/countries/Peiriu na nGael.txt
+history/countries/PEL - Peiriu na nGael.txt
+gfx/flags/PEL.tga
+common/countries/Guain na nGael.txt
+history/countries/GUL - Guain na nGael.txt
+gfx/flags/GUL.tga
+common/countries/Guain Bheag.txt
+history/countries/GUB - Guain Bheag.txt
+gfx/flags/GUB.tga
+common/countries/HyBrasil.txt
+history/countries/HYB - HyBrasil.txt
+gfx/flags/HYB.tga
+common/countries/Meanmheiricea.txt
+history/countries/MEA - Meanmheiricea.txt
+gfx/flags/MEA.tga
+common/countries/Astrail na nGael.txt
+history/countries/ASR - Astrail na nGael.txt
+gfx/flags/ASR.tga
+common/countries/Montsarat.txt
+history/countries/MNT - Montsarat.txt
+gfx/flags/MNT.tga
+common/countries/Meicsiceo.txt
+history/countries/MIO - Meicsiceo.txt
+gfx/flags/MIO.tga
+common/country_tags/formable_countries_celtic.txt
+decisions/00_irish_formables.txt
+decisions/00_welsh_formables.txt
+localisation/formables_celtic_l_english.yml
+localisation/formables_celtic_l_french.yml
+localisation/formables_celtic_l_german.yml
+localisation/formables_celtic_l_spanish.yml

@@ -3,3 +3,36 @@ dc_front_wild = {
 	local_colonial_growth = -60
 	local_colonist_placement_chance = -0.5
 }
+dc_front_settlers = {
+	local_tax_modifier = -0.5
+	local_production_efficiency = -0.5
+	local_manpower_modifier = -0.5
+	local_core_creation = -0.25
+}
+dc_front_pressed = {
+	land_morale = -0.1
+	global_manpower_modifier = -0.25
+	land_forcelimit_modifier = -0.25
+}
+dc_front_overreach = {
+	land_morale = -0.25
+	global_manpower_modifier = -0.5
+	land_forcelimit_modifier = -0.5
+	core_creation = 1
+	province_warscore_cost = 0.5
+	global_unrest = 4
+}
+dc_front_empire = {
+	land_morale = -0.4
+	global_manpower_modifier = -0.6
+	land_forcelimit_modifier = -0.6
+	core_creation = 2
+	province_warscore_cost = 1
+	global_unrest = 8
+}
+dc_front_drive = {
+	land_morale = 0.15
+	discipline = 0.05
+	siege_ability = 0.15
+	core_creation = -0.25
+}

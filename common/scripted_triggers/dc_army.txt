@@ -116,6 +116,15 @@ dc_army_alive = {
 		AND = { has_country_flag = dc_army_set_ua has_country_flag = dc_army_is_a has_leader = "Ivan Sulyma" }
 		AND = { has_country_flag = dc_army_set_ua has_country_flag = dc_army_is_b has_leader = "Petro Doroshenko" }
 		AND = { has_country_flag = dc_army_set_ua has_country_flag = dc_army_is_c has_leader = "Ostap Kovalenko" }
+		AND = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_a has_leader = "Zheng Shouren" }
+		AND = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_b has_leader = "Li Zongtang" }
+		AND = { has_country_flag = dc_army_set_zh has_country_flag = dc_army_is_c has_leader = "Hong Yunshan" }
+		AND = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_a has_leader = "Katsumoto Hasekura" }
+		AND = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_b has_leader = "Takeaki Enomoto" }
+		AND = { has_country_flag = dc_army_set_ja has_country_flag = dc_army_is_c has_leader = "Kanbei Takagi" }
+		AND = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_a has_leader = "Yi Sungyeong" }
+		AND = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_b has_leader = "Kim Jwaseong" }
+		AND = { has_country_flag = dc_army_set_ko has_country_flag = dc_army_is_c has_leader = "Hong Gildong" }
 	}
 }
 # the constitution has already made him the ruler

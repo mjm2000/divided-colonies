@@ -200,18 +200,194 @@ dc_rev_empire = {
 		NOT = { continent = oceania }
 	}
 }
+# a crown of Europe with a realm across the ocean, and a revolution at home
+dc_rev_king_in_danger = {
+	government = monarchy
+	is_revolutionary = no
+	# a regent does not reign across the ocean, but the child he rules for does
+	OR = {
+		has_regency = no
+		has_heir = yes
+	}
+	dc_rev_empire = yes
+	OR = {
+		has_disaster = french_revolution
+		has_disaster = revolution
+		# has_disaster was seen to miss a running revolution (1.37.5, Portugal), so also ask for the mark it leaves on its first day
+		AND = {
+			has_any_disaster = yes
+			has_country_flag = had_revolution
+			NOT = { had_country_flag = { flag = had_revolution days = 1095 } }
+		}
+	}
+	capital_scope = { continent = europe }
+	any_subject_country = { dc_rev_loyal_shore = yes }
+}
+# a province settled by the people of its overlord's crown
+dc_rev_crown_people = {
+	is_city = yes
+	OR = {
+		AND = {
+			owner = { overlord = { dc_conf_british = yes } }
+			OR = { culture = english culture = american culture = cornish culture = anglosaxon culture = yankee culture = dixie culture = anglo_canadian culture = australian culture = english_creole culture = scottish culture = highland_scottish culture = caledonian culture = irish culture = hibernian culture = welsh culture = wladfan }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_spanish = yes } }
+			OR = { culture = castillian culture = leonese culture = galician culture = andalucian culture = mexican culture = platinean culture = tejano culture = californio culture = nuevomexicano culture = caribeno culture = granadan culture = centroamericano culture = peruano culture = chileno culture = chicano culture = criollo culture = spanish_american culture = spanish_mestizo culture = catalan culture = aragonese culture = nou_catala culture = basque culture = amerikanuak }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_fr = yes } }
+			OR = { culture = cosmopolitan_french culture = gascon culture = normand culture = aquitaine culture = burgundian culture = occitain culture = wallonian culture = louisianans culture = quebecois culture = anglois culture = breton culture = acadian culture = canadien culture = haitian culture = french_creole culture = french_american culture = plantagenian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_pt = yes } }
+			OR = { culture = portugese culture = brazilian culture = nordeste culture = sudeste culture = gaucho culture = lusitanian culture = luso_creole culture = portuguese_american }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_nl = yes } }
+			OR = { culture = dutch culture = flemish culture = frisian culture = knickerbocker culture = antillean culture = boer }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_de = yes } }
+			OR = { culture = saxon culture = pommeranian culture = prussian culture = baltic_german culture = lower_saxon culture = hannoverian culture = hessian culture = franconian culture = swabian culture = swiss culture = bavarian culture = austrian culture = gothic_ger culture = deitsch culture = teuto_brazilian culture = colonial_german }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_se = yes } }
+			OR = { culture = swedish culture = nysvensk }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_dk = yes } }
+			OR = { culture = danish culture = scanian culture = crucian culture = nydansk }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_no = yes } }
+			OR = { culture = norwegian culture = icelandic culture = norse culture = vinlander }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_fi = yes } }
+			OR = { culture = finnish culture = sapmi culture = karelian culture = ingrian culture = uusisuomi }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_it = yes } }
+			OR = { culture = tuscan culture = lombard culture = sardinian culture = romagnan culture = ligurian culture = venetian culture = dalmatian culture = neapolitan culture = piedmontese culture = umbrian culture = sicilian culture = maltese culture = roman culture = etrurian culture = talian culture = cocoliche culture = italo_american }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_cu = yes } }
+			OR = { culture = latvian culture = estonian culture = livonian culture = new_curonian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_lt = yes } }
+			OR = { culture = lithuanian culture = pruthenian culture = new_lithuanian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_pl = yes } }
+			OR = { culture = polish culture = schlesian culture = polish_new culture = schlesian_new culture = polonian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_cz = yes } }
+			OR = { culture = czech culture = slovak culture = sorbian culture = czech_new culture = slovak_new culture = sorbian_new culture = herrnhuter }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_hu = yes } }
+			OR = { culture = hungarian culture = new_magyar }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_ro = yes } }
+			OR = { culture = romanian culture = transylvanian culture = neo_romanian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_ru = yes } }
+			OR = { culture = russian culture = novgorodian culture = ryazanian culture = russian_new culture = novgorodian_new culture = ryazanian_new culture = russian_creole culture = russian_american }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_ua = yes } }
+			OR = { culture = ruthenian culture = byelorussian culture = ruthenian_new culture = byelorussian_new culture = new_ruthenian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_yu = yes } }
+			OR = { culture = croatian culture = serbian culture = slovene culture = bosnian culture = bulgarian culture = albanian culture = croatian_new culture = serbian_new culture = slovene_new culture = bosnian_new culture = bulgarian_new culture = neo_illyrian }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_gr = yes } }
+			OR = { culture = greek culture = pontic_greek culture = cappadocian_greek culture = goths culture = griko culture = spartan culture = athenian culture = neo_hellene }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_zh = yes } }
+			OR = { culture = jianghuai culture = chihan culture = cantonese culture = jin culture = wu culture = chimin culture = hakka culture = gan culture = xiang culture = sichuanese culture = xibei culture = hubei culture = zhongyuan culture = shandong_culture culture = qingqiuan culture = zhourao culture = tusan culture = huaqiao }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_ja = yes } }
+			OR = { culture = togoku culture = japanese culture = kyushuan culture = kaiganese culture = nikkei }
+		}
+		AND = {
+			owner = { overlord = { dc_conf_fam_ko = yes } }
+			OR = { culture = korean culture = korean_new culture = gyopo }
+		}
+	}
+}
+dc_rev_mostly_crown_people = {
+	OR = {
+		AND = { num_of_cities = 4 NOT = { num_of_cities = 5 } num_of_owned_provinces_with = { value = 3 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 5 NOT = { num_of_cities = 6 } num_of_owned_provinces_with = { value = 3 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 6 NOT = { num_of_cities = 7 } num_of_owned_provinces_with = { value = 4 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 7 NOT = { num_of_cities = 8 } num_of_owned_provinces_with = { value = 4 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 8 NOT = { num_of_cities = 9 } num_of_owned_provinces_with = { value = 5 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 9 NOT = { num_of_cities = 10 } num_of_owned_provinces_with = { value = 5 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 10 NOT = { num_of_cities = 11 } num_of_owned_provinces_with = { value = 6 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 11 NOT = { num_of_cities = 12 } num_of_owned_provinces_with = { value = 6 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 12 NOT = { num_of_cities = 13 } num_of_owned_provinces_with = { value = 7 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 13 NOT = { num_of_cities = 14 } num_of_owned_provinces_with = { value = 7 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 14 NOT = { num_of_cities = 15 } num_of_owned_provinces_with = { value = 8 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 15 NOT = { num_of_cities = 16 } num_of_owned_provinces_with = { value = 8 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 16 NOT = { num_of_cities = 17 } num_of_owned_provinces_with = { value = 9 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 17 NOT = { num_of_cities = 18 } num_of_owned_provinces_with = { value = 9 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 18 NOT = { num_of_cities = 19 } num_of_owned_provinces_with = { value = 10 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 19 NOT = { num_of_cities = 20 } num_of_owned_provinces_with = { value = 10 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 20 NOT = { num_of_cities = 21 } num_of_owned_provinces_with = { value = 11 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 21 NOT = { num_of_cities = 22 } num_of_owned_provinces_with = { value = 11 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 22 NOT = { num_of_cities = 23 } num_of_owned_provinces_with = { value = 12 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 23 NOT = { num_of_cities = 24 } num_of_owned_provinces_with = { value = 12 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 24 NOT = { num_of_cities = 25 } num_of_owned_provinces_with = { value = 13 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 25 NOT = { num_of_cities = 26 } num_of_owned_provinces_with = { value = 13 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 26 NOT = { num_of_cities = 27 } num_of_owned_provinces_with = { value = 14 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 27 NOT = { num_of_cities = 28 } num_of_owned_provinces_with = { value = 14 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 28 NOT = { num_of_cities = 29 } num_of_owned_provinces_with = { value = 15 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 29 NOT = { num_of_cities = 30 } num_of_owned_provinces_with = { value = 15 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 30 NOT = { num_of_cities = 31 } num_of_owned_provinces_with = { value = 16 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 31 NOT = { num_of_cities = 32 } num_of_owned_provinces_with = { value = 16 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 32 NOT = { num_of_cities = 33 } num_of_owned_provinces_with = { value = 17 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 33 NOT = { num_of_cities = 34 } num_of_owned_provinces_with = { value = 17 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 34 NOT = { num_of_cities = 35 } num_of_owned_provinces_with = { value = 18 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 35 NOT = { num_of_cities = 36 } num_of_owned_provinces_with = { value = 18 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 36 NOT = { num_of_cities = 37 } num_of_owned_provinces_with = { value = 19 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 37 NOT = { num_of_cities = 38 } num_of_owned_provinces_with = { value = 19 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 38 NOT = { num_of_cities = 39 } num_of_owned_provinces_with = { value = 20 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 39 NOT = { num_of_cities = 40 } num_of_owned_provinces_with = { value = 20 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 40 NOT = { num_of_cities = 41 } num_of_owned_provinces_with = { value = 21 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 41 NOT = { num_of_cities = 51 } num_of_owned_provinces_with = { value = 26 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 51 NOT = { num_of_cities = 61 } num_of_owned_provinces_with = { value = 31 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 61 NOT = { num_of_cities = 71 } num_of_owned_provinces_with = { value = 36 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 71 NOT = { num_of_cities = 81 } num_of_owned_provinces_with = { value = 41 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 81 NOT = { num_of_cities = 91 } num_of_owned_provinces_with = { value = 46 dc_rev_crown_people = yes } }
+		AND = { num_of_cities = 91 NOT = { num_of_cities = 101 } num_of_owned_provinces_with = { value = 51 dc_rev_crown_people = yes } }
+	}
+}
+dc_rev_loyal_shore = {
+	is_colonial_nation = yes
+	num_of_cities = 4
+}
 # a name is free for the realm the court would leave behind (ROOT: the crown)
 dc_rev_realm_free = {
 	OR = {
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_en = yes NOT = { exists = USA } }
-		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_sc = yes NOT = { exists = ABA } }
+		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_sc = yes NOT = { exists = ABN } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_fr = yes NOT = { exists = QFM } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_es = yes NOT = { exists = QSM } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_pt = yes NOT = { exists = QPM } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_nl = yes NOT = { exists = QNM } }
-		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_se = yes NOT = { exists = NRF } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_dk = yes NOT = { exists = DAS } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_no = yes NOT = { exists = STV } }
+		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_se = yes NOT = { exists = NRF } }
 		AND = { has_country_flag = dc_rev_court_american_territory dc_conf_fam_ru = yes NOT = { exists = SOY } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_en = yes NOT = { exists = CAN } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_sc = yes NOT = { exists = DOO } }
@@ -219,19 +395,19 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_es = yes NOT = { exists = QSA } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_pt = yes NOT = { exists = QPA } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_nl = yes NOT = { exists = QNA } }
-		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_se = yes NOT = { exists = SVK } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_dk = yes NOT = { exists = DAK } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_no = yes NOT = { exists = CNI } }
+		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_se = yes NOT = { exists = SVK } }
 		AND = { has_country_flag = dc_rev_court_canadian_territory dc_conf_fam_ru = yes NOT = { exists = RUA } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_en = yes NOT = { exists = QER } }
-		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_sc = yes NOT = { exists = GRC } }
+		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_sc = yes NOT = { exists = GEE } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_fr = yes NOT = { exists = QFR } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_es = yes NOT = { exists = GCL } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_pt = yes NOT = { exists = QPR } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_nl = yes NOT = { exists = QNR } }
-		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_se = yes NOT = { exists = SVM } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_dk = yes NOT = { exists = DAC } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_no = yes NOT = { exists = GAC } }
+		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_se = yes NOT = { exists = SVM } }
 		AND = { has_country_flag = dc_rev_court_gran_colombian_territory dc_conf_fam_ru = yes NOT = { exists = RUO } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_en = yes NOT = { exists = QEE } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_sc = yes NOT = { exists = CLE } }
@@ -239,9 +415,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_es = yes NOT = { exists = PBC } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_pt = yes NOT = { exists = QPE } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_nl = yes NOT = { exists = QNE } }
-		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_se = yes NOT = { exists = SVR } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_dk = yes NOT = { exists = DAP } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_no = yes NOT = { exists = NRP } }
+		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_se = yes NOT = { exists = SVR } }
 		AND = { has_country_flag = dc_rev_court_peruvian_territory dc_conf_fam_ru = yes NOT = { exists = RUE } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_en = yes NOT = { exists = QEN } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_sc = yes NOT = { exists = SCT } }
@@ -249,9 +425,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_es = yes NOT = { exists = QSE } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_pt = yes NOT = { exists = QPN } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_nl = yes NOT = { exists = QNN } }
-		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_se = yes NOT = { exists = SVG } }
-		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_dk = yes NOT = { exists = DAG } }
+		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_dk = yes NOT = { exists = DNK } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_no = yes NOT = { exists = NRY } }
+		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_se = yes NOT = { exists = SVG } }
 		AND = { has_country_flag = dc_rev_court_venezuelan_guyana dc_conf_fam_ru = yes NOT = { exists = RUV } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_en = yes NOT = { exists = QEA } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_sc = yes NOT = { exists = LES } }
@@ -259,9 +435,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_es = yes NOT = { exists = QSR } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_pt = yes NOT = { exists = QPZ } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_nl = yes NOT = { exists = QNZ } }
-		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_se = yes NOT = { exists = LIA } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_dk = yes NOT = { exists = LIY } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_no = yes NOT = { exists = VEL } }
+		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_se = yes NOT = { exists = LIA } }
 		AND = { has_country_flag = dc_rev_court_brazilian_guyana dc_conf_fam_ru = yes NOT = { exists = MYG } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_en = yes NOT = { exists = QEZ } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_sc = yes NOT = { exists = SCB } }
@@ -269,9 +445,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_es = yes NOT = { exists = QSZ } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_pt = yes NOT = { exists = BRZ } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_nl = yes NOT = { exists = QNI } }
-		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_se = yes NOT = { exists = SVB } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_dk = yes NOT = { exists = AMD } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_no = yes NOT = { exists = BRN } }
+		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_se = yes NOT = { exists = SVB } }
 		AND = { has_country_flag = dc_rev_court_brazilian_territory dc_conf_fam_ru = yes NOT = { exists = RUB } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_en = yes NOT = { exists = QET } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_sc = yes NOT = { exists = ISH } }
@@ -279,9 +455,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_es = yes NOT = { exists = CAM } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_pt = yes NOT = { exists = QPT } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_nl = yes NOT = { exists = QNT } }
-		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_se = yes NOT = { exists = SEK } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_dk = yes NOT = { exists = DNS } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_no = yes NOT = { exists = NMK } }
+		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_se = yes NOT = { exists = SEK } }
 		AND = { has_country_flag = dc_rev_court_central_american_territory dc_conf_fam_ru = yes NOT = { exists = RUT } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_en = yes NOT = { exists = AUS } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_sc = yes NOT = { exists = SCR } }
@@ -289,9 +465,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_es = yes NOT = { exists = QSU } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_pt = yes NOT = { exists = QPU } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_nl = yes NOT = { exists = QNU } }
-		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_se = yes NOT = { exists = SEU } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_dk = yes NOT = { exists = DAT } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_no = yes NOT = { exists = AIA } }
+		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_se = yes NOT = { exists = SEU } }
 		AND = { has_country_flag = dc_rev_court_australia_territory dc_conf_fam_ru = yes NOT = { exists = RUR } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_en = yes NOT = { exists = WSI } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_sc = yes NOT = { exists = CLD } }
@@ -299,9 +475,9 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_es = yes NOT = { exists = QSI } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_pt = yes NOT = { exists = QPB } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_nl = yes NOT = { exists = QNB } }
-		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_se = yes NOT = { exists = SED } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_dk = yes NOT = { exists = DAD } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_no = yes NOT = { exists = CIB } }
+		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_se = yes NOT = { exists = SED } }
 		AND = { has_country_flag = dc_rev_court_caribbean_territory dc_conf_fam_ru = yes NOT = { exists = RUI } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_en = yes NOT = { exists = QEX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_sc = yes NOT = { exists = SCX } }
@@ -309,11 +485,17 @@ dc_rev_realm_free = {
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_es = yes NOT = { exists = MEX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_pt = yes NOT = { exists = QPX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_nl = yes NOT = { exists = QNX } }
-		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_se = yes NOT = { exists = SVX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_dk = yes NOT = { exists = DAX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_no = yes NOT = { exists = NOX } }
+		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_se = yes NOT = { exists = SVX } }
 		AND = { has_country_flag = dc_rev_court_mexican_territory dc_conf_fam_ru = yes NOT = { exists = RSK } }
 		AND = { has_country_flag = dc_rev_court_plata dc_conf_fam_es = yes NOT = { exists = LAP } }
+		dc_rev_realm_free_celtic = yes
+		dc_rev_realm_free_iberian = yes
+		dc_rev_realm_free_eastern = yes
+		dc_rev_realm_free_german = yes
+		dc_rev_realm_free_italian = yes
+		dc_rev_realm_free_eastasian = yes
 	}
 }
 # every condition of the region's congress is met (ROOT: a free state)

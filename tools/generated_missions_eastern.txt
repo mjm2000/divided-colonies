@@ -1,0 +1,7 @@
+missions/dc_missions_eastern.txt
+common/event_modifiers/dc_missions_eastern.txt
+common/scripted_triggers/dc_pack_eastern_missions.txt
+localisation/dc_missions_eastern_l_english.yml
+localisation/dc_missions_eastern_l_french.yml
+localisation/dc_missions_eastern_l_german.yml
+localisation/dc_missions_eastern_l_spanish.yml

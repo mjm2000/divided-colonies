@@ -1866,7 +1866,7 @@ country_decisions = {
 				primary_culture = schlesian_new
 				primary_culture = polonian
 			}
-			NOT = { exists = NWC }
+			NOT = { exists = NGJ }
 			any_owned_province = { colonial_region = colonial_florida }
 			OR = {
 				ai = no
@@ -1878,7 +1878,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = NWC }
+			NOT = { exists = NGJ }
 			capital_scope = {
 				colonial_region = colonial_florida
 				is_core = ROOT
@@ -1925,7 +1925,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = NWC
+			change_tag = NGJ
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

@@ -6627,7 +6627,7 @@ country_decisions = {
 				primary_culture = crucian
 				primary_culture = nydansk
 			}
-			NOT = { exists = DAG }
+			NOT = { exists = DNK }
 			any_owned_province = { province_group = venezuelan_guyana }
 			OR = {
 				ai = no
@@ -6642,7 +6642,7 @@ country_decisions = {
 			}
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = DAG }
+			NOT = { exists = DNK }
 			capital_scope = {
 				province_group = venezuelan_guyana
 				is_core = ROOT
@@ -6689,7 +6689,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = DAG
+			change_tag = DNK
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

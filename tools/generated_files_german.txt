@@ -1,0 +1,264 @@
+common/countries/Lunenburg.txt
+history/countries/LUE - Lunenburg.txt
+gfx/flags/LUE.tga
+common/countries/NeuBraunschweig.txt
+history/countries/NEU - NeuBraunschweig.txt
+gfx/flags/NEU.tga
+common/countries/NeuHelgoland.txt
+history/countries/NHL - NeuHelgoland.txt
+gfx/flags/NHL.tga
+common/countries/NeuWestfalen.txt
+history/countries/NUW - NeuWestfalen.txt
+gfx/flags/NUW.tga
+common/countries/NeuBerlin.txt
+history/countries/NBL - NeuBerlin.txt
+gfx/flags/NBL.tga
+common/countries/NeuPommern am Eismeer.txt
+history/countries/NPO - NeuPommern am Eismeer.txt
+gfx/flags/NPO.tga
+common/countries/NeuRugen.txt
+history/countries/NRN - NeuRugen.txt
+gfx/flags/NRN.tga
+common/countries/Waldoboro.txt
+history/countries/WAO - Waldoboro.txt
+gfx/flags/WAO.tga
+common/countries/NeuHarz.txt
+history/countries/NEZ - NeuHarz.txt
+gfx/flags/NEZ.tga
+common/countries/Grune Berge.txt
+history/countries/GRU - Grune Berge.txt
+gfx/flags/GRU.tga
+common/countries/NeuEulenburg.txt
+history/countries/NLE - NeuEulenburg.txt
+gfx/flags/NLE.tga
+common/countries/NeuFehmarn.txt
+history/countries/NFE - NeuFehmarn.txt
+gfx/flags/NFE.tga
+common/countries/NeuHessen.txt
+history/countries/NHS - NeuHessen.txt
+gfx/flags/NHS.tga
+common/countries/NeuPfalz.txt
+history/countries/NUZ - NeuPfalz.txt
+gfx/flags/NUZ.tga
+common/countries/NeuLubeck.txt
+history/countries/NUK - NeuLubeck.txt
+gfx/flags/NUK.tga
+common/countries/Deitscherei.txt
+history/countries/DEI - Deitscherei.txt
+gfx/flags/DEI.tga
+common/countries/NeuBremen.txt
+history/countries/NBM - NeuBremen.txt
+gfx/flags/NBM.tga
+common/countries/NeuBaden.txt
+history/countries/NBD - NeuBaden.txt
+gfx/flags/NBD.tga
+common/countries/Germanna.txt
+history/countries/GEM - Germanna.txt
+gfx/flags/GEM.tga
+common/countries/NeuBern.txt
+history/countries/NRT - NeuBern.txt
+gfx/flags/NRT.tga
+common/countries/Purrysburg.txt
+history/countries/PUY - Purrysburg.txt
+gfx/flags/PUY.tga
+common/countries/Ebenezer.txt
+history/countries/EBE - Ebenezer.txt
+gfx/flags/EBE.tga
+common/countries/NeuBrandenburg.txt
+history/countries/NBU - NeuBrandenburg.txt
+gfx/flags/NBU.tga
+common/countries/NeuOffenburg.txt
+history/countries/NFF - NeuOffenburg.txt
+gfx/flags/NFF.tga
+common/countries/Deutsche Kuste.txt
+history/countries/DEU - Deutsche Kuste.txt
+gfx/flags/DEU.tga
+common/countries/NeuBraunfels.txt
+history/countries/NBF - NeuBraunfels.txt
+gfx/flags/NBF.tga
+common/countries/NeuTirol.txt
+history/countries/NTI - NeuTirol.txt
+gfx/flags/NTI.tga
+common/countries/Anaheim.txt
+history/countries/ANA - Anaheim.txt
+gfx/flags/ANA.tga
+common/countries/Aurora.txt
+history/countries/AUO - Aurora.txt
+gfx/flags/AUO.tga
+common/countries/Nordland.txt
+history/countries/NOD - Nordland.txt
+gfx/flags/NOD.tga
+common/countries/NeuOsterreich.txt
+history/countries/NSE - NeuOsterreich.txt
+gfx/flags/NSE.tga
+common/countries/NeuDemmin.txt
+history/countries/NDM - NeuDemmin.txt
+gfx/flags/NDM.tga
+common/countries/NeuSteiermark.txt
+history/countries/NSI - NeuSteiermark.txt
+gfx/flags/NSI.tga
+common/countries/NeuKarnten.txt
+history/countries/NKA - NeuKarnten.txt
+gfx/flags/NKA.tga
+common/countries/NeuFranken.txt
+history/countries/NFR - NeuFranken.txt
+gfx/flags/NFR.tga
+common/countries/Karlshafen.txt
+history/countries/KAH - Karlshafen.txt
+gfx/flags/KAH.tga
+common/countries/NeuThuringen.txt
+history/countries/NTR - NeuThuringen.txt
+gfx/flags/NTR.tga
+common/countries/Villa Carlota.txt
+history/countries/VIA - Villa Carlota.txt
+gfx/flags/VIA.tga
+common/countries/Verapaz.txt
+history/countries/VEA - Verapaz.txt
+gfx/flags/VEA.tga
+common/countries/NeuLindau.txt
+history/countries/NLD - NeuLindau.txt
+gfx/flags/NLD.tga
+common/countries/NeuHolstein.txt
+history/countries/NHT - NeuHolstein.txt
+gfx/flags/NHT.tga
+common/countries/NeuSalzburg.txt
+history/countries/NSL - NeuSalzburg.txt
+gfx/flags/NSL.tga
+common/countries/Karlsstadt.txt
+history/countries/KAD - Karlsstadt.txt
+gfx/flags/KAD.tga
+common/countries/NeuSchaffhausen.txt
+history/countries/NSC - NeuSchaffhausen.txt
+gfx/flags/NSC.tga
+common/countries/NeuMemel.txt
+history/countries/NMM - NeuMemel.txt
+gfx/flags/NMM.tga
+common/countries/NeuGottorf.txt
+history/countries/NGT - NeuGottorf.txt
+gfx/flags/NGT.tga
+common/countries/NeuRugenwalde.txt
+history/countries/NRW - NeuRugenwalde.txt
+gfx/flags/NRW.tga
+common/countries/KleinVenedig.txt
+history/countries/KLI - KleinVenedig.txt
+gfx/flags/KLI.tga
+common/countries/NeuGraubunden.txt
+history/countries/NGB - NeuGraubunden.txt
+gfx/flags/NGB.tga
+common/countries/Pozuzo.txt
+history/countries/POZ - Pozuzo.txt
+gfx/flags/POZ.tga
+common/countries/NeuSachsen.txt
+history/countries/NSH - NeuSachsen.txt
+gfx/flags/NSH.tga
+common/countries/NeuBraunau.txt
+history/countries/NRA - NeuBraunau.txt
+gfx/flags/NRA.tga
+common/countries/NeuHelvetien.txt
+history/countries/NUV - NeuHelvetien.txt
+gfx/flags/NUV.tga
+common/countries/NeuGermania.txt
+history/countries/NGM - NeuGermania.txt
+gfx/flags/NGM.tga
+common/countries/NeuAnhalt.txt
+history/countries/NNL - NeuAnhalt.txt
+gfx/flags/NNL.tga
+common/countries/HanauischIndien.txt
+history/countries/HAC - HanauischIndien.txt
+gfx/flags/HAC.tga
+common/countries/Neuendenwald.txt
+history/countries/NDN - Neuendenwald.txt
+gfx/flags/NDN.tga
+common/countries/NeuHannover.txt
+history/countries/NHN - NeuHannover.txt
+gfx/flags/NHN.tga
+common/countries/NeuWerlte.txt
+history/countries/NWR - NeuWerlte.txt
+gfx/flags/NWR.tga
+common/countries/Leopoldina.txt
+history/countries/LEO - Leopoldina.txt
+gfx/flags/LEO.tga
+common/countries/NeuWurzburg.txt
+history/countries/NWU - NeuWurzburg.txt
+gfx/flags/NWU.tga
+common/countries/NeuBohmerwald.txt
+history/countries/NBO - NeuBohmerwald.txt
+gfx/flags/NBO.tga
+common/countries/Santa Leopoldina.txt
+history/countries/SAO - Santa Leopoldina.txt
+gfx/flags/SAO.tga
+common/countries/NeuKoblenz.txt
+history/countries/NKB - NeuKoblenz.txt
+gfx/flags/NKB.tga
+common/countries/NeuFreiburg.txt
+history/countries/NFI - NeuFreiburg.txt
+gfx/flags/NFI.tga
+common/countries/NeuHamburg.txt
+history/countries/NHM - NeuHamburg.txt
+gfx/flags/NHM.tga
+common/countries/NeuErzgebirge.txt
+history/countries/NRZ - NeuErzgebirge.txt
+gfx/flags/NRZ.tga
+common/countries/NeuFriedrichsburg.txt
+history/countries/NFD - NeuFriedrichsburg.txt
+gfx/flags/NFD.tga
+common/countries/Westgarthtown.txt
+history/countries/WET - Westgarthtown.txt
+gfx/flags/WET.tga
+common/countries/NeuStraburg.txt
+history/countries/NSR - NeuStraburg.txt
+gfx/flags/NSR.tga
+common/countries/Hahndorf.txt
+history/countries/HAH - Hahndorf.txt
+gfx/flags/HAH.tga
+common/countries/NeuDanzig.txt
+history/countries/NDZ - NeuDanzig.txt
+gfx/flags/NDZ.tga
+common/countries/Hermannsburg.txt
+history/countries/HEA - Hermannsburg.txt
+gfx/flags/HEA.tga
+common/countries/NeuUsedom.txt
+history/countries/NSD - NeuUsedom.txt
+gfx/flags/NSD.tga
+common/countries/Sankt Paulidorf.txt
+history/countries/SNK - Sankt Paulidorf.txt
+gfx/flags/SNK.tga
+common/countries/Nova Germania.txt
+history/countries/GRI - Nova Germania.txt
+gfx/flags/GRI.tga
+common/countries/DeutschKanada.txt
+history/countries/DET - DeutschKanada.txt
+gfx/flags/DET.tga
+common/countries/Welserland.txt
+history/countries/WEL - Welserland.txt
+gfx/flags/WEL.tga
+common/countries/DeutschPeru.txt
+history/countries/DEP - DeutschPeru.txt
+gfx/flags/DEP.tga
+common/countries/DeutschGuayana.txt
+history/countries/DEG - DeutschGuayana.txt
+gfx/flags/DEG.tga
+common/countries/KleinGuayana.txt
+history/countries/KLG - KleinGuayana.txt
+gfx/flags/KLG.tga
+common/countries/DeutschBrasilien.txt
+history/countries/DER - DeutschBrasilien.txt
+gfx/flags/DER.tga
+common/countries/DeutschMittelamerika.txt
+history/countries/DEM - DeutschMittelamerika.txt
+gfx/flags/DEM.tga
+common/countries/DeutschAustralien.txt
+history/countries/DEE - DeutschAustralien.txt
+gfx/flags/DEE.tga
+common/countries/DeutschWestindien.txt
+history/countries/DED - DeutschWestindien.txt
+gfx/flags/DED.tga
+common/countries/DeutschMexiko.txt
+history/countries/DEX - DeutschMexiko.txt
+gfx/flags/DEX.tga
+common/country_tags/formable_countries_german.txt
+decisions/00_german_formables.txt
+localisation/formables_german_l_english.yml
+localisation/formables_german_l_french.yml
+localisation/formables_german_l_german.yml
+localisation/formables_german_l_spanish.yml

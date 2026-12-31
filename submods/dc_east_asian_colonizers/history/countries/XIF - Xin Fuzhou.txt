@@ -1,0 +1,5 @@
+government = republic
+technology_group = chinese
+primary_culture = qingqiuan
+religion = confucianism
+capital = 2537

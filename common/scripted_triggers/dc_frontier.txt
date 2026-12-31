@@ -299,6 +299,29 @@ dc_front_free = {
 		AND = { OR = { NOT = { has_global_flag = dc_front_have_ru } ROOT = { dc_front_is_ru = yes } } dc_front_home_ru = yes }
 	}
 }
+# land of others that is open to ROOT and lies beside its own
+dc_front_facing = {
+	province_group = dc_front_land
+	is_empty = no
+	NOT = { owned_by = ROOT }
+	owner = { ai = yes dc_front_indigenous = yes }
+	any_neighbor_province = { owned_by = ROOT }
+	OR = {
+		dc_front_home_wide = yes
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_en } ROOT = { dc_front_is_en = yes } } dc_front_home_en = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_es } ROOT = { dc_front_is_es = yes } } dc_front_home_es = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_pt } ROOT = { dc_front_is_pt = yes } } dc_front_home_pt = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_fr } ROOT = { dc_front_is_fr = yes } } dc_front_home_fr = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_nl } ROOT = { dc_front_is_nl = yes } } dc_front_home_nl = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_no } ROOT = { dc_front_is_no = yes } } dc_front_home_no = yes }
+		AND = { OR = { NOT = { has_global_flag = dc_front_have_ru } ROOT = { dc_front_is_ru = yes } } dc_front_home_ru = yes }
+	}
+}
+dc_front_wanted = {
+	dc_front_facing = yes
+	NOT = { is_core = ROOT }
+	NOT = { is_claim = ROOT }
+}
 dc_front_native_tech = {
 	OR = {
 		technology_group = north_american
@@ -316,6 +339,12 @@ dc_front_native = {
 	is_former_colonial_nation = no
 	capital_scope = { province_group = dc_front_land }
 	NOT = { any_owned_province = { dc_front_home_wide = yes } }
+}
+# a nation of the land itself, whatever it holds
+dc_front_indigenous = {
+	dc_front_native_tech = yes
+	is_colonial_nation = no
+	is_former_colonial_nation = no
 }
 # a nation that may get land back: alive, or dead but with a history of its own
 dc_front_heir = {

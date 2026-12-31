@@ -1,7 +1,7 @@
 # put "dc_rev_settled = yes" first in the potential of every hand-written decision that changes the tag, and
 # "swap_non_generic_missions = yes" after the change, so that the new nation gets its own missions (safe to run again)
 import glob,os,re,sys
-G=os.path.expanduser("~/.local/share/Paradox Interactive/Europa Universalis IV/mod/divided_colonies/decisions/*.txt")
+G=os.path.join(os.environ.get("DC_MOD") or os.path.expanduser("~/.local/share/Paradox Interactive/Europa Universalis IV/mod/divided_colonies"),"decisions/*.txt")
 def end(t,i):
     d=0
     while True:

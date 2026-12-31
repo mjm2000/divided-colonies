@@ -7,18 +7,18 @@ dc_m_politics_british = {
 	potential = {
 		NOT = { map_setup = map_setup_random }
 		OR = {
-			tag = ABA
+			tag = ABN
 			tag = ALD
 			tag = ASN
 			tag = BAE
 			tag = CAI
-			tag = CAP
-			tag = CAU
 			tag = CIC
 			tag = CLD
 			tag = CLE
 			tag = COD
 			tag = COS
+			tag = CPE
+			tag = CRG
 			tag = DAA
 			tag = DDI
 			tag = DES
@@ -111,10 +111,10 @@ dc_m_politics_british = {
 			tag = EWU
 			tag = EYU
 			tag = GAO
+			tag = GEE
 			tag = GIP
 			tag = GLA
 			tag = GLN
-			tag = GRC
 			tag = HAL
 			tag = ISH
 			tag = JAC
@@ -176,7 +176,7 @@ dc_m_politics_british = {
 			tag = WWI
 			AND = {
 				OR = {
-					OR = { dc_conf_fam_en = yes dc_conf_fam_ie = yes dc_conf_fam_wl = yes }
+					OR = { dc_conf_fam_en = yes AND = { dc_conf_fam_ie = yes NOT = { dc_is_celtic = yes } } AND = { dc_conf_fam_wl = yes NOT = { dc_is_celtic = yes } } }
 					dc_conf_fam_sc = yes
 				}
 				OR = {
@@ -202,6 +202,12 @@ dc_m_politics_british = {
 					tag = VRM
 				}
 			}
+			dc_mc_politics_british_celtic = yes
+			dc_mc_politics_british_iberian = yes
+			dc_mc_politics_british_eastern = yes
+			dc_mc_politics_british_german = yes
+			dc_mc_politics_british_italian = yes
+			dc_mc_politics_british_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -290,6 +296,7 @@ dc_m_politics_iberian = {
 	potential = {
 		NOT = { map_setup = map_setup_random }
 		OR = {
+			tag = ORE
 			tag = PAA
 			tag = PAC
 			tag = PBA
@@ -430,7 +437,6 @@ dc_m_politics_iberian = {
 			tag = SNX
 			tag = SNY
 			tag = SNZ
-			tag = SOE
 			tag = SOH
 			tag = SPE
 			tag = SPG
@@ -459,7 +465,7 @@ dc_m_politics_iberian = {
 			tag = SYU
 			AND = {
 				OR = {
-					OR = { dc_conf_fam_es = yes dc_conf_fam_ct = yes dc_conf_fam_bq = yes dc_conf_fam_it = yes }
+					OR = { dc_conf_fam_es = yes AND = { dc_conf_fam_ct = yes NOT = { dc_is_iberian = yes } } AND = { dc_conf_fam_bq = yes NOT = { dc_is_iberian = yes } } AND = { dc_conf_fam_it = yes NOT = { dc_is_italian = yes } } }
 					dc_conf_fam_pt = yes
 				}
 				OR = {
@@ -485,6 +491,12 @@ dc_m_politics_iberian = {
 					tag = VRM
 				}
 			}
+			dc_mc_politics_iberian_celtic = yes
+			dc_mc_politics_iberian_iberian = yes
+			dc_mc_politics_iberian_eastern = yes
+			dc_mc_politics_iberian_german = yes
+			dc_mc_politics_iberian_italian = yes
+			dc_mc_politics_iberian_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -589,9 +601,9 @@ dc_m_politics_autocratic = {
 			tag = AYM
 			tag = AYS
 			tag = AYV
+			tag = BEA
 			tag = BEE
 			tag = BEG
-			tag = BEL
 			tag = BJR
 			tag = BOQ
 			tag = BOT
@@ -604,7 +616,6 @@ dc_m_politics_autocratic = {
 			tag = DAC
 			tag = DAD
 			tag = DAE
-			tag = DAG
 			tag = DAK
 			tag = DAP
 			tag = DAS
@@ -614,6 +625,7 @@ dc_m_politics_autocratic = {
 			tag = DEH
 			tag = DEL
 			tag = DEN
+			tag = DNK
 			tag = DNS
 			tag = DRN
 			tag = DRO
@@ -626,12 +638,12 @@ dc_m_politics_autocratic = {
 			tag = GAR
 			tag = GEG
 			tag = GOA
+			tag = GOP
 			tag = GOY
 			tag = GRB
 			tag = GRD
 			tag = GRF
 			tag = GRL
-			tag = GRP
 			tag = GRR
 			tag = GRT
 			tag = GUN
@@ -833,7 +845,6 @@ dc_m_politics_autocratic = {
 			tag = NUU
 			tag = NUX
 			tag = NUY
-			tag = NVC
 			tag = NVD
 			tag = NVE
 			tag = NVF
@@ -968,6 +979,7 @@ dc_m_politics_autocratic = {
 			tag = VES
 			tag = VET
 			tag = VID
+			tag = VIR
 			tag = VOR
 			tag = VYA
 			tag = VYK
@@ -994,11 +1006,11 @@ dc_m_politics_autocratic = {
 			tag = ZEY
 			AND = {
 				OR = {
-					OR = { dc_conf_fam_nl = yes dc_conf_fam_de = yes dc_conf_fam_cz = yes dc_conf_fam_hu = yes dc_conf_fam_ro = yes dc_conf_fam_yu = yes dc_conf_fam_gr = yes }
-					OR = { dc_conf_fam_se = yes dc_conf_fam_fi = yes dc_conf_fam_cu = yes dc_conf_fam_lt = yes dc_conf_fam_pl = yes }
+					OR = { dc_conf_fam_nl = yes AND = { dc_conf_fam_de = yes NOT = { dc_is_german = yes } } AND = { dc_conf_fam_cz = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_hu = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_ro = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_yu = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_gr = yes NOT = { dc_is_eastern = yes } } }
 					dc_conf_fam_dk = yes
 					dc_conf_fam_no = yes
-					OR = { dc_conf_fam_ru = yes dc_conf_fam_ua = yes }
+					OR = { dc_conf_fam_se = yes AND = { dc_conf_fam_fi = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_cu = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_lt = yes NOT = { dc_is_eastern = yes } } AND = { dc_conf_fam_pl = yes NOT = { dc_is_eastern = yes } } }
+					OR = { dc_conf_fam_ru = yes AND = { dc_conf_fam_ua = yes NOT = { dc_is_eastern = yes } } }
 				}
 				OR = {
 					tag = AUS
@@ -1023,6 +1035,12 @@ dc_m_politics_autocratic = {
 					tag = VRM
 				}
 			}
+			dc_mc_politics_autocratic_celtic = yes
+			dc_mc_politics_autocratic_iberian = yes
+			dc_mc_politics_autocratic_eastern = yes
+			dc_mc_politics_autocratic_german = yes
+			dc_mc_politics_autocratic_italian = yes
+			dc_mc_politics_autocratic_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1220,6 +1238,12 @@ dc_m_politics_french = {
 					tag = VRM
 				}
 			}
+			dc_mc_politics_french_celtic = yes
+			dc_mc_politics_french_iberian = yes
+			dc_mc_politics_french_eastern = yes
+			dc_mc_politics_french_german = yes
+			dc_mc_politics_french_italian = yes
+			dc_mc_politics_french_eastasian = yes
 		}
 	}
 	has_country_shield = yes
@@ -1295,6 +1319,94 @@ dc_m_politics_french = {
 		}
 		effect = {
 			add_country_modifier = { name = dc_m_politics_french_5_mod duration = -1 }
+		}
+	}
+}
+
+dc_m_politics_other = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential = {
+		NOT = { map_setup = map_setup_random }
+		OR = {
+			dc_mc_politics_other_celtic = yes
+			dc_mc_politics_other_iberian = yes
+			dc_mc_politics_other_eastern = yes
+			dc_mc_politics_other_german = yes
+			dc_mc_politics_other_italian = yes
+			dc_mc_politics_other_eastasian = yes
+		}
+	}
+	has_country_shield = yes
+
+	dc_m_politics_other_1 = {
+		icon = mission_norwegian_independence
+		required_missions = {  }
+		position = 1
+		trigger = {
+			is_subject = no
+		}
+		effect = {
+			add_prestige = 15
+			add_country_modifier = { name = colonial_enthusiasm duration = 7300 }
+		}
+	}
+	dc_m_politics_other_2 = {
+		icon = mission_new_army
+		required_missions = { dc_m_politics_other_1 }
+		position = 2
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = dc_m_cmd_tt
+				OR = { dc_army_alive = yes AND = { num_of_generals = 2 army_tradition = 20 } }
+			}
+		}
+		effect = {
+			add_army_tradition = 15
+			add_mil_power = 75
+		}
+	}
+	dc_m_politics_other_3 = {
+		icon = mission_the_sudebnik
+		required_missions = { dc_m_politics_other_2 }
+		position = 3
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = dc_m_union_tt
+				is_subject = no
+				stability = 1
+				OR = { has_country_flag = dc_nat_union has_country_flag = dc_nat_single adm_tech = 16 }
+			}
+		}
+		effect = {
+			add_adm_power = 150
+			add_legitimacy_equivalent = { amount = 10 republican_tradition = 5 }
+		}
+	}
+	dc_m_politics_other_4 = {
+		icon = mission_reliable_allies
+		required_missions = { dc_m_politics_other_3 }
+		position = 4
+		trigger = {
+			num_of_allies = 2
+			dip_tech = 14
+		}
+		effect = {
+			add_dip_power = 150
+			add_prestige = 10
+		}
+	}
+	dc_m_politics_other_5 = {
+		icon = mission_monarch_in_throne_room
+		required_missions = { dc_m_politics_other_4 }
+		position = 5
+		trigger = {
+			legitimacy_equivalent = 75
+			stability = 2
+		}
+		effect = {
+			add_country_modifier = { name = dc_m_politics_other_5_mod duration = -1 }
 		}
 	}
 }

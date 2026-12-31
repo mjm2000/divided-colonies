@@ -281,8 +281,8 @@ common/countries/Lodainn Nuadh.txt
 history/countries/LOD - Lodainn Nuadh.txt
 gfx/flags/LOD.tga
 common/countries/Cape Fear.txt
-history/countries/CAP - Cape Fear.txt
-gfx/flags/CAP.tga
+history/countries/CPE - Cape Fear.txt
+gfx/flags/CPE.tga
 common/countries/Stuarts Town.txt
 history/countries/STR - Stuarts Town.txt
 gfx/flags/STR.tga
@@ -368,8 +368,8 @@ common/countries/Topo.txt
 history/countries/TOP - Topo.txt
 gfx/flags/TOP.tga
 common/countries/Carn Eige Ur.txt
-history/countries/CAU - Carn Eige Ur.txt
-gfx/flags/CAU.tga
+history/countries/CRG - Carn Eige Ur.txt
+gfx/flags/CRG.tga
 common/countries/Caledonia Australis.txt
 history/countries/CAI - Caledonia Australis.txt
 gfx/flags/CAI.tga
@@ -758,8 +758,8 @@ common/countries/Las Californias.txt
 history/countries/SCL - Las Californias.txt
 gfx/flags/SCL.tga
 common/countries/Nutca.txt
-history/countries/SOE - Nutca.txt
-gfx/flags/SOE.tga
+history/countries/ORE - Nutca.txt
+gfx/flags/ORE.tga
 common/countries/Valdes.txt
 history/countries/SAA - Valdes.txt
 gfx/flags/SAA.tga
@@ -1328,8 +1328,8 @@ common/countries/NieuwZuidWales.txt
 history/countries/NNS - NieuwZuidWales.txt
 gfx/flags/NNS.tga
 common/countries/Victorie.txt
-history/countries/NVC - Victorie.txt
-gfx/flags/NVC.tga
+history/countries/VIR - Victorie.txt
+gfx/flags/VIR.tga
 common/countries/Carpentaria.txt
 history/countries/NQU - Carpentaria.txt
 gfx/flags/NQU.tga
@@ -1517,8 +1517,8 @@ common/countries/Nya Guyana.txt
 history/countries/NYY - Nya Guyana.txt
 gfx/flags/NYY.tga
 common/countries/Nya Vanern.txt
-history/countries/GRP - Nya Vanern.txt
-gfx/flags/GRP.tga
+history/countries/GOP - Nya Vanern.txt
+gfx/flags/GOP.tga
 common/countries/Nya Gavle.txt
 history/countries/NVL - Nya Gavle.txt
 gfx/flags/NVL.tga
@@ -1883,8 +1883,8 @@ common/countries/Vestlige Provinser.txt
 history/countries/VET - Vestlige Provinser.txt
 gfx/flags/VET.tga
 common/countries/Bella Coola.txt
-history/countries/BEL - Bella Coola.txt
-gfx/flags/BEL.tga
+history/countries/BEA - Bella Coola.txt
+gfx/flags/BEA.tga
 common/countries/Bjrnfjella.txt
 history/countries/BJR - Bjrnfjella.txt
 gfx/flags/BJR.tga
@@ -2390,14 +2390,14 @@ common/countries/Mexicaanse Republiek.txt
 history/countries/QNX - Mexicaanse Republiek.txt
 gfx/flags/QNX.tga
 common/countries/Alba Nuadh.txt
-history/countries/ABA - Alba Nuadh.txt
-gfx/flags/ABA.tga
+history/countries/ABN - Alba Nuadh.txt
+gfx/flags/ABN.tga
 common/countries/Dominion of New Scotland.txt
 history/countries/DOO - Dominion of New Scotland.txt
 gfx/flags/DOO.tga
 common/countries/Greater Caledonia.txt
-history/countries/GRC - Greater Caledonia.txt
-gfx/flags/GRC.tga
+history/countries/GEE - Greater Caledonia.txt
+gfx/flags/GEE.tga
 common/countries/Caledonian Andes.txt
 history/countries/CLE - Caledonian Andes.txt
 gfx/flags/CLE.tga
@@ -2468,8 +2468,8 @@ common/countries/Dansk Peru.txt
 history/countries/DAP - Dansk Peru.txt
 gfx/flags/DAP.tga
 common/countries/Dansk Guyana.txt
-history/countries/DAG - Dansk Guyana.txt
-gfx/flags/DAG.tga
+history/countries/DNK - Dansk Guyana.txt
+gfx/flags/DNK.tga
 common/countries/Lille Guyana.txt
 history/countries/LIY - Lille Guyana.txt
 gfx/flags/LIY.tga

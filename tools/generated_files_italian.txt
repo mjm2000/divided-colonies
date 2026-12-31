@@ -1,0 +1,264 @@
+common/countries/Nuova Dalmazia.txt
+history/countries/DAZ - Nuova Dalmazia.txt
+gfx/flags/DAZ.tga
+common/countries/Nuova Carnia.txt
+history/countries/VAC - Nuova Carnia.txt
+gfx/flags/VAC.tga
+common/countries/Terra Nova di Caboto.txt
+history/countries/TEV - Terra Nova di Caboto.txt
+gfx/flags/TEV.tga
+common/countries/Nuova Brazza.txt
+history/countries/VAB - Nuova Brazza.txt
+gfx/flags/VAB.tga
+common/countries/Nuova Lombardia.txt
+history/countries/OMB - Nuova Lombardia.txt
+gfx/flags/OMB.tga
+common/countries/Nuova Gorizia.txt
+history/countries/AGO - Nuova Gorizia.txt
+gfx/flags/AGO.tga
+common/countries/Frislanda.txt
+history/countries/FRL - Frislanda.txt
+gfx/flags/FRL.tga
+common/countries/Norumbega di Verrazzano.txt
+history/countries/NOZ - Norumbega di Verrazzano.txt
+gfx/flags/NOZ.tga
+common/countries/Nuova Aosta.txt
+history/countries/OVO - Nuova Aosta.txt
+gfx/flags/OVO.tga
+common/countries/Monti Verdi.txt
+history/countries/MOV - Monti Verdi.txt
+gfx/flags/MOV.tga
+common/countries/Nuova Genova.txt
+history/countries/VAE - Nuova Genova.txt
+gfx/flags/VAE.tga
+common/countries/Isola Luisa.txt
+history/countries/ISO - Isola Luisa.txt
+gfx/flags/ISO.tga
+common/countries/Nuova Brescia.txt
+history/countries/ABS - Nuova Brescia.txt
+gfx/flags/ABS.tga
+common/countries/Santa Margherita.txt
+history/countries/SNH - Santa Margherita.txt
+gfx/flags/SNH.tga
+common/countries/Nuova Istria.txt
+history/countries/VAR - Nuova Istria.txt
+gfx/flags/VAR.tga
+common/countries/Nuova Padova.txt
+history/countries/VAP - Nuova Padova.txt
+gfx/flags/VAP.tga
+common/countries/Nuova Ravenna.txt
+history/countries/ARV - Nuova Ravenna.txt
+gfx/flags/ARV.tga
+common/countries/Terra di Maria.txt
+history/countries/TEI - Terra di Maria.txt
+gfx/flags/TEI.tga
+common/countries/Arcadia Nuova.txt
+history/countries/ACI - Arcadia Nuova.txt
+gfx/flags/ACI.tga
+common/countries/Selva dei Lauri.txt
+history/countries/SLD - Selva dei Lauri.txt
+gfx/flags/SLD.tga
+common/countries/Nuova Rimini.txt
+history/countries/VAN - Nuova Rimini.txt
+gfx/flags/VAN.tga
+common/countries/Nuova Lazio.txt
+history/countries/OVL - Nuova Lazio.txt
+gfx/flags/OVL.tga
+common/countries/Nuova Sicilia.txt
+history/countries/ASC - Nuova Sicilia.txt
+gfx/flags/ASC.tga
+common/countries/Terra di Vigo.txt
+history/countries/TEG - Terra di Vigo.txt
+gfx/flags/TEG.tga
+common/countries/Terra di Tonti.txt
+history/countries/TRR - Terra di Tonti.txt
+gfx/flags/TRR.tga
+common/countries/Nuova Puglia.txt
+history/countries/VPU - Nuova Puglia.txt
+gfx/flags/VPU.tga
+common/countries/Nuova Cibola.txt
+history/countries/VAO - Nuova Cibola.txt
+gfx/flags/VAO.tga
+common/countries/Nuova Asti.txt
+history/countries/UOV - Nuova Asti.txt
+gfx/flags/UOV.tga
+common/countries/Nuova Trieste.txt
+history/countries/ATR - Nuova Trieste.txt
+gfx/flags/ATR.tga
+common/countries/Terra di Malaspina.txt
+history/countries/TEM - Terra di Malaspina.txt
+gfx/flags/TEM.tga
+common/countries/Nuova Italia.txt
+history/countries/VII - Nuova Italia.txt
+gfx/flags/VII.tga
+common/countries/Nuova Galilea.txt
+history/countries/AGA - Nuova Galilea.txt
+gfx/flags/AGA.tga
+common/countries/Terra di Chino.txt
+history/countries/TEC - Terra di Chino.txt
+gfx/flags/TEC.tga
+common/countries/Nuova Palmira.txt
+history/countries/APM - Nuova Palmira.txt
+gfx/flags/APM.tga
+common/countries/Nuova Parma.txt
+history/countries/OVP - Nuova Parma.txt
+gfx/flags/OVP.tga
+common/countries/Nuova Ancona.txt
+history/countries/VNC - Nuova Ancona.txt
+gfx/flags/VNC.tga
+common/countries/Nuova Basilicata.txt
+history/countries/SII - Nuova Basilicata.txt
+gfx/flags/SII.tga
+common/countries/Nuova Malta.txt
+history/countries/OVM - Nuova Malta.txt
+gfx/flags/OVM.tga
+common/countries/Nuova Umbria.txt
+history/countries/VUM - Nuova Umbria.txt
+gfx/flags/VUM.tga
+common/countries/Nuova Perugia.txt
+history/countries/APG - Nuova Perugia.txt
+gfx/flags/APG.tga
+common/countries/Nuova Marano.txt
+history/countries/VMA - Nuova Marano.txt
+gfx/flags/VMA.tga
+common/countries/San Salvatore.txt
+history/countries/SSL - San Salvatore.txt
+gfx/flags/SSL.tga
+common/countries/Nuova Modena.txt
+history/countries/VMO - Nuova Modena.txt
+gfx/flags/VMO.tga
+common/countries/San Vito.txt
+history/countries/SVT - San Vito.txt
+gfx/flags/SVT.tga
+common/countries/Indie Occidentali.txt
+history/countries/INI - Indie Occidentali.txt
+gfx/flags/INI.tga
+common/countries/Nuova Isabella.txt
+history/countries/ISA - Nuova Isabella.txt
+gfx/flags/ISA.tga
+common/countries/Terra di Codazzi.txt
+history/countries/TEZ - Terra di Codazzi.txt
+gfx/flags/TEZ.tga
+common/countries/Piccola Venezia.txt
+history/countries/PIO - Piccola Venezia.txt
+gfx/flags/PIO.tga
+common/countries/Nuova Aosta del Sud.txt
+history/countries/TAE - Nuova Aosta del Sud.txt
+gfx/flags/TAE.tga
+common/countries/Nuova Cisalpina.txt
+history/countries/ISP - Nuova Cisalpina.txt
+gfx/flags/ISP.tga
+common/countries/Nuova Carrara.txt
+history/countries/ACR - Nuova Carrara.txt
+gfx/flags/ACR.tga
+common/countries/Capitan Pastene.txt
+history/countries/CPI - Capitan Pastene.txt
+gfx/flags/CPI.tga
+common/countries/Nuova Savona.txt
+history/countries/VAV - Nuova Savona.txt
+gfx/flags/VAV.tga
+common/countries/Nuovo Molise.txt
+history/countries/VOM - Nuovo Molise.txt
+gfx/flags/VOM.tga
+common/countries/Repubblica di Garibaldi.txt
+history/countries/REU - Repubblica di Garibaldi.txt
+gfx/flags/REU.tga
+common/countries/Nuova Toscana.txt
+history/countries/ATS - Nuova Toscana.txt
+gfx/flags/ATS.tga
+common/countries/Amazzonia Toscana.txt
+history/countries/AMT - Amazzonia Toscana.txt
+gfx/flags/AMT.tga
+common/countries/Nuova Taranto.txt
+history/countries/ATN - Nuova Taranto.txt
+gfx/flags/ATN.tga
+common/countries/Nuova Otranto.txt
+history/countries/AOR - Nuova Otranto.txt
+gfx/flags/AOR.tga
+common/countries/Baia di Ognissanti.txt
+history/countries/BII - Baia di Ognissanti.txt
+gfx/flags/BII.tga
+common/countries/Amazzonia.txt
+history/countries/AAZ - Amazzonia.txt
+gfx/flags/AAZ.tga
+common/countries/Nuova Maremma.txt
+history/countries/AMM - Nuova Maremma.txt
+gfx/flags/AMM.tga
+common/countries/Nuova Trento.txt
+history/countries/VTR - Nuova Trento.txt
+gfx/flags/VTR.tga
+common/countries/Nuova Milano.txt
+history/countries/VMI - Nuova Milano.txt
+gfx/flags/VMI.tga
+common/countries/Nuova Napoli.txt
+history/countries/VNA - Nuova Napoli.txt
+gfx/flags/VNA.tga
+common/countries/Nuovo Veneto.txt
+history/countries/VOV - Nuovo Veneto.txt
+gfx/flags/VOV.tga
+common/countries/Nuova Iglesias.txt
+history/countries/IGL - Nuova Iglesias.txt
+gfx/flags/IGL.tga
+common/countries/Nuova Italia Australe.txt
+history/countries/AUA - Nuova Italia Australe.txt
+gfx/flags/AUA.tga
+common/countries/Nuova Siena.txt
+history/countries/OVS - Nuova Siena.txt
+gfx/flags/OVS.tga
+common/countries/Terra dei Razza.txt
+history/countries/TRD - Terra dei Razza.txt
+gfx/flags/TRD.tga
+common/countries/Nuova Calabria.txt
+history/countries/CLR - Nuova Calabria.txt
+gfx/flags/CLR.tga
+common/countries/Nuova Cagliari.txt
+history/countries/CAG - Nuova Cagliari.txt
+gfx/flags/CAG.tga
+common/countries/Nuova Pantelleria.txt
+history/countries/TLL - Nuova Pantelleria.txt
+gfx/flags/TLL.tga
+common/countries/Nuova Sardegna.txt
+history/countries/SRD - Nuova Sardegna.txt
+gfx/flags/SRD.tga
+common/countries/Nuova Pisa.txt
+history/countries/UOA - Nuova Pisa.txt
+gfx/flags/UOA.tga
+common/countries/Stati Uniti della Nuova Italia.txt
+history/countries/STN - Stati Uniti della Nuova Italia.txt
+gfx/flags/STN.tga
+common/countries/Canada Italiano.txt
+history/countries/CNT - Canada Italiano.txt
+gfx/flags/CNT.tga
+common/countries/Gran Colombia Italiana.txt
+history/countries/GAB - Gran Colombia Italiana.txt
+gfx/flags/GAB.tga
+common/countries/Peru Italiano.txt
+history/countries/PRT - Peru Italiano.txt
+gfx/flags/PRT.tga
+common/countries/Guiana Toscana.txt
+history/countries/GUO - Guiana Toscana.txt
+gfx/flags/GUO.tga
+common/countries/Piccola Guiana.txt
+history/countries/PIL - Piccola Guiana.txt
+gfx/flags/PIL.tga
+common/countries/Brasile Italiano.txt
+history/countries/BRO - Brasile Italiano.txt
+gfx/flags/BRO.tga
+common/countries/America Centrale Italiana.txt
+history/countries/AEC - America Centrale Italiana.txt
+gfx/flags/AEC.tga
+common/countries/Terre Australi.txt
+history/countries/TRL - Terre Australi.txt
+gfx/flags/TRL.tga
+common/countries/Antille Italiane.txt
+history/countries/AIE - Antille Italiane.txt
+gfx/flags/AIE.tga
+common/countries/Terra del Sole.txt
+history/countries/TRO - Terra del Sole.txt
+gfx/flags/TRO.tga
+common/country_tags/formable_countries_italian.txt
+decisions/00_italian_formables.txt
+localisation/formables_italian_l_english.yml
+localisation/formables_italian_l_french.yml
+localisation/formables_italian_l_german.yml
+localisation/formables_italian_l_spanish.yml

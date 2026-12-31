@@ -117,6 +117,15 @@ THRONE = six(
     "The water could not stop them this time. The enemy is upon the capital, and the ships are loading. We are a nation of the sea, say the captains. Where our ships are, there is our country.",
     "The enemy is upon the capital. Our ships are still ours, and so are our colonies. The court could leave tonight.")
 
+# 47: a revolution at home
+MIDNIGHT = six(
+    "The crowd has broken the palace railings, and the guards would not fire. A frigate waits in the river with her lamps out. By dawn the king could be past the last fort, bound for colonies where they still drink his health.",
+    "There are barricades in the capital, and a junta that signs its decrees without the royal seal. The Indies have sent word: they are loyal to the king, whatever they think of his ministers. The treasure fleet could carry a different cargo this year.",
+    "The regiments have joined the people in the square. The old plan is taken out of its drawer once more: the court, the library and the treasury across the ocean. This time it is not an invader the palace would be left to.",
+    "The assembly has declared itself the nation, and the king is a prisoner in all but name. A plain carriage stands at the side gate. Not to the frontier, where everyone would look for it, but to the coast. There is another country across the ocean where the lilies still fly.",
+    "The patriots hold the town halls, and the militia wears their ribbons. The captains of the fleet are loyal, for tonight at least. Where our ships are, there is our country.",
+    "The capital belongs to the revolution. The harbour does not, yet. Our colonies are far from all this, and a ship is ready to leave.")
+
 # 41: ten years on
 RETURN = six(
     "The storm in Europe has passed, and the old capital wants its king. But his ministers have grown used to wide rivers and low taxes, and the colonists have grown used to being the centre of an empire.",
@@ -202,6 +211,7 @@ HOMES = {
     "pt": ("Portugal", "Portuguese"), "nl": ("the Netherlands", "Dutch"), "de": ("Germany", "German"), "se": ("Sweden", "Swedish"),
     "dk": ("Denmark", "Danish"), "no": ("Norway", "Norwegian"), "fi": ("Finland", "Finnish"), "it": ("Italy", "Italian"),
     "pl": ("Poland", "Polish"), "ru": ("Russia", "Russian"), "cu": ("Courland", "Curonian"),
+    "zh": ("China", "Chinese"), "ja": ("Japan", "Japanese"), "ko": ("Korea", "Korean"),
 }
 LANDS = {
     "american_territory": "America", "canadian_territory": "Canada", "gran_colombian_territory": "New Granada",

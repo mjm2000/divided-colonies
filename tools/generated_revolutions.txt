@@ -1,4 +1,5 @@
 common/scripted_triggers/dc_revolution.txt
+common/scripted_triggers/000_dc_revolution.txt
 common/scripted_effects/dc_revolution.txt
 events/dc_revolution.txt
 decisions/dc_revolution.txt
@@ -8,3 +9,15 @@ localisation/dc_revolution_l_english.yml
 localisation/dc_revolution_l_french.yml
 localisation/dc_revolution_l_german.yml
 localisation/dc_revolution_l_spanish.yml
+common/scripted_effects/dc_pack_celtic_rev.txt
+common/scripted_triggers/dc_pack_celtic_rev.txt
+common/scripted_effects/dc_pack_iberian_rev.txt
+common/scripted_triggers/dc_pack_iberian_rev.txt
+common/scripted_effects/dc_pack_eastern_rev.txt
+common/scripted_triggers/dc_pack_eastern_rev.txt
+common/scripted_effects/dc_pack_german_rev.txt
+common/scripted_triggers/dc_pack_german_rev.txt
+common/scripted_effects/dc_pack_italian_rev.txt
+common/scripted_triggers/dc_pack_italian_rev.txt
+common/scripted_effects/dc_pack_eastasian_rev.txt
+common/scripted_triggers/dc_pack_eastasian_rev.txt

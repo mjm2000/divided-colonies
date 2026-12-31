@@ -1,4 +1,5 @@
 common/scripted_triggers/dc_revolution.txt
+common/scripted_triggers/000_dc_revolution.txt
 common/scripted_effects/dc_revolution.txt
 events/dc_revolution.txt
 decisions/dc_revolution.txt

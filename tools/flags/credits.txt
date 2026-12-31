@@ -155,3 +155,7 @@ sc_new_zealand: Flag of Otago.svg | Public domain | Eve at Dutch Wikipedia | htt
 de_la_plata: Bandera de Nueva Helvecia.svg | CC BY-SA 3.0 | Angueto | https://commons.wikimedia.org/wiki/File:Bandera_de_Nueva_Helvecia.svg
 fr_plantagenia: PLA_monarchy.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy
 pt_lusitania: LST.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy
+zh_american_territory: DNG.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy, blue field widened
+zh_australia_territory: GAN.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy
+zh_western_australia: ZSA.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy
+ja_alaska: KKN.tga | from the Victoria 2 mod Divergences of Darkness Fan Fork | its authors | local copy

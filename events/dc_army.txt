@@ -190,6 +190,18 @@ country_event = {
 					set_country_flag = dc_army_set_ua
 				}
 				if = {
+					limit = { event_target:dc_army_from = { has_country_flag = dc_army_set_zh } }
+					set_country_flag = dc_army_set_zh
+				}
+				if = {
+					limit = { event_target:dc_army_from = { has_country_flag = dc_army_set_ja } }
+					set_country_flag = dc_army_set_ja
+				}
+				if = {
+					limit = { event_target:dc_army_from = { has_country_flag = dc_army_set_ko } }
+					set_country_flag = dc_army_set_ko
+				}
+				if = {
 					limit = { event_target:dc_army_from = { has_country_flag = dc_army_is_a } }
 					set_country_flag = dc_army_is_a
 				}

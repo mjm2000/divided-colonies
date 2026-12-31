@@ -4551,7 +4551,7 @@ country_decisions = {
 				primary_culture = swedish
 				primary_culture = nysvensk
 			}
-			NOT = { exists = GRP }
+			NOT = { exists = GOP }
 			any_owned_province = { colonial_region = colonial_graopara }
 			OR = {
 				ai = no
@@ -4563,7 +4563,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = GRP }
+			NOT = { exists = GOP }
 			capital_scope = {
 				colonial_region = colonial_graopara
 				is_core = ROOT
@@ -4610,7 +4610,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = GRP
+			change_tag = GOP
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {

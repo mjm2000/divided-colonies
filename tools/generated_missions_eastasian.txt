@@ -1,0 +1,7 @@
+missions/dc_missions_eastasian.txt
+common/event_modifiers/dc_missions_eastasian.txt
+common/scripted_triggers/dc_pack_eastasian_missions.txt
+localisation/dc_missions_eastasian_l_english.yml
+localisation/dc_missions_eastasian_l_french.yml
+localisation/dc_missions_eastasian_l_german.yml
+localisation/dc_missions_eastasian_l_spanish.yml

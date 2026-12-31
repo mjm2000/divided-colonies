@@ -1,0 +1,490 @@
+common/countries/Nova Sardenya.txt
+history/countries/SAD - Nova Sardenya.txt
+gfx/flags/SAD.tga
+common/countries/Nova Emporda.txt
+history/countries/AEM - Nova Emporda.txt
+gfx/flags/AEM.tga
+common/countries/Nova Terra de Bacalla.txt
+history/countries/EBC - Nova Terra de Bacalla.txt
+gfx/flags/EBC.tga
+common/countries/Nova Cerdanya.txt
+history/countries/CEA - Nova Cerdanya.txt
+gfx/flags/CEA.tga
+common/countries/Nova Osona.txt
+history/countries/OVA - Nova Osona.txt
+gfx/flags/OVA.tga
+common/countries/Nou Ebre.txt
+history/countries/NOU - Nou Ebre.txt
+gfx/flags/NOU.tga
+common/countries/Nova Andorra.txt
+history/countries/AAN - Nova Andorra.txt
+gfx/flags/AAN.tga
+common/countries/Nova Sasser.txt
+history/countries/VAA - Nova Sasser.txt
+gfx/flags/VAA.tga
+common/countries/Nova Ripolles.txt
+history/countries/RIP - Nova Ripolles.txt
+gfx/flags/RIP.tga
+common/countries/Muntanyes Verdes.txt
+history/countries/MUT - Muntanyes Verdes.txt
+gfx/flags/MUT.tga
+common/countries/Nova Barcelona del Nord.txt
+history/countries/ADL - Nova Barcelona del Nord.txt
+gfx/flags/ADL.tga
+common/countries/Nou Carxe.txt
+history/countries/NOA - Nou Carxe.txt
+gfx/flags/NOA.tga
+common/countries/Nova Maresme.txt
+history/countries/AMR - Nova Maresme.txt
+gfx/flags/AMR.tga
+common/countries/Nova Amposta.txt
+history/countries/AAM - Nova Amposta.txt
+gfx/flags/AAM.tga
+common/countries/Nova Valls.txt
+history/countries/OVV - Nova Valls.txt
+gfx/flags/OVV.tga
+common/countries/Nova Segarra.txt
+history/countries/ASE - Nova Segarra.txt
+gfx/flags/ASE.tga
+common/countries/Nova Penedes.txt
+history/countries/APE - Nova Penedes.txt
+gfx/flags/APE.tga
+common/countries/Terra de Maria Catalana.txt
+history/countries/TED - Terra de Maria Catalana.txt
+gfx/flags/TED.tga
+common/countries/Nova Tarragona.txt
+history/countries/ARR - Nova Tarragona.txt
+gfx/flags/ARR.tga
+common/countries/Nova Terra.txt
+history/countries/OVT - Nova Terra.txt
+gfx/flags/OVT.tga
+common/countries/Nova Gandia.txt
+history/countries/VAG - Nova Gandia.txt
+gfx/flags/VAG.tga
+common/countries/Nova Alacant.txt
+history/countries/AAL - Nova Alacant.txt
+gfx/flags/AAL.tga
+common/countries/Nova Menorca.txt
+history/countries/AME - Nova Menorca.txt
+gfx/flags/AME.tga
+common/countries/Nova Perpinya.txt
+history/countries/PEP - Nova Perpinya.txt
+gfx/flags/PEP.tga
+common/countries/Jacobinia.txt
+history/countries/JAO - Jacobinia.txt
+gfx/flags/JAO.tga
+common/countries/Nova Saragossa.txt
+history/countries/ARG - Nova Saragossa.txt
+gfx/flags/ARG.tga
+common/countries/Nou Montblanc.txt
+history/countries/ONT - Nou Montblanc.txt
+gfx/flags/ONT.tga
+common/countries/Alta California.txt
+history/countries/ALC - Alta California.txt
+gfx/flags/ALC.tga
+common/countries/Port de Catalunya.txt
+history/countries/POD - Port de Catalunya.txt
+gfx/flags/POD.tga
+common/countries/Borealia.txt
+history/countries/BOR - Borealia.txt
+gfx/flags/BOR.tga
+common/countries/Nou Urgell.txt
+history/countries/OUU - Nou Urgell.txt
+gfx/flags/OUU.tga
+common/countries/Nova Osca.txt
+history/countries/NVA - Nova Osca.txt
+gfx/flags/NVA.tga
+common/countries/Nova Calataiud.txt
+history/countries/ALI - Nova Calataiud.txt
+gfx/flags/ALI.tga
+common/countries/Nova Jaca.txt
+history/countries/NOJ - Nova Jaca.txt
+gfx/flags/NOJ.tga
+common/countries/Nova Pallars.txt
+history/countries/APL - Nova Pallars.txt
+gfx/flags/APL.tga
+common/countries/Nova Montsia.txt
+history/countries/AMO - Nova Montsia.txt
+gfx/flags/AMO.tga
+common/countries/Nova Daroca.txt
+history/countries/VAD - Nova Daroca.txt
+gfx/flags/VAD.tga
+common/countries/Nova Eivissa.txt
+history/countries/AEI - Nova Eivissa.txt
+gfx/flags/AEI.tga
+common/countries/Nova Tortosa.txt
+history/countries/ATO - Nova Tortosa.txt
+gfx/flags/ATO.tga
+common/countries/Nova Priorat.txt
+history/countries/APR - Nova Priorat.txt
+gfx/flags/APR.tga
+common/countries/Nova Denia.txt
+history/countries/OVD - Nova Denia.txt
+gfx/flags/OVD.tga
+common/countries/Sant Salvador.txt
+history/countries/SAS - Sant Salvador.txt
+gfx/flags/SAS.tga
+common/countries/Nova Mataro.txt
+history/countries/VAM - Nova Mataro.txt
+gfx/flags/VAM.tga
+common/countries/Costa Rica Catalana.txt
+history/countries/CST - Costa Rica Catalana.txt
+gfx/flags/CST.tga
+common/countries/Nova Sitges.txt
+history/countries/VAI - Nova Sitges.txt
+gfx/flags/VAI.tga
+common/countries/Nova Mallorca.txt
+history/countries/MLL - Nova Mallorca.txt
+gfx/flags/MLL.tga
+common/countries/Tarragona dIndies.txt
+history/countries/TAA - Tarragona dIndies.txt
+gfx/flags/TAA.tga
+common/countries/Nova Barcelona.txt
+history/countries/ARC - Nova Barcelona.txt
+gfx/flags/ARC.tga
+common/countries/Nova Montserrat.txt
+history/countries/NTS - Nova Montserrat.txt
+gfx/flags/NTS.tga
+common/countries/Terres Altes.txt
+history/countries/TEE - Terres Altes.txt
+gfx/flags/TEE.tga
+common/countries/Nova Manacor.txt
+history/countries/AMN - Nova Manacor.txt
+gfx/flags/AMN.tga
+common/countries/Nova Catalunya.txt
+history/countries/ATL - Nova Catalunya.txt
+gfx/flags/ATL.tga
+common/countries/Nova Aran.txt
+history/countries/NON - Nova Aran.txt
+gfx/flags/NON.tga
+common/countries/Nova Xativa.txt
+history/countries/VAX - Nova Xativa.txt
+gfx/flags/VAX.tga
+common/countries/Nova Vich.txt
+history/countries/NOI - Nova Vich.txt
+gfx/flags/NOI.tga
+common/countries/Nova Obra.txt
+history/countries/NOB - Nova Obra.txt
+gfx/flags/NOB.tga
+common/countries/Amazonia Catalana.txt
+history/countries/AMI - Amazonia Catalana.txt
+gfx/flags/AMI.tga
+common/countries/Nova Castello.txt
+history/countries/CSE - Nova Castello.txt
+gfx/flags/CSE.tga
+common/countries/Nova Cervera.txt
+history/countries/ACE - Nova Cervera.txt
+gfx/flags/ACE.tga
+common/countries/Badia de Tots Sants.txt
+history/countries/BAT - Badia de Tots Sants.txt
+gfx/flags/BAT.tga
+common/countries/Nova Sobrarb.txt
+history/countries/ASO - Nova Sobrarb.txt
+gfx/flags/ASO.tga
+common/countries/Gran Selva.txt
+history/countries/GRN - Gran Selva.txt
+gfx/flags/GRN.tga
+common/countries/Esperit Sant.txt
+history/countries/ESE - Esperit Sant.txt
+gfx/flags/ESE.tga
+common/countries/Nova Flix.txt
+history/countries/NOF - Nova Flix.txt
+gfx/flags/NOF.tga
+common/countries/Nova Roses.txt
+history/countries/OVR - Nova Roses.txt
+gfx/flags/OVR.tga
+common/countries/Riu Gran del Sud.txt
+history/countries/RIU - Riu Gran del Sud.txt
+gfx/flags/RIU.tga
+common/countries/Nou Sant.txt
+history/countries/NST - Nou Sant.txt
+gfx/flags/NST.tga
+common/countries/Nova Galles Catalana.txt
+history/countries/CTA - Nova Galles Catalana.txt
+gfx/flags/CTA.tga
+common/countries/Nova Vic.txt
+history/countries/NVV - Nova Vic.txt
+gfx/flags/NVV.tga
+common/countries/Terra de la Reina.txt
+history/countries/TEL - Terra de la Reina.txt
+gfx/flags/TEL.tga
+common/countries/Australia del Sud.txt
+history/countries/AUT - Australia del Sud.txt
+gfx/flags/AUT.tga
+common/countries/Australia Occidental.txt
+history/countries/AUR - Australia Occidental.txt
+gfx/flags/AUR.tga
+common/countries/Nova Alguer.txt
+history/countries/VAU - Nova Alguer.txt
+gfx/flags/VAU.tga
+common/countries/Nova Sardenya Austral.txt
+history/countries/AAU - Nova Sardenya Austral.txt
+gfx/flags/AAU.tga
+common/countries/Nova Zelanda Catalana.txt
+history/countries/CTL - Nova Zelanda Catalana.txt
+gfx/flags/CTL.tga
+common/countries/Placentia.txt
+history/countries/PLE - Placentia.txt
+gfx/flags/PLE.tga
+common/countries/Arratia Berria.txt
+history/countries/AAR - Arratia Berria.txt
+gfx/flags/AAR.tga
+common/countries/Ternua.txt
+history/countries/TNU - Ternua.txt
+gfx/flags/TNU.tga
+common/countries/Nerbioi Berria.txt
+history/countries/NRB - Nerbioi Berria.txt
+gfx/flags/NRB.tga
+common/countries/Araba Berria.txt
+history/countries/ARE - Araba Berria.txt
+gfx/flags/ARE.tga
+common/countries/Zuberoa Berria.txt
+history/countries/ZUB - Zuberoa Berria.txt
+gfx/flags/ZUB.tga
+common/countries/Groenlandia Euskalduna.txt
+history/countries/GRO - Groenlandia Euskalduna.txt
+gfx/flags/GRO.tga
+common/countries/Lapurdi Berria.txt
+history/countries/LAD - Lapurdi Berria.txt
+gfx/flags/LAD.tga
+common/countries/Baztan Berria.txt
+history/countries/BAZ - Baztan Berria.txt
+gfx/flags/BAZ.tga
+common/countries/Mendi Berdeak.txt
+history/countries/MEB - Mendi Berdeak.txt
+gfx/flags/MEB.tga
+common/countries/Donostia Berria.txt
+history/countries/DON - Donostia Berria.txt
+gfx/flags/DON.tga
+common/countries/Izaro Berria.txt
+history/countries/IZA - Izaro Berria.txt
+gfx/flags/IZA.tga
+common/countries/Hondarribia Berria.txt
+history/countries/HON - Hondarribia Berria.txt
+gfx/flags/HON.tga
+common/countries/Bilbo Berria.txt
+history/countries/BIL - Bilbo Berria.txt
+gfx/flags/BIL.tga
+common/countries/Getxo Berria.txt
+history/countries/GET - Getxo Berria.txt
+gfx/flags/GET.tga
+common/countries/Nafarroa Berria.txt
+history/countries/NFA - Nafarroa Berria.txt
+gfx/flags/NFA.tga
+common/countries/Lekeitio Berria.txt
+history/countries/LEK - Lekeitio Berria.txt
+gfx/flags/LEK.tga
+common/countries/Mariaren Lurra.txt
+history/countries/MRR - Mariaren Lurra.txt
+gfx/flags/MRR.tga
+common/countries/Gasteiz Berria.txt
+history/countries/GAS - Gasteiz Berria.txt
+gfx/flags/GAS.tga
+common/countries/Bermeo Berria.txt
+history/countries/BEM - Bermeo Berria.txt
+gfx/flags/BEM.tga
+common/countries/Getaria Berria.txt
+history/countries/GEA - Getaria Berria.txt
+gfx/flags/GEA.tga
+common/countries/Zarautz Berria.txt
+history/countries/ZAR - Zarautz Berria.txt
+gfx/flags/ZAR.tga
+common/countries/Florida Euskalduna.txt
+history/countries/FLR - Florida Euskalduna.txt
+gfx/flags/FLR.tga
+common/countries/Onati Berria.txt
+history/countries/ONA - Onati Berria.txt
+gfx/flags/ONA.tga
+common/countries/Baiona Berria.txt
+history/countries/BAO - Baiona Berria.txt
+gfx/flags/BAO.tga
+common/countries/Tolosa Berria.txt
+history/countries/TOO - Tolosa Berria.txt
+gfx/flags/TOO.tga
+common/countries/Onateren Lurra.txt
+history/countries/ONR - Onateren Lurra.txt
+gfx/flags/ONR.tga
+common/countries/Kalifornia Berria.txt
+history/countries/KAI - Kalifornia Berria.txt
+gfx/flags/KAI.tga
+common/countries/Busturia Berria.txt
+history/countries/BUS - Busturia Berria.txt
+gfx/flags/BUS.tga
+common/countries/Iparralde Berria.txt
+history/countries/IPA - Iparralde Berria.txt
+gfx/flags/IPA.tga
+common/countries/Euskal Herri Berria.txt
+history/countries/EUS - Euskal Herri Berria.txt
+gfx/flags/EUS.tga
+common/countries/Urola Berria.txt
+history/countries/URO - Urola Berria.txt
+gfx/flags/URO.tga
+common/countries/Sonora Euskalduna.txt
+history/countries/SOU - Sonora Euskalduna.txt
+gfx/flags/SOU.tga
+common/countries/Durango.txt
+history/countries/DUG - Durango.txt
+gfx/flags/DUG.tga
+common/countries/Monterrei Berria.txt
+history/countries/MOI - Monterrei Berria.txt
+gfx/flags/MOI.tga
+common/countries/Urdaibai Berria.txt
+history/countries/URD - Urdaibai Berria.txt
+gfx/flags/URD.tga
+common/countries/Saltillo Euskalduna.txt
+history/countries/SAI - Saltillo Euskalduna.txt
+gfx/flags/SAI.tga
+common/countries/Mundaka Berria.txt
+history/countries/MUD - Mundaka Berria.txt
+gfx/flags/MUD.tga
+common/countries/Azpeitia Berria.txt
+history/countries/AZP - Azpeitia Berria.txt
+gfx/flags/AZP.tga
+common/countries/Loiola Berria.txt
+history/countries/LOO - Loiola Berria.txt
+gfx/flags/LOO.tga
+common/countries/Ondarroa Berria.txt
+history/countries/OND - Ondarroa Berria.txt
+gfx/flags/OND.tga
+common/countries/Salbatzaile Santua.txt
+history/countries/SAB - Salbatzaile Santua.txt
+gfx/flags/SAB.tga
+common/countries/Elorrio Berria.txt
+history/countries/ELR - Elorrio Berria.txt
+gfx/flags/ELR.tga
+common/countries/Kosta Aberatsa.txt
+history/countries/KOS - Kosta Aberatsa.txt
+gfx/flags/KOS.tga
+common/countries/Habana Euskalduna.txt
+history/countries/HAA - Habana Euskalduna.txt
+gfx/flags/HAA.tga
+common/countries/Orio Berria.txt
+history/countries/ORO - Orio Berria.txt
+gfx/flags/ORO.tga
+common/countries/Balmaseda Berria.txt
+history/countries/BAB - Balmaseda Berria.txt
+gfx/flags/BAB.tga
+common/countries/Caracas Konpainia.txt
+history/countries/CAC - Caracas Konpainia.txt
+gfx/flags/CAC.tga
+common/countries/Aralar Berria.txt
+history/countries/ARI - Aralar Berria.txt
+gfx/flags/ARI.tga
+common/countries/Gipuzkoa Berria.txt
+history/countries/GIU - Gipuzkoa Berria.txt
+gfx/flags/GIU.tga
+common/countries/Potosi Euskalduna.txt
+history/countries/POO - Potosi Euskalduna.txt
+gfx/flags/POO.tga
+common/countries/Arauko Euskalduna.txt
+history/countries/ARU - Arauko Euskalduna.txt
+gfx/flags/ARU.tga
+common/countries/Buenos Aires Berria.txt
+history/countries/BUE - Buenos Aires Berria.txt
+gfx/flags/BUE.tga
+common/countries/Erronkari Berria.txt
+history/countries/ERR - Erronkari Berria.txt
+gfx/flags/ERR.tga
+common/countries/Montebideo Berria.txt
+history/countries/MOB - Montebideo Berria.txt
+gfx/flags/MOB.tga
+common/countries/Markina Berria.txt
+history/countries/MRN - Markina Berria.txt
+gfx/flags/MRN.tga
+common/countries/Aguirreren Lurra.txt
+history/countries/AGU - Aguirreren Lurra.txt
+gfx/flags/AGU.tga
+common/countries/Pasaia Berria.txt
+history/countries/PAS - Pasaia Berria.txt
+gfx/flags/PAS.tga
+common/countries/Deba Berria.txt
+history/countries/DEB - Deba Berria.txt
+gfx/flags/DEB.tga
+common/countries/Santu Guztien Badia.txt
+history/countries/SAG - Santu Guztien Badia.txt
+gfx/flags/SAG.tga
+common/countries/Tutera Berria.txt
+history/countries/TUT - Tutera Berria.txt
+gfx/flags/TUT.tga
+common/countries/Irati Berria.txt
+history/countries/IRA - Irati Berria.txt
+gfx/flags/IRA.tga
+common/countries/Espiritu Santua.txt
+history/countries/ESI - Espiritu Santua.txt
+gfx/flags/ESI.tga
+common/countries/San Paulo Berria.txt
+history/countries/SAP - San Paulo Berria.txt
+gfx/flags/SAP.tga
+common/countries/Plentzia Berria.txt
+history/countries/PLN - Plentzia Berria.txt
+gfx/flags/PLN.tga
+common/countries/Bidasoa Berria.txt
+history/countries/BID - Bidasoa Berria.txt
+gfx/flags/BID.tga
+common/countries/Somorrostro Berria.txt
+history/countries/SOT - Somorrostro Berria.txt
+gfx/flags/SOT.tga
+common/countries/Hegoalde Berria.txt
+history/countries/HEG - Hegoalde Berria.txt
+gfx/flags/HEG.tga
+common/countries/Lizarra Berria.txt
+history/countries/LIZ - Lizarra Berria.txt
+gfx/flags/LIZ.tga
+common/countries/Erreginaren Lurra.txt
+history/countries/ERN - Erreginaren Lurra.txt
+gfx/flags/ERN.tga
+common/countries/Hegoaldeko Lurra.txt
+history/countries/HEO - Hegoaldeko Lurra.txt
+gfx/flags/HEO.tga
+common/countries/Mendebalde Berria.txt
+history/countries/MEE - Mendebalde Berria.txt
+gfx/flags/MEE.tga
+common/countries/Arno Berria.txt
+history/countries/ARO - Arno Berria.txt
+gfx/flags/ARO.tga
+common/countries/Elkanoren Lurra.txt
+history/countries/ELK - Elkanoren Lurra.txt
+gfx/flags/ELK.tga
+common/countries/Zeelanda Euskalduna.txt
+history/countries/ZEE - Zeelanda Euskalduna.txt
+gfx/flags/ZEE.tga
+common/countries/Nova Catalunya Unida.txt
+history/countries/NCY - Nova Catalunya Unida.txt
+gfx/flags/NCY.tga
+common/countries/Canada Catala.txt
+history/countries/CNA - Canada Catala.txt
+gfx/flags/CNA.tga
+common/countries/Gran Tarragona.txt
+history/countries/GRG - Gran Tarragona.txt
+gfx/flags/GRG.tga
+common/countries/Andes Catalans.txt
+history/countries/ANC - Andes Catalans.txt
+gfx/flags/ANC.tga
+common/countries/Guaiana Catalana.txt
+history/countries/GUC - Guaiana Catalana.txt
+gfx/flags/GUC.tga
+common/countries/Petita Guaiana.txt
+history/countries/PTU - Petita Guaiana.txt
+gfx/flags/PTU.tga
+common/countries/Brasil Catala.txt
+history/countries/BRC - Brasil Catala.txt
+gfx/flags/BRC.tga
+common/countries/America Central Catalana.txt
+history/countries/AER - America Central Catalana.txt
+gfx/flags/AER.tga
+common/countries/Australia Catalana.txt
+history/countries/AAT - Australia Catalana.txt
+gfx/flags/AAT.tga
+common/countries/Antilles Catalanes.txt
+history/countries/ATE - Antilles Catalanes.txt
+gfx/flags/ATE.tga
+common/countries/Mexic Catala.txt
+history/countries/MEL - Mexic Catala.txt
+gfx/flags/MEL.tga
+common/country_tags/formable_countries_iberian.txt
+decisions/00_catalan_formables.txt
+decisions/00_basque_formables.txt
+localisation/formables_iberian_l_english.yml
+localisation/formables_iberian_l_french.yml
+localisation/formables_iberian_l_german.yml
+localisation/formables_iberian_l_spanish.yml

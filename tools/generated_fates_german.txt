@@ -1,0 +1,1 @@
+common/scripted_effects/dc_pack_german_fates.txt

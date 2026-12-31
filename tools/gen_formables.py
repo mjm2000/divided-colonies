@@ -15,11 +15,24 @@ else. Tags are kept stable in formable_tags.txt next to this script.
 import functools, glob, itertools, math, os, re, struct, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# DC_NATIONS=core: only the nations of COLONIZERS (Divided Colonies itself); all: every
-# European culture's (the submod "Uncommon Colonizers"). tools/build_all.sh builds both.
-ALL = os.environ.get("DC_NATIONS", "core") == "all"
+# DC_NATIONS=core: the nations of COLONIZERS (Divided Colonies itself); or the name of a pack:
+# only the nations of that submod. Any packs can be switched on together: a pack replaces no
+# file of the mod but its own dc_pack_* ones, which the mod has empty (see packed() in
+# gen_confederations.py). tools/build_all.sh builds the mod and every pack.
 COLONIZERS = "en sc fr es pt nl dk no se ru".split()
-_ALL = "_all" if ALL else ""
+PACKS = {
+    "celtic": "ie wl".split(),
+    "iberian": "ct bq".split(),
+    "eastern": "pl lt cu fi cz hu ro ua yu gr".split(),
+    "german": ["de"],
+    "italian": ["it"],
+    "eastasian": "zh ja ko".split(),
+}
+PACK = os.environ.get("DC_NATIONS", "core")
+PACK = None if PACK == "core" else PACK
+assert PACK is None or PACK in PACKS, PACK
+ACTIVE = PACKS[PACK] if PACK else COLONIZERS
+_ALL = f"_{PACK}" if PACK else ""
 MOD = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("DC_MOD") or os.path.expanduser("~/.local/share/Paradox Interactive/Europa Universalis IV/mod/divided_colonies"))
 GAME = sys.argv[2] if len(sys.argv) > 2 else os.path.expanduser(
     "~/.local/share/Steam/steamapps/common/Europa Universalis IV")
@@ -29,9 +42,9 @@ LANGS = ["english", "french", "german", "spanish"]
 
 # prefix of the adjective, the country its ideas come from, religion, history
 # culture (the first of the list) and every culture that may form the nations
-def fam(word, prefix, parent, religion, color, cultures):
+def fam(word, prefix, parent, religion, color, cultures, tech="western", gfx="westerngfx"):
     cultures = cultures.split()
-    return dict(word=word, prefix=prefix, parent=parent, religion=religion, color=color, culture=cultures[0], cultures=cultures)
+    return dict(word=word, prefix=prefix, parent=parent, religion=religion, color=color, culture=cultures[0], cultures=cultures, tech=tech, gfx=gfx)
 
 FAMILIES = {
     "en": fam("English", "Anglo", "ENG", "protestant", (200, 16, 46), "english american cornish anglosaxon"),
@@ -60,8 +73,12 @@ FAMILIES = {
     "ua": fam("Ruthenian", "Rutheno", "LIT", "orthodox", (0, 91, 187), "ruthenian byelorussian ruthenian_new byelorussian_new"),
     "yu": fam("South Slavic", "Illyro", "SER", "catholic", (198, 54, 60), "croatian serbian slovene bosnian bulgarian albanian croatian_new serbian_new slovene_new bosnian_new bulgarian_new"),
     "gr": fam("Greek", "Greco", "BYZ", "orthodox", (13, 94, 175), "greek pontic_greek cappadocian_greek goths griko spartan athenian"),
+    "zh": fam("Chinese", "Sino", "MNG", "confucianism", (190, 30, 45), "jianghuai chihan cantonese jin wu chimin hakka gan xiang sichuanese xibei hubei zhongyuan shandong_culture", "chinese", "asiangfx"),
+    "ja": fam("Japanese", "Nippo", "JAP", "shinto", (212, 145, 200), "togoku japanese kyushuan", "chinese", "asiangfx"),
+    "ko": fam("Korean", "Koreo", "KOR", "confucianism", (100, 160, 210), "korean korean_new", "chinese", "asiangfx"),
 }
-WESTERN = {"ENG", "SCO", "IRE", "WLS", "FRA", "CAS", "ARA", "NAV", "POR", "NED", "HAB", "SWE", "DAN", "NOR", "TUS"}
+assert sorted(COLONIZERS + sum(PACKS.values(), [])) == sorted(FAMILIES)
+WESTERN = {"ENG", "SCO", "IRE", "WLS", "FRA", "CAS", "ARA", "NAV", "POR", "NED", "HAB", "SWE", "DAN", "NOR", "TUS", "MNG", "JAP", "KOR"}      # start with their own units
 
 # ---------------------------------------------------------------- names
 
@@ -71,7 +88,7 @@ from formable_names import ORDER, ADJECTIVES, NAMES, GROUP_ORDER, GROUP_ADJECTIV
 # what the stock EU4 font has no letter for
 PLAIN = str.maketrans("\u0141\u0142\u0110\u0111\u0218\u0219\u021a\u021b\u0150\u0151\u0170\u0171\u0174\u0175", "LlDdSsTt\u00d6\u00f6\u00dc\u00fcWw")
 def plain(name):
-    name = name.lstrip("*+").translate(PLAIN)
+    name = name.lstrip("*+=").translate(PLAIN)
     def one(c):
         try:
             c.encode("cp1252")
@@ -265,7 +282,7 @@ def province_groups():
 # what the last run wrote, relative to the mod folder
 OUTPUT_LIST = os.path.join(HERE, f"generated_files{_ALL}.txt")
 def ours():
-    # the full build starts from a copy of the mod, so what the mod's own build wrote is ours too
+    # a pack is built in a copy of the mod, so what the mod's own build wrote is ours too
     lists = [l for l in (OUTPUT_LIST, os.path.join(HERE, "generated_files.txt")) if os.path.exists(l)]
     return {os.path.join(MOD, l) for f in lists for l in open(f, encoding="utf-8").read().splitlines() if l}
 
@@ -307,9 +324,11 @@ def assign_tags(keys, taken):
     # keys of other text: the game shows that text instead of our name, or ours in its place
     for root in (GAME, MOD):
         for f in glob.glob(os.path.join(root, "localisation", "**", "*.yml"), recursive=True):
-            if os.path.basename(f).startswith("formables_l_"):
+            if os.path.basename(f).startswith("formables_"):
                 continue
             taken |= {k for k, _ in re.findall(r"^\s*([A-Z][A-Z0-9]{2})(_ADJ)?:", read(f), re.M)}
+    # tags of mods that are played beside this one (other_mods_tags.py)
+    taken |= {l.strip() for l in read(os.path.join(HERE, "other_mods_tags.txt")).splitlines() if l.strip() and l[0] != "#"}
     out, used = {}, set(taken)
     for kind, name, fam, title in keys:
         k = f"{kind}:{name}:{fam}"
@@ -328,7 +347,8 @@ def assign_tags(keys, taken):
                                      (a + b + c for a in letters for b in letters for c in letters))
         tag = next(c for c in candidates if c not in used)
         out[k] = tag; used.add(tag)
-    with open(TAG_FILE, "w") as f:
+    assert not (PACK and set(out) - set(saved)), "build the mod first: it gives out the tags"
+    with open(os.devnull if PACK else TAG_FILE, "w") as f:      # packs may be built side by side
         f.write("# generated: kind:name:culture TAG. Keep it, so tags stay the same.\n")
         for k, v in sorted(out.items()):
             f.write(f"{k} {v}\n")
@@ -537,13 +557,12 @@ def main():
     tags = assign_tags([(n[0], n[1], n[2], n[3]) for n in nations], known_tags())
 
     # the tag list keeps every nation; the mod itself only gets the colonizers'
-    active = [f for f in FAMILIES if ALL or f in COLONIZERS]
+    active = [f for f in FAMILIES if f in ACTIVE]
     nations = [n for n in nations if n[2] in active]
 
     # clear earlier output
-    old = ours()
-    for f in old:
-        if os.path.exists(f):      # the full build starts from a copy of the mod without them
+    for f in ([] if PACK else ours()):      # a pack's folder is a fresh copy of the mod
+        if os.path.exists(f):
             os.remove(f)
 
     country_tags = ["# generated by tools/gen_formables.py: don't edit, run it again"]
@@ -563,12 +582,12 @@ def main():
         color = tuple(min(255, (2 * accent[i] + f["color"][i]) // 3) for i in range(3))
         write(os.path.join(MOD, f"common/countries/{country_file}.txt"),
               f"# {name}: generated by tools/gen_formables.py\n\n"
-              f"graphical_culture = westerngfx\n\ncolonial_parent = {f['parent']}\nrandom_nation_chance = 0\n\n"
+              f"graphical_culture = {f['gfx']}\n\ncolonial_parent = {f['parent']}\nrandom_nation_chance = 0\n\n"
               f"color = {{ {color[0]} {color[1]} {color[2]} }}\n\n"
               f"{blocks[f['parent']][0]}\n\n"
               f"{blocks[f['parent']][1]}\n")
         write(os.path.join(MOD, f"history/countries/{tag} - {country_file}.txt"),
-              f"government = republic\ntechnology_group = western\nprimary_culture = {specials[key]['culture'] if kind == 'special' else new_culture(fam, key, region_groups)}\n"
+              f"government = republic\ntechnology_group = {f['tech']}\nprimary_culture = {specials[key]['culture'] if kind == 'special' else new_culture(fam, key, region_groups)}\n"
               f"religion = {f['religion']}\ncapital = {provinces[0]}\n")
         real_flags += flag(tag, fam, key.removeprefix('colonial_'))
 
@@ -596,7 +615,7 @@ def main():
 
     # the mod's own group nations, for a colony that became a regional nation
     for fam, own in GROUP_OWN.items():
-        for g, tag in own.items():
+        for g, tag in own.items() if fam in active else ():
             size = len(groups[g])
             name = f"dc_{g}_{fam}_step_nation"
             title = re.search(rf'^\s*{tag}:\d*\s*"([^"]*)"', "".join(read(f) for d in (MOD, GAME) for f in sorted(glob.glob(os.path.join(d, "localisation/**/*_l_english.yml"), recursive=True))), re.M).group(1)
@@ -604,18 +623,19 @@ def main():
                                            change=becomes(fam, g, region_groups)))
             loc += [f' {name}_title: "Form {title}"', f' {name}_desc: "Alone we are one nation among many. United as {title}, we will claim the lands around us as our own."']
 
-    write(os.path.join(MOD, "common/cultures/formable_cultures.txt"), cultures_text)
-    triggers_text, effects_text, n_rules = culture_rules([r for r in regions], region_groups)
-    write(os.path.join(MOD, "common/scripted_triggers/dc_new_world_cultures.txt"), triggers_text)
-    write(os.path.join(MOD, "common/scripted_effects/dc_new_world_cultures.txt"), effects_text)
-    loc += [f' {c["key"]}: "{c["name"]}"' for c in CULTURES if c["key"] not in vanilla_cultures]
-    write(os.path.join(MOD, "common/country_tags/formable_countries.txt"), "\n".join(country_tags) + "\n")
+    if not PACK:      # the cultures are the mod's own, packs or no packs
+        write(os.path.join(MOD, "common/cultures/formable_cultures.txt"), cultures_text)
+        triggers_text, effects_text, n_rules = culture_rules([r for r in regions], region_groups)
+        write(os.path.join(MOD, "common/scripted_triggers/dc_new_world_cultures.txt"), triggers_text)
+        write(os.path.join(MOD, "common/scripted_effects/dc_new_world_cultures.txt"), effects_text)
+        loc += [f' {c["key"]}: "{c["name"]}"' for c in CULTURES if c["key"] not in vanilla_cultures]
+    write(os.path.join(MOD, f"common/country_tags/formable_countries{_ALL}.txt"), "\n".join(country_tags) + "\n")
     for fam in active:
         write(os.path.join(MOD, f"decisions/00_{FAMILIES[fam]['word'].lower().replace(' ', '_')}_formables.txt"),
               "# generated by tools/gen_formables.py: don't edit, run it again\n"
               "country_decisions = {\n\n" + "\n".join(decisions[fam]) + "}\n")
     for lang in LANGS:
-        write(os.path.join(MOD, f"localisation/formables_l_{lang}.yml"),
+        write(os.path.join(MOD, f"localisation/formables{_ALL}_l_{lang}.yml"),
               f"l_{lang}:\n" + "\n".join(loc) + "\n", bom=True)
     with open(OUTPUT_LIST, "w", encoding="utf-8") as f:
         f.write("".join(os.path.relpath(p, MOD) + "\n" for p in WRITTEN))

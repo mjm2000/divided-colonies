@@ -3706,7 +3706,7 @@ country_decisions = {
 				primary_culture = pruthenian
 				primary_culture = new_lithuanian
 			}
-			NOT = { exists = AZE }
+			NOT = { exists = AZI }
 			any_owned_province = { colonial_region = colonial_hispaniola }
 			OR = {
 				ai = no
@@ -3718,7 +3718,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = AZE }
+			NOT = { exists = AZI }
 			capital_scope = {
 				colonial_region = colonial_hispaniola
 				is_core = ROOT
@@ -3765,7 +3765,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = AZE
+			change_tag = AZI
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -3870,7 +3870,7 @@ country_decisions = {
 				primary_culture = pruthenian
 				primary_culture = new_lithuanian
 			}
-			NOT = { exists = MAV }
+			NOT = { exists = MZO }
 			any_owned_province = { colonial_region = colonial_venezuela }
 			OR = {
 				ai = no
@@ -3882,7 +3882,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = MAV }
+			NOT = { exists = MZO }
 			capital_scope = {
 				colonial_region = colonial_venezuela
 				is_core = ROOT
@@ -3929,7 +3929,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = MAV
+			change_tag = MZO
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
@@ -4116,7 +4116,7 @@ country_decisions = {
 				primary_culture = pruthenian
 				primary_culture = new_lithuanian
 			}
-			NOT = { exists = UKS }
+			NOT = { exists = UKT }
 			any_owned_province = { colonial_region = colonial_upper_peru }
 			OR = {
 				ai = no
@@ -4128,7 +4128,7 @@ country_decisions = {
 			is_former_colonial_nation = yes
 			is_subject = no
 			is_at_war = no
-			NOT = { exists = UKS }
+			NOT = { exists = UKT }
 			capital_scope = {
 				colonial_region = colonial_upper_peru
 				is_core = ROOT
@@ -4175,7 +4175,7 @@ country_decisions = {
 				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
-			change_tag = UKS
+			change_tag = UKT
 			swap_non_generic_missions = yes
 		}
 		ai_will_do = {
