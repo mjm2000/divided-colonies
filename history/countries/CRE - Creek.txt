@@ -44,4 +44,4 @@ capital = 925
 
 # Later Start Dates Overhaul
 1718.12.17 = { capital = 929 }
-1776.7.4 = { capital = 924 }
+1775.4.19 = { capital = 924 }

@@ -721,4 +721,4 @@ capital = 585 # Toungoo
 
 # Later Start Dates Overhaul
 1756.5.15 = { capital = 584 }
-1776.7.4 = { capital = 586 }
+1763.2.16 = { capital = 586 }

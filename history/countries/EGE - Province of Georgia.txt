@@ -17,3 +17,20 @@ capital = 2537
 
 # Yankees and Dixie (tools/gen_minutemen.py)
 1776.7.4 = { unit_type = dc_american }
+
+# Who led it until the Union (tools/gen_first_congress.py)
+1777.3.4 = { monarch = { name = "Button Gwinnett" adm = 2 dip = 3 mil = 1 } }
+1777.5.8 = { monarch = { name = "John Treutlen" adm = 3 dip = 2 mil = 2 } }
+1778.1.10 = { monarch = { name = "John Houstoun" adm = 3 dip = 3 mil = 1 } }
+1779.8.6 = { monarch = { name = "John Wereat" adm = 3 dip = 3 mil = 1 } }
+1779.11.15 = { monarch = { name = "George Walton" adm = 3 dip = 3 mil = 2 } }
+1780.2.18 = { monarch = { name = "Stephen Heard" adm = 3 dip = 2 mil = 3 } }
+1781.8.18 = { monarch = { name = "Nathan Brownson" adm = 3 dip = 3 mil = 1 } }
+1782.1.3 = { monarch = { name = "John Martin" adm = 3 dip = 3 mil = 2 } }
+1783.1.8 = { monarch = { name = "Lyman Hall" adm = 4 dip = 3 mil = 1 } }
+1784.1.9 = { monarch = { name = "John Houstoun" adm = 3 dip = 3 mil = 1 } }
+1785.1.6 = { monarch = { name = "Samuel Elbert" adm = 3 dip = 2 mil = 4 } }
+1786.1.9 = { monarch = { name = "Edward Telfair" adm = 4 dip = 3 mil = 1 } }
+1787.1.9 = { monarch = { name = "George Mathews" adm = 3 dip = 2 mil = 3 } }
+1788.1.26 = { monarch = { name = "George Handley" adm = 3 dip = 3 mil = 2 } }
+1789.1.7 = { monarch = { name = "George Walton" adm = 3 dip = 3 mil = 2 } }

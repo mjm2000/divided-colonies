@@ -17,3 +17,11 @@ capital = 2546
 
 # Yankees and Dixie (tools/gen_minutemen.py)
 1776.7.4 = { unit_type = dc_american }
+
+# Who led it until the Union (tools/gen_first_congress.py)
+1776.12.23 = { monarch = { name = "Richard Caswell" adm = 4 dip = 3 mil = 3 } }
+1780.4.21 = { monarch = { name = "Abner Nash" adm = 3 dip = 3 mil = 1 } }
+1781.6.26 = { monarch = { name = "Thomas Burke" adm = 3 dip = 2 mil = 2 } }
+1782.4.22 = { monarch = { name = "Alexander Martin" adm = 3 dip = 3 mil = 2 } }
+1785.5.13 = { monarch = { name = "Richard Caswell" adm = 4 dip = 3 mil = 3 } }
+1787.12.20 = { monarch = { name = "Samuel Johnston" adm = 4 dip = 3 mil = 1 } }

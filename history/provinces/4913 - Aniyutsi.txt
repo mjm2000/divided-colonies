@@ -18,7 +18,6 @@ discovered_by = north_american
 1444.1.1 = { tribal_owner = CCA }
 1600.1.1 = {
 	tribal_owner = CCA
-	controller = CCA
 	add_core = CCA
 } #Yuchi found in Tennessee by this point. 
 1785.11.2 = {

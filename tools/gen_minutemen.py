@@ -103,6 +103,9 @@ def region_map():
                 where[i] = m[1]
     return {i: side.get(r, "yankee") for i, r in where.items()}, where
 
+# nations of the mod's first version, which still had the game's American culture
+OLD_AMERICANS = {"yankee": "CSC FST ILN NEG VRM", "dixie": "CHS DIX WFL", "anglo_canadian": "MRT NFL PEI", "australian": "NZL"}
+
 def cultures():
     """american -> yankee or dixie wherever the history files have it; the thirteen colonies' last English provinces too"""
     side, where = region_map()
@@ -138,6 +141,14 @@ def cultures():
     if t != old:
         FC.save(p, t)
         n += 1
+    for culture, tags in OLD_AMERICANS.items():
+        for tag in tags.split():
+            p = FC.source("countries", tag)
+            t = old = FC.read(p)
+            t = re.sub(r"(?m)^(primary_culture = )american\b", rf"\g<1>{culture}", t)
+            if t != old:
+                FC.save(p, t)
+                n += 1
     for tag in FC.COLONIES:
         p = FC.source("countries", tag)
         t = FC.read(p)

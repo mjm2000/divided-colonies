@@ -101,4 +101,4 @@ capital = 960 #Onondaga
 
 # Later Start Dates Overhaul
 1701.9.1 = { capital = 2555 }
-1776.7.4 = { capital = 954 }
+1775.4.19 = { capital = 954 }

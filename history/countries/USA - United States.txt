@@ -134,3 +134,17 @@ capital = 965	# New York
 
 # Yankees and Dixie (tools/gen_minutemen.py)
 1776.7.4 = { unit_type = dc_american }
+
+# Who led it until the Union (tools/gen_first_congress.py)
+1777.11.1 = { monarch = { name = "Henry Laurens" adm = 4 dip = 4 mil = 2 } }
+1778.12.10 = { monarch = { name = "John Jay" adm = 5 dip = 6 mil = 1 } }
+1779.9.28 = { monarch = { name = "Samuel Huntington" adm = 4 dip = 4 mil = 1 } }
+1781.7.10 = { monarch = { name = "Thomas McKean" adm = 4 dip = 3 mil = 2 } }
+1781.11.5 = { monarch = { name = "John Hanson" adm = 4 dip = 3 mil = 2 } }
+1782.11.4 = { monarch = { name = "Elias Boudinot" adm = 4 dip = 4 mil = 1 } }
+1783.11.3 = { monarch = { name = "Thomas Mifflin" adm = 3 dip = 3 mil = 3 } }
+1784.11.30 = { monarch = { name = "Richard Henry Lee" adm = 4 dip = 5 mil = 1 } }
+1785.11.23 = { monarch = { name = "John Hancock" adm = 4 dip = 4 mil = 2 } }
+1786.6.6 = { monarch = { name = "Nathaniel Gorham" adm = 4 dip = 3 mil = 1 } }
+1787.2.2 = { monarch = { name = "Arthur St. Clair" adm = 3 dip = 2 mil = 3 } }
+1788.1.22 = { monarch = { name = "Cyrus Griffin" adm = 3 dip = 4 mil = 1 } }

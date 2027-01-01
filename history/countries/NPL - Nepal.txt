@@ -551,5 +551,5 @@ capital = 557	# Kathmandu
 }
 
 # Later Start Dates Overhaul
-1776.7.4 = { capital = 557 }
+1775.4.19 = { capital = 557 }
 1789.7.14 = { capital = 554 }

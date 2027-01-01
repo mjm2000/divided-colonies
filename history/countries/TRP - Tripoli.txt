@@ -31,7 +31,7 @@ religious_school = maliki_school
 		adm = 2
 		dip = 4
 		mil = 4
-		leader = {	name = "Kurtoglu Reis"            	type = admiral	fire = 1	shock = 3	manuever = 5	siege = 0	death_date = 1516.1.1 }
+		leader = {	name = "Kurtoglu Reis"            	type = admiral	fire = 1	shock = 3	manuever = 5	siege = 0	death_date = 1535.1.1 }
 	}
 }
 

@@ -17,3 +17,6 @@ capital = 2639
 
 # Yankees and Dixie (tools/gen_minutemen.py)
 1776.7.4 = { unit_type = dc_american }
+
+# Who led it until the Union (tools/gen_first_congress.py)
+1776.8.31 = { monarch = { name = "William Livingston" adm = 4 dip = 4 mil = 3 } }

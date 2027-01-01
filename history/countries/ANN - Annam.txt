@@ -285,4 +285,5 @@ capital = 2373 # Hue
 }
 
 # Later Start Dates Overhaul
+1775.4.19 = { capital = 607 }
 1789.7.14 = { capital = 605 }

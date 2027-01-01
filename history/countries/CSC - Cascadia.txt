@@ -1,5 +1,5 @@
 government = republic
 technology_group = western
-primary_culture = american
+primary_culture = yankee
 religion = protestant
 capital = 872	# Salem

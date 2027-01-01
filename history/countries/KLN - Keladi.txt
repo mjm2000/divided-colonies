@@ -409,4 +409,4 @@ capital = 2032	# Ikkeri
 }
 
 # Later Start Dates Overhaul
-1776.7.4 = { capital = 531 }
+1763.2.16 = { capital = 531 }

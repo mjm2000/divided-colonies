@@ -73,4 +73,4 @@ capital = 554	#Gorkha
 
 # Later Start Dates Overhaul
 1618.5.23 = { capital = 4483 }
-1776.7.4 = { capital = 4484 }
+1775.4.19 = { capital = 4484 }

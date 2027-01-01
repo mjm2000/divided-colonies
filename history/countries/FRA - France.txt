@@ -938,7 +938,7 @@ add_government_reform = autocracy_reform }
 
 1780.1.1 = { leader = {	name = "Jean-Baptiste de Rochambeau"	type = general	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1792.1.1 } }
 
-1780.1.1 = { leader = {	name = "Charles de Ternay"	type = admiral	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1780.1.1 } }
+1780.1.1 = { leader = {	name = "Charles de Ternay"	type = admiral	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1780.12.15 } }
 
 #1780.1.1 = { leader = {	name = "Louis A. Berthier"	type = general	fire = 3	shock = 4	manuever = 3	siege = 0	death_date = 1814.4.11 } }
 
