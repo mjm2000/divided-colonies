@@ -436,6 +436,8 @@ def scripted_triggers(T):
     out.append("# a culture without nations here and without a related culture's\ndc_conf_fam_other = {\n\tNOT = {\n" + "".join(f"\t\tdc_conf_fam_{x} = yes\n" for x in FAMILIES if x in STAND_IN or not any(x in fs for fs in PACKS.values())) + "\t}\n}\n")
     for lean, fams in LEANS.items():
         out.append(f"dc_conf_{lean} = {{\n\tOR = {{\n" + "".join(f"\t\tdc_conf_fam_{x} = yes\n" for x in fams) + "\t}\n}\n")
+    # the American Congress of a game that follows history: it does not fall apart, and its states ratify
+    out.append("dc_conf_history_holds = {\n\ttag = USA\n\thas_global_flag = dc_rail_on\n}\n")
     for g in GROUPS:
         # a state that may join: independent, a nation of the New World, at home in the group
         out.append(f"""dc_conf_state_{g} = {{
@@ -1235,7 +1237,8 @@ option = {{ name = {NS}.13.a }}
     ratify = ai(60, [(1.5, "FROM = { dc_conf_balanced = yes }"), (1.3, "dc_conf_british = yes"), (1.3, "culture_group = FROM")])
     reject = ai(25, [(3, "FROM = { check_variable = { which = dc_central value = 5 } }"), (2, "FROM = { check_variable = { which = dc_central value = 7 } }"),
                      (2, "FROM = { has_country_flag = dc_conf_autocrat }"), (1.5, "dc_conf_iberian = yes"), (1.2, "dc_conf_autocratic = yes"),
-                     (2, "NOT = { culture_group = FROM }"), (0.7, "dc_conf_british = yes"), (1.5, "liberty_desire = 50")])
+                     (2, "NOT = { culture_group = FROM }"), (0.7, "dc_conf_british = yes"), (1.5, "liberty_desire = 50"),
+                     (0, "FROM = { dc_conf_history_holds = yes }")])
     vote = lambda flag, var, word: f"""if = {{
 	limit = {{ FROM = {{ has_country_flag = dc_conf_voting }} }}
 	set_country_flag = {flag}
@@ -1364,6 +1367,11 @@ immediate = {{
 		if = {{
 			limit = {{ has_country_flag = dc_conf_amended }}
 			subtract_variable = {{ which = dc_unity value = 2 }}
+		}}
+		if = {{
+			# the long war may wear the Congress down, but history keeps it together until the constitution
+			limit = {{ dc_conf_history_holds = yes NOT = {{ check_variable = {{ which = dc_unity value = 30 }} }} }}
+			set_variable = {{ which = dc_unity value = 30 }}
 		}}
 		if = {{
 			# a lone nation has no states by design: only a league nobody joined collapses

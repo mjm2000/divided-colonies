@@ -389,6 +389,10 @@ dc_conf_french = {
 		dc_conf_fam_fr = yes
 	}
 }
+dc_conf_history_holds = {
+	tag = USA
+	has_global_flag = dc_rail_on
+}
 dc_conf_state_american_territory = {
 	is_subject = no
 	OR = {

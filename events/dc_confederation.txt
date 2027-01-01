@@ -1116,6 +1116,7 @@ country_event = {
 			modifier = { factor = 2 NOT = { culture_group = FROM } }
 			modifier = { factor = 0.7 dc_conf_british = yes }
 			modifier = { factor = 1.5 liberty_desire = 50 }
+			modifier = { factor = 0 FROM = { dc_conf_history_holds = yes } }
 		}
 	}
 }
@@ -1435,6 +1436,11 @@ country_event = {
 			if = {
 				limit = { has_country_flag = dc_conf_amended }
 				subtract_variable = { which = dc_unity value = 2 }
+			}
+			if = {
+				# the long war may wear the Congress down, but history keeps it together until the constitution
+				limit = { dc_conf_history_holds = yes NOT = { check_variable = { which = dc_unity value = 30 } } }
+				set_variable = { which = dc_unity value = 30 }
 			}
 			if = {
 				# a lone nation has no states by design: only a league nobody joined collapses
