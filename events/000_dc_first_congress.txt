@@ -9,7 +9,7 @@ country_event = {
 	picture = UNIVERSITY_eventPicture
 
 	is_triggered_only = yes
-	trigger = { NOT = { FROM = { has_country_flag = dc_conf_member } } }
+	trigger = { NOT = { FROM = { OR = { has_country_flag = dc_conf_member AND = { has_country_flag = dc_first_handover NOT = { had_country_flag = { flag = dc_first_handover days = 30 } } } } } } }
 	
 	option = {
 		name = "colonial_nation.EVTOPTA91"	# Off with his/her head!		

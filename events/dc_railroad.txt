@@ -16,6 +16,11 @@ country_event = {
 			limit = { OR = { dc_rail_empire = yes AND = { has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } has_saved_global_event_target = dc_rail_b event_target:dc_rail_b = { tag = ROOT } } } }
 			dc_rail_actors = yes
 			if = {
+				limit = { ai = no has_global_flag = dc_rail_party NOT = { has_global_flag = dc_rail_told_48 } NOT = { has_global_flag = dc_rail_intolerable } NOT = { has_global_flag = dc_rail_over } }
+				set_global_flag = dc_rail_told_48
+				country_event = { id = dc_rail.148 }
+			}
+			if = {
 				limit = { has_global_flag = dc_rail_syw_war NOT = { has_global_flag = dc_rail_syw_done } has_saved_global_event_target = dc_rail_f OR = { AND = { NOT = { war_with = event_target:dc_rail_f } had_global_flag = { flag = dc_rail_syw_war days = 60 } } OR = { is_year = 1764 AND = { is_year = 1763 is_month = 1 } } } }
 				set_global_flag = dc_rail_syw_done
 				dc_rail_hubertusburg = yes
@@ -820,6 +825,16 @@ country_event = {
 	trigger = { is_colonial_nation = yes is_subject = yes }
 	option = {
 		name = dc_rail.42.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_42
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.142 }
+				}
+			}
+		}
 		set_global_flag = dc_rail_sons
 		change_variable = { which = dc_griev value = 12 }
 		add_liberty_desire = 10
@@ -1024,6 +1039,16 @@ country_event = {
 	trigger = { is_colonial_nation = yes is_subject = yes }
 	option = {
 		name = dc_rail.46.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_46
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.146 }
+				}
+			}
+		}
 		change_variable = { which = dc_griev value = 18 }
 		add_liberty_desire = 15
 		set_global_flag = dc_rail_sons
@@ -1037,6 +1062,16 @@ country_event = {
 	}
 	option = {
 		name = dc_rail.46.b
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_46
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.146 }
+				}
+			}
+		}
 		add_prestige = 5
 		add_stability = 1
 		change_variable = { which = dc_griev value = 10 }
@@ -1108,6 +1143,16 @@ country_event = {
 	trigger = { is_colonial_nation = yes is_subject = yes }
 	option = {
 		name = dc_rail.48.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_48
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.148 }
+				}
+			}
+		}
 		set_global_flag = dc_rail_party
 		add_prestige = 10
 		change_variable = { which = dc_griev value = 15 }
@@ -1188,6 +1233,16 @@ country_event = {
 	trigger = { is_colonial_nation = yes is_subject = yes }
 	option = {
 		name = dc_rail.50.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_50
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.150 }
+				}
+			}
+		}
 		set_global_flag = dc_rail_congress
 		add_prestige = 10
 		change_variable = { which = dc_griev value = 15 }
@@ -1271,6 +1326,16 @@ country_event = {
 	trigger = { is_colonial_nation = yes is_subject = yes }
 	option = {
 		name = dc_rail.52.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_52
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.152 }
+				}
+			}
+		}
 		clr_country_flag = dc_rev_calmed
 		set_country_flag = dc_rev_crisis
 		set_global_flag = dc_rail_war
@@ -1308,6 +1373,16 @@ country_event = {
 	option = {
 		name = dc_rail.53.a
 		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_53
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.153 }
+				}
+			}
+		}
+		if = {
 			limit = { NOT = { has_country_flag = dc_army_cinc } }
 			dc_army_find_names = yes
 			dc_army_appoint_a = yes	# gen_army.py
@@ -1331,6 +1406,16 @@ country_event = {
 	trigger = { is_at_war = yes }
 	option = {
 		name = dc_rail.54.a
+		if = {
+			limit = { has_saved_global_event_target = dc_rail_b }
+			hidden_effect = {
+				set_global_flag = dc_rail_told_54
+				every_country = {
+					limit = { ai = no NOT = { tag = ROOT } OR = { tag = event_target:dc_rail_b is_subject_of = event_target:dc_rail_b war_with = event_target:dc_rail_b overlord = { war_with = event_target:dc_rail_b } } }
+					country_event = { id = dc_rail.154 }
+				}
+			}
+		}
 		add_prestige = 20
 		add_stability = 1
 		every_country = {
@@ -1477,6 +1562,91 @@ country_event = {
 		ai_chance = {
 			factor = 5
 		}
+	}
+}
+
+# ---- the same news for the other players
+country_event = {
+	id = dc_rail.142
+	title = dc_rail.42.t
+	desc = dc_rail.42.d
+	picture = STREET_SPEECH_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.142.a
+		hidden_effect = { log = "DCX the player reads the news: 42" }
+	}
+}
+
+country_event = {
+	id = dc_rail.146
+	title = dc_rail.46.t
+	desc = dc_rail.46.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.146.a
+		hidden_effect = { log = "DCX the player reads the news: 46" }
+	}
+}
+
+country_event = {
+	id = dc_rail.148
+	title = dc_rail.48.t
+	desc = dc_rail.48.d
+	picture = HARBOUR_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.148.a
+		hidden_effect = { log = "DCX the player reads the news: 48" }
+	}
+}
+
+country_event = {
+	id = dc_rail.150
+	title = dc_rail.50.t
+	desc = dc_rail.50.d
+	picture = DEBATE_REPUBLICAN_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.150.a
+		hidden_effect = { log = "DCX the player reads the news: 50" }
+	}
+}
+
+country_event = {
+	id = dc_rail.152
+	title = dc_rail.52.t
+	desc = dc_rail.52.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.152.a
+		hidden_effect = { log = "DCX the player reads the news: 52" }
+	}
+}
+
+country_event = {
+	id = dc_rail.153
+	title = dc_rail.53.t
+	desc = dc_rail.53.d
+	picture = GENERALS_DISCUSSING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.153.a
+		hidden_effect = { log = "DCX the player reads the news: 53" }
+	}
+}
+
+country_event = {
+	id = dc_rail.154
+	title = dc_rail.54.t
+	desc = dc_rail.54.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = dc_rail.154.a
+		hidden_effect = { log = "DCX the player reads the news: 54" }
 	}
 }
 
