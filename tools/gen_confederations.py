@@ -957,6 +957,9 @@ def decisions(loc):
 """)
     loc += [("dc_conf_two_states_tt", "At least two other independent states of the region, not at war with us, could join"),
             ("dc_conf_convention_tt", "The confederation has lasted three years, or its unity is below 40"),
+            # the names of the two values, as the game shows them in its tooltips
+            ("dc_central", "Power of the central government"),
+            ("dc_unity", "Unity of the states"),
             ("dc_conf_convention_title", "Call a Constitutional Convention"),
             ("dc_conf_convention_desc", "The confederation cannot tax, cannot command and cannot keep its states together for long. A convention of the states can give it a constitution: who governs, how much power the union holds, and how the states are represented. The states must then ratify it."),
             ("dc_conf_devolve_title", "Devolve Power to the States"),
@@ -1462,6 +1465,36 @@ option = {{ name = {NS}.30.a }}
     L((f"{NS}.31.a", "We can do nothing without them."))
     L((f"{NS}.31.b", "Pay it from our own treasury."))
     L((f"{NS}.31.c", "Send troops to collect what is owed."))
+
+    # 32: a player is asked for the convention: the computer takes the decision dc_conf_convention by itself, but a player may
+    # not know of it, and a Congress that waits too long falls apart
+    E.append(event(32, None, f"{NS}.32.d",
+        "immediate = {\n\tclr_country_flag = dc_conf_asked\n\tset_country_flag = dc_conf_asked\n}\n"
+        + option(f"{NS}.32.a", "set_country_flag = dc_conf_convening\ndc_conf_clear_choices = yes\nset_country_flag = dc_conf_convening\n" + f"country_event = {{ id = {NS}.10 }}\n" + log("the player calls a convention"), "")
+        + option(f"{NS}.32.b", "custom_tooltip = dc_conf_wait_tt\n" + log("the player lets the convention wait"), ""),
+        picture="DEBATE_REPUBLICAN_eventPicture", extra="""\ttrigger = {
+\t\tai = no
+\t\thas_country_flag = dc_conf_central
+\t\thas_country_flag = dc_conf_stage_confederation
+\t\tNOT = { has_country_flag = dc_conf_convening }
+\t\tis_at_war = no
+\t\tdc_conf_has_states = yes
+\t\tOR = {
+\t\t\thad_country_flag = { flag = dc_conf_stage_confederation days = 1095 }
+\t\t\tNOT = { check_variable = { which = dc_unity value = 40 } }
+\t\t}
+\t\tOR = {
+\t\t\tNOT = { has_country_flag = dc_conf_asked }
+\t\t\thad_country_flag = { flag = dc_conf_asked days = 365 }
+\t\t}
+\t}
+\tmean_time_to_happen = { days = 1 }
+""").replace("\tis_triggered_only = yes\n", ""))
+    L((f"{NS}.32.t", "A Constitution for the States?"))
+    L((f"{NS}.32.d", "The war is over, and so is the one thing on which the states agreed. Congress may ask them for money, but it cannot make them pay, and every year fewer of them trouble to answer. Some of its members want the states to send delegates to a convention and give the union a constitution: who governs, how much power the union holds, and how the states are represented. The states would then have to ratify it. Others think that the Articles will do."))
+    L((f"{NS}.32.a", "Call a convention of the states."))
+    L((f"{NS}.32.b", "Not yet. The Articles will do for now."))
+    L(("dc_conf_wait_tt", "The states drift apart a little more every year. If their unity falls below 20, the Congress may break up.\\nWe will be asked again in a year, and can call the convention at any time with a decision."))
 
     # 40: the confederation dissolves; 41: a state looks for friends
     E.append(event(40, None, flavoured(40, "dissolution"), option(f"{NS}.40.a", f"""every_subject_country = {{

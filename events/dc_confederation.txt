@@ -1558,6 +1558,47 @@ country_event = {
 }
 
 country_event = {
+	id = dc_conf.32
+	title = dc_conf.32.t
+	desc = dc_conf.32.d
+	picture = DEBATE_REPUBLICAN_eventPicture
+	trigger = {
+		ai = no
+		has_country_flag = dc_conf_central
+		has_country_flag = dc_conf_stage_confederation
+		NOT = { has_country_flag = dc_conf_convening }
+		is_at_war = no
+		dc_conf_has_states = yes
+		OR = {
+			had_country_flag = { flag = dc_conf_stage_confederation days = 1095 }
+			NOT = { check_variable = { which = dc_unity value = 40 } }
+		}
+		OR = {
+			NOT = { has_country_flag = dc_conf_asked }
+			had_country_flag = { flag = dc_conf_asked days = 365 }
+		}
+	}
+	mean_time_to_happen = { days = 1 }
+	immediate = {
+		clr_country_flag = dc_conf_asked
+		set_country_flag = dc_conf_asked
+	}
+	option = {
+		name = dc_conf.32.a
+		set_country_flag = dc_conf_convening
+		dc_conf_clear_choices = yes
+		set_country_flag = dc_conf_convening
+		country_event = { id = dc_conf.10 }
+		hidden_effect = { log = "DCF the player calls a convention" }
+	}
+	option = {
+		name = dc_conf.32.b
+		custom_tooltip = dc_conf_wait_tt
+		hidden_effect = { log = "DCF the player lets the convention wait" }
+	}
+}
+
+country_event = {
 	id = dc_conf.40
 	title = dc_conf.40.t
 	desc = {
