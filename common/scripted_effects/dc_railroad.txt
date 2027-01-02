@@ -1292,21 +1292,11 @@ dc_rail_actors = {
 		save_global_event_target_as = dc_rail_s
 	}
 }
-# history is put on its rails: what has already happened by now?
-dc_rail_begin = {
-	set_global_flag = dc_rail_on
-	clr_global_flag = dc_rail_over
+# the evening before Lexington, once: what has happened by April 1775, and how angry it has made the thirteen
+dc_rail_eve = {
 	if = {
-		limit = { is_year = 1764 }
-		set_global_flag = dc_rail_syw_done
-	}
-	# our start on the day of Lexington
-	if = {
-		limit = {
-			is_year = 1775
-			is_month = 3
-			NOT = { is_year = 1776 }
-		}
+		limit = { NOT = { has_global_flag = dc_rail_eve } }
+		set_global_flag = dc_rail_eve
 		set_global_flag = dc_rail_stamps
 		set_global_flag = dc_rail_sons
 		set_global_flag = dc_rail_tea
@@ -1322,6 +1312,24 @@ dc_rail_begin = {
 			add_liberty_desire = 60
 			add_country_modifier = { name = dc_rail_resolve duration = 3650 }
 		}
+	}
+}
+# history is put on its rails: what has already happened by now?
+dc_rail_begin = {
+	set_global_flag = dc_rail_on
+	clr_global_flag = dc_rail_over
+	if = {
+		limit = { is_year = 1764 }
+		set_global_flag = dc_rail_syw_done
+	}
+	# our start on the day of Lexington
+	if = {
+		limit = {
+			is_year = 1775
+			is_month = 3
+			NOT = { is_year = 1776 }
+		}
+		dc_rail_eve = yes
 		# the shot is fired today
 		random_country = {
 			limit = { dc_rail_empire = yes }

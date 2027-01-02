@@ -1811,6 +1811,65 @@ country_event = {
 	option = { name = dc_rail.1.t }
 }
 
+# the first day of any game, once (not when a save is loaded): is it the day of Lexington?
+country_event = {
+	id = dc_rail.72
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { NOT = { has_global_flag = dc_rail_began } }
+	immediate = {
+		set_global_flag = dc_rail_began
+		if = {
+			limit = { is_year = 1775 is_month = 3 NOT = { is_year = 1776 } NOT = { has_global_flag = dc_rail_war } NOT = { has_global_flag = dc_rail_over } }
+			random_country = {
+				limit = { dc_rail_america = yes }
+				country_event = { id = dc_rail.73 }
+			}
+		}
+	}
+	option = { name = dc_rail.1.t }
+}
+
+# the shot at Lexington, in every game that starts in April 1775 (ROOT: the British crown)
+country_event = {
+	id = dc_rail.73
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { dc_rail_america = yes NOT = { has_global_flag = dc_rail_war } NOT = { has_global_flag = dc_rail_beat_lexington } }
+	immediate = {
+		dc_rail_actors = yes
+		dc_rail_eve = yes
+		set_global_flag = dc_rail_beat_lexington
+		random_subject_country = {
+			limit = { is_colonial_nation = yes owns = 968 }
+			country_event = { id = dc_rail.52 }
+		}
+	}
+	option = { name = dc_rail.1.t }
+}
+
+# monthly, when history runs free: is the war for America over? (dc_rail.1 asks it on the rails)
+country_event = {
+	id = dc_rail.74
+	title = dc_rail.1.t
+	desc = dc_rail.1.t
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { NOT = { has_global_flag = dc_rail_on } has_global_flag = dc_rail_war NOT = { has_global_flag = dc_rail_over } had_global_flag = { flag = dc_rail_war days = 90 } is_subject = no has_saved_global_event_target = dc_rail_b event_target:dc_rail_b = { tag = ROOT } NOT = { any_country = { dc_rail_rebel = yes war_with = ROOT } } }
+	immediate = {
+		set_global_flag = dc_rail_over
+		hidden_effect = { log = "DCX the war for America is over" }
+	}
+	option = { name = dc_rail.1.t }
+}
+
 country_event = {
 	id = dc_rail.71
 	title = dc_rail.71.t

@@ -1,7 +1,7 @@
 ﻿l_french:
  dc_rail.1.t:0 "OK"
  dc_rail.3.t:0 "The Rails of History"
- dc_rail.3.d:0 "This game can keep to the course of our own history. On those rails, great events come in the year and month in which they came, as long as what caused them is there: colonies of New England merged into one and set free again, a war between Britain and France for the Ohio, stamps and tea, a massacre in Boston, and a shot at Lexington. Britain usually wins its war with France, but not always. Whoever makes the decisions can still choose another way at every turn.\n\nIf history runs free, colonies rebel when war, taxes and bad decisions drive them to it, and in some games none ever will. You can also ask for one to break out by about 1785 in any case. All this can be changed later with a decision."
+ dc_rail.3.d:0 "This game can keep to the course of our own history. On those rails, great events come in the year and month in which they came, as long as what caused them is there: colonies of New England merged into one and set free again, a war between Britain and France for the Ohio, stamps and tea, a massacre in Boston, and a shot at Lexington. Britain usually wins its war with France, but not always. Whoever makes the decisions can still choose another way at every turn.\n\nIf history runs free, colonies rebel when war, taxes and bad decisions drive them to it, and in some games none ever will. You can also ask for one to break out by about 1785 in any case. A game that begins in April 1775 begins with the shot at Lexington, whatever you choose here. All this can be changed later with a decision."
  dc_rail.3.a:0 "History keeps to its rails."
  dc_rail.3.b:0 "Let history run free."
  dc_rail.3.c:0 "Let it run free, but there will be a revolution."

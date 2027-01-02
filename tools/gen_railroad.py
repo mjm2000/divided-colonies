@@ -293,21 +293,11 @@ dc_rail_actors = {
 		save_global_event_target_as = dc_rail_s
 	}
 }
-# history is put on its rails: what has already happened by now?
-dc_rail_begin = {
-	set_global_flag = dc_rail_on
-	clr_global_flag = dc_rail_over
+# the evening before Lexington, once: what has happened by April 1775, and how angry it has made the thirteen
+dc_rail_eve = {
 	if = {
-		limit = { is_year = 1764 }
-		set_global_flag = dc_rail_syw_done
-	}
-	# our start on the day of Lexington
-	if = {
-		limit = {
-			is_year = 1775
-			is_month = 3
-			NOT = { is_year = 1776 }
-		}
+		limit = { NOT = { has_global_flag = dc_rail_eve } }
+		set_global_flag = dc_rail_eve
 		set_global_flag = dc_rail_stamps
 		set_global_flag = dc_rail_sons
 		set_global_flag = dc_rail_tea
@@ -323,6 +313,24 @@ dc_rail_begin = {
 			add_liberty_desire = 60
 			add_country_modifier = { name = dc_rail_resolve duration = 3650 }
 		}
+	}
+}
+# history is put on its rails: what has already happened by now?
+dc_rail_begin = {
+	set_global_flag = dc_rail_on
+	clr_global_flag = dc_rail_over
+	if = {
+		limit = { is_year = 1764 }
+		set_global_flag = dc_rail_syw_done
+	}
+	# our start on the day of Lexington
+	if = {
+		limit = {
+			is_year = 1775
+			is_month = 3
+			NOT = { is_year = 1776 }
+		}
+		dc_rail_eve = yes
 		# the shot is fired today
 		random_country = {
 			limit = { dc_rail_empire = yes }
@@ -637,7 +645,7 @@ def events():
     a = E.append
     L("dc_rail.1.t", "OK")
     a(hidden("dc_rail.1", "monthly, for every country: is something due? (ROOT is the crown it is about)", clock(), "has_global_flag = dc_rail_on is_subject = no"))
-    a(ev("dc_rail.3", "The Rails of History", "This game can keep to the course of our own history. On those rails, great events come in the year and month in which they came, as long as what caused them is there: colonies of New England merged into one and set free again, a war between Britain and France for the Ohio, stamps and tea, a massacre in Boston, and a shot at Lexington. Britain usually wins its war with France, but not always. Whoever makes the decisions can still choose another way at every turn.\\n\\nIf history runs free, colonies rebel when war, taxes and bad decisions drive them to it, and in some games none ever will. You can also ask for one to break out by about 1785 in any case. All this can be changed later with a decision.",
+    a(ev("dc_rail.3", "The Rails of History", "This game can keep to the course of our own history. On those rails, great events come in the year and month in which they came, as long as what caused them is there: colonies of New England merged into one and set free again, a war between Britain and France for the Ohio, stamps and tea, a massacre in Boston, and a shot at Lexington. Britain usually wins its war with France, but not always. Whoever makes the decisions can still choose another way at every turn.\\n\\nIf history runs free, colonies rebel when war, taxes and bad decisions drive them to it, and in some games none ever will. You can also ask for one to break out by about 1785 in any case. A game that begins in April 1775 begins with the shot at Lexington, whatever you choose here. All this can be changed later with a decision.",
          [("History keeps to its rails.", FREE + "dc_rail_begin = yes\n", 1), ("Let history run free.", "clr_global_flag = dc_rail_on\n" + FREE + log("history runs free"), 1),
           ("Let it run free, but there will be a revolution.", "clr_global_flag = dc_rail_on\nclr_global_flag = dc_rev_natural\nset_global_flag = dc_rev_always\n" + log("free, with a revolution"), 1)], "BIG_BOOK"))
 
@@ -750,6 +758,15 @@ def events():
     # ---- the first day of the American Revolution: which side?
     a(hidden("dc_rail.70", "the start of 1775, once: ask the British player for a side", "set_global_flag = dc_rail_side\n" + send("dc_rail.71"),
              "ai = no is_year = 1775 NOT = { is_year = 1776 } NOT = { has_global_flag = dc_rail_side } has_global_flag = dc_rail_war dc_rev_british = yes is_subject = no any_country = { has_country_flag = dc_rev_leader }", "\tmean_time_to_happen = { days = 1 }\n"))
+    # the start of 1775 begins with the war, also when history runs free or nobody answers dc_rail.3
+    a(hidden("dc_rail.72", "the first day of any game, once (not when a save is loaded): is it the day of Lexington?",
+             gset("began") + when(f"is_year = 1775 is_month = 3 NOT = {{ is_year = 1776 }} {no('war')} {no('over')}",
+                                  "random_country = {\n\tlimit = { dc_rail_america = yes }\n\t" + send("dc_rail.73") + "}\n"), no("began")))
+    a(hidden("dc_rail.73", "the shot at Lexington, in every game that starts in April 1775 (ROOT: the British crown)",
+             "dc_rail_actors = yes\ndc_rail_eve = yes\n" + gset("beat_lexington") + to_boston("dc_rail.52"), f"dc_rail_america = yes {no('war')} {no('beat_lexington')}"))
+    a(hidden("dc_rail.74", "monthly, when history runs free: is the war for America over? (dc_rail.1 asks it on the rails)",
+             gset("over") + log("the war for America is over"),
+             f"NOT = {{ has_global_flag = dc_rail_on }} {has('war')} {no('over')} had_global_flag = {{ flag = dc_rail_war days = 90 }} is_subject = no has_saved_global_event_target = dc_rail_b {B} = {{ tag = ROOT }} NOT = {{ any_country = {{ dc_rail_rebel = yes war_with = ROOT }} }}"))
     a(ev("dc_rail.71", "Which Side Are You On?", "The colonies have risen. From here you can lead the empire that must bring them back across three thousand miles of ocean, or you can cross the ocean yourself and lead the rebels.",
          [("I stand with the king.", "add_stability = 1\n", 1), ("I stand with the colonies.", log("the player joins the rebels") + "switch_tag = event_target:dc_rail_leader\n", 0, "has_saved_event_target = dc_rail_leader")], "REVOLUTION", "", leader))
 
@@ -897,7 +914,7 @@ def main():
         "common/event_modifiers/dc_railroad.txt": HEAD + "".join(block(k, "".join(f"{x} = {y}\n" for x, y in m.items())) for k, (_, _, m) in {**MODIFIERS, **PROVINCE_MODIFIERS}.items()),
         "common/opinion_modifiers/dc_railroad.txt": HEAD + "".join(block(k, f"opinion = {v}\nyearly_decay = 2\n") for k, (_, v) in OPINIONS.items()),
         # lists of one name in several files are added together
-        "common/on_actions/dc_railroad_on_actions.txt": HEAD + "on_startup = {\n\tevents = { dc_rail.80 }\n}\non_yearly_pulse = {\n\tevents = { dc_rail.96 }\n}\non_monthly_pulse = {\n\tevents = { dc_rail.1 }\n}\non_yearly_pulse_3 = {\n\tevents = { dc_merge.1 }\n}\n",
+        "common/on_actions/dc_railroad_on_actions.txt": HEAD + "on_startup = {\n\tevents = { dc_rail.80 dc_rail.72 }\n}\non_yearly_pulse = {\n\tevents = { dc_rail.96 }\n}\non_monthly_pulse = {\n\tevents = { dc_rail.1 dc_rail.74 }\n}\non_yearly_pulse_3 = {\n\tevents = { dc_merge.1 }\n}\n",
         "common/cb_types/dc_railroad_cb.txt": HEAD + "cb_dc_rail_empire = {\n\tvalid_for_subject = no\n\tis_triggered_only = yes\n\tmonths = 24\n\n\twar_goal = superiority_dc_rail\n}\n",
         "common/wargoal_types/dc_railroad_goals.txt": HEAD + """superiority_dc_rail = {
 	type = superiority
