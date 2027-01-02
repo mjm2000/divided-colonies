@@ -3,6 +3,7 @@ common/scripted_effects/dc_railroad.txt
 events/dc_railroad.txt
 decisions/dc_railroad.txt
 common/event_modifiers/dc_railroad.txt
+common/triggered_modifiers/dc_railroad.txt
 common/opinion_modifiers/dc_railroad.txt
 common/on_actions/dc_railroad_on_actions.txt
 common/cb_types/dc_railroad_cb.txt

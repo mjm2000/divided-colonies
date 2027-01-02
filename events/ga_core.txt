@@ -1219,3 +1219,18 @@ country_event = {
 	}
 	option = { name = ga_core.t }
 }
+
+# the first day: the decision "Colonial Identity" shows a number only once it has been counted
+country_event = {
+	id = ga_core.3
+	title = ga_core.t
+	desc = ga_core.t
+	picture = RELIGION_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { ga_awakening_colony = yes }
+	immediate = {
+		change_variable = { which = ga_identity value = 0 }
+	}
+	option = { name = ga_core.t }
+}

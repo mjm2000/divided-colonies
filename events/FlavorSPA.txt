@@ -1362,6 +1362,7 @@ country_event = {
 	trigger = {
 		tag = SPA
 		is_year = 1800
+		NOT = { has_global_flag = dc_may_begun }	# gen_second_of_may.py tells it in its own time
 		NOT = { has_reform = parliamentary_reform }
 		NOT = { has_reform = celestial_empire }
 		government = monarchy

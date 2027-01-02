@@ -203,6 +203,7 @@ country_event = {
 		NOT = { has_country_flag = ga_expelled_jesuits }
 		any_subject_country = { is_colonial_nation_of = ROOT religion = catholic ga_new_world_nation = yes }
 		is_year = 1757
+		NOT = { is_year = 1790 }
 		NOT = { has_country_flag = ga_f_ga_jesuit_4 }
 	}
 	immediate = {

@@ -16,6 +16,7 @@ country_event = {
 	trigger = {
 		has_dlc = "Golden Century"
 		NOT = { exists = NSS }
+		NOT = { is_year = 1740 }
 		has_global_flag = golden_age_of_piracy
 		NOT = { has_reform = pirate_republic_reform }
 		OR = {

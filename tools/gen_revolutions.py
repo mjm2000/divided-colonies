@@ -250,6 +250,18 @@ add_country_modifier = { name = dc_rev_cause duration = 3650 }
 add_treasury = 150
 add_yearly_manpower = 2
 capital_scope = { build_to_forcelimit = { infantry = 0.7 cavalry = 0.1 artillery = 0.2 } }
+# the thirteen can rise without Lexington, as when Britain gave way in 1775 and it did not help: it is the war for America all the same
+if = {
+	limit = {
+		has_global_flag = dc_rail_temper
+		NOT = { has_global_flag = dc_rail_war }
+		NOT = { is_year = 1790 }
+		dc_rail_thirteen = yes
+		colonial_parent = { has_country_flag = dc_rail_crown }
+	}
+	set_global_flag = dc_rail_war
+	clr_global_flag = dc_rail_over
+}
 """))
     o.append("# ROOT, a colony, takes up arms first\n" + scope("dc_rev_declare", """# the game can bring sister colonies into the war at once, as our allies: remember who they are
 every_country = {

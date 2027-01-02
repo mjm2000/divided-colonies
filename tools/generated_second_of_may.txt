@@ -1,0 +1,11 @@
+common/scripted_triggers/dc_second_of_may.txt
+common/scripted_effects/dc_second_of_may.txt
+events/dc_second_of_may.txt
+common/event_modifiers/dc_second_of_may.txt
+common/on_actions/dc_second_of_may_on_actions.txt
+common/bookmarks/dc_second_of_may.txt
+history/provinces/217 - Madrid.txt
+localisation/dc_second_of_may_l_english.yml
+localisation/dc_second_of_may_l_french.yml
+localisation/dc_second_of_may_l_german.yml
+localisation/dc_second_of_may_l_spanish.yml

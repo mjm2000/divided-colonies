@@ -912,6 +912,21 @@ def main():
         "events/dc_railroad.txt": events(),
         "decisions/dc_railroad.txt": decisions(),
         "common/event_modifiers/dc_railroad.txt": HEAD + "".join(block(k, "".join(f"{x} = {y}\n" for x, y in m.items())) for k, (_, _, m) in {**MODIFIERS, **PROVINCE_MODIFIERS}.items()),
+        # "if the temper stays low, there will be no revolution": without this the game's own count of armies could still start one
+        "common/triggered_modifiers/dc_railroad.txt": HEAD + block("dc_act_content", """potential = {
+	is_colonial_nation = yes
+	has_global_flag = dc_rail_temper
+	NOT = { is_year = 1800 }
+}
+trigger = {
+	is_subject = yes
+	overlord = {
+		has_country_flag = dc_rail_crown
+		NOT = { check_variable = { which = dc_act_temper value = 5 } }
+	}
+}
+liberty_desire = -40
+"""),
         "common/opinion_modifiers/dc_railroad.txt": HEAD + "".join(block(k, f"opinion = {v}\nyearly_decay = 2\n") for k, (_, v) in OPINIONS.items()),
         # lists of one name in several files are added together
         "common/on_actions/dc_railroad_on_actions.txt": HEAD + "on_startup = {\n\tevents = { dc_rail.80 dc_rail.72 }\n}\non_yearly_pulse = {\n\tevents = { dc_rail.96 }\n}\non_monthly_pulse = {\n\tevents = { dc_rail.1 dc_rail.74 }\n}\non_yearly_pulse_3 = {\n\tevents = { dc_merge.1 }\n}\n",
@@ -955,6 +970,7 @@ def main():
         "common/bookmarks/dc_american_revolution.txt": HEAD + "bookmark =\n{\n\tname = \"DC_REVOLUTION_NAME\"\n\tdesc = \"DC_REVOLUTION_DESC\"\n\tdate = 1775.4.19\n\n\tcountry = GBR\n\tcountry = FRA\n\tcountry = SPA\n}\n",
     }
     files["common/bookmarks/dc_price_of_victory.txt"] = HEAD + "bookmark =\n{\n\tname = \"DC_1763_NAME\"\n\tdesc = \"DC_1763_DESC\"\n\tdate = 1763.2.16\n\n\tcountry = GBR\n\tcountry = FRA\n\tcountry = SPA\n}\n"
+    L("dc_act_content", "Salutary Neglect"); L("desc_dc_act_content", "They are left alone, and they are fond of us for it. It lasts while the temper of America is below 5.")
     L("DC_1763_NAME", "The Price of Victory"); L("DC_1763_DESC", "It is February 1763. Britain has won the Seven Years' War and an empire in America, and it owes a hundred and forty million pounds. Sugar, stamps, tea: every way to make the colonies pay is a step towards Lexington. Playing Britain, you can take that road as history did, or keep America's temper low, pay the debt at home, and hold the empire together.")
     # a tooltip does not look up $names$: write them out
     names = {k: v[0] for k, v in MODIFIERS.items()}

@@ -277,6 +277,8 @@
  dc_merge_australia_desc:0 "All our colonies in Australia will be merged into one, with one governor and one treasury. It will pay better, and it will not be loved. The colonists may rise to demand their old colonies back."
  dc_split_australia_title:0 "Restore the Old Colonies of Australia"
  dc_split_australia_desc:0 "The colony that was made of Australia will be taken apart, and each of the old colonies will have its own government again."
+ dc_act_content:0 "Salutary Neglect"
+ desc_dc_act_content:0 "They are left alone, and they are fond of us for it. It lasts while the temper of America is below 5."
  DC_1763_NAME:0 "The Price of Victory"
  DC_1763_DESC:0 "It is February 1763. Britain has won the Seven Years' War and an empire in America, and it owes a hundred and forty million pounds. Sugar, stamps, tea: every way to make the colonies pay is a step towards Lexington. Playing Britain, you can take that road as history did, or keep America's temper low, pay the debt at home, and hold the empire together."
  dc_act_feel_m40_m25:0 "In each of the thirteen colonies: §G-40§! grievance, §G-25%§! liberty desire."
