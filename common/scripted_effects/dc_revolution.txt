@@ -210,6 +210,9 @@ dc_rev_recognise = {
 			has_country_flag = dc_rev_rebel
 			war_with = ROOT
 		}
+		# the peace takes a rebel back for a moment before it is free: no "Independence War Fails" (gen_first_congress.py)
+		clr_country_flag = dc_rev_recognised
+		set_country_flag = dc_rev_recognised
 		set_country_flag = dc_rev_let_go
 	}
 	# marked first: peace with one rebel can end the war for the others too
