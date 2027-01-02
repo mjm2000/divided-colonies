@@ -52,7 +52,7 @@ dc_first_meet = {
 	}
 	USA = {
 		dc_conf_new_congress_american_territory = yes
-		define_ruler = { name = "John Hancock" adm = 4 dip = 4 mil = 2 age = 38 }
+		define_ruler = { name = "John Hancock" adm = 4 dip = 4 mil = 2 age = 38 culture = yankee }
 		set_country_flag = dc_first_war
 		country_event = { id = dc_first.4 days = 4 }
 	}

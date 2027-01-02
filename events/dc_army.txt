@@ -338,7 +338,7 @@ country_event = {
 	desc = dc_army.4.d
 	picture = WOUNDED_SOLDIERS_eventPicture
 	trigger = {
-		has_country_flag = dc_army_cinc is_subject = no NOT = { has_country_flag = dc_army_rules } NOT = { has_country_flag = dc_army_retired } is_at_war = yes NOT = { stability = 3 }
+		has_country_flag = dc_army_cinc is_subject = no NOT = { has_country_flag = dc_army_rules } NOT = { has_country_flag = dc_army_retired } is_at_war = yes NOT = { stability = 3 } OR = { is_month = 10 NOT = { is_month = 2 } }
 		NOT = { has_country_flag = dc_army_e4 }
 	}
 	mean_time_to_happen = {
@@ -429,7 +429,7 @@ country_event = {
 	desc = dc_army.6.d
 	picture = ANGRY_MOB_eventPicture
 	trigger = {
-		has_country_flag = dc_army_cinc is_subject = no NOT = { has_country_flag = dc_army_rules } NOT = { has_country_flag = dc_army_retired } is_at_war = yes
+		has_country_flag = dc_army_cinc is_subject = no NOT = { has_country_flag = dc_army_rules } NOT = { has_country_flag = dc_army_retired } is_at_war = yes had_country_flag = { flag = dc_army_cinc days = 365 }
 		NOT = { has_country_flag = dc_army_e6 }
 	}
 	mean_time_to_happen = {

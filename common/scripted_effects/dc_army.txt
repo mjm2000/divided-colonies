@@ -3303,6 +3303,7 @@ dc_army_appoint_a = {
 	clr_country_flag = dc_army_rules
 	set_variable = { which = dc_army_fame value = 45 }
 	set_variable = { which = dc_army_amb value = 15 }
+	dc_army_drop_general = yes
 	dc_army_make_general = yes
 }
 dc_army_appoint_b = {
@@ -3316,6 +3317,7 @@ dc_army_appoint_b = {
 	clr_country_flag = dc_army_rules
 	set_variable = { which = dc_army_fame value = 30 }
 	set_variable = { which = dc_army_amb value = 50 }
+	dc_army_drop_general = yes
 	dc_army_make_general = yes
 }
 dc_army_appoint_c = {
@@ -3329,6 +3331,7 @@ dc_army_appoint_c = {
 	clr_country_flag = dc_army_rules
 	set_variable = { which = dc_army_fame value = 60 }
 	set_variable = { which = dc_army_amb value = 30 }
+	dc_army_drop_general = yes
 	dc_army_make_general = yes
 }
 # he is gone: dead, or forgotten. In time there may be another

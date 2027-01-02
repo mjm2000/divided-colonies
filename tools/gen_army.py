@@ -124,7 +124,7 @@ def effects():
         "else_if" if i else "if") for i, (s, m, n) in enumerate(EACH)) + flag("dc_army_rules") + noflag("dc_army_retired"))
     for m, d in MEN.items():
         o += block(f"dc_army_appoint_{m}", "".join(noflag(f"dc_army_is_{x}") for x in MEN) + flag(f"dc_army_is_{m}") + flag("dc_army_cinc") + flag("dc_army_called")
-            + noflag("dc_army_retired") + noflag("dc_army_rules") + setv("dc_army_fame", d["fame"]) + setv("dc_army_amb", d["amb"]) + "dc_army_make_general = yes\n")
+            + noflag("dc_army_retired") + noflag("dc_army_rules") + setv("dc_army_fame", d["fame"]) + setv("dc_army_amb", d["amb"]) + "dc_army_drop_general = yes\ndc_army_make_general = yes\n") # the country may have him already: no second Washington
     o += "# he is gone: dead, or forgotten. In time there may be another\n"
     o += block("dc_army_forget", "dc_army_drop_general = yes\n" + "".join(noflag(f"dc_army_{x}") for x in
         ["cinc", "retired", "rules", "fought", "letter", "unpaid", "ask", "stood", "seized", "home", "oath"] + [f"is_{m}" for m in MEN])
@@ -205,7 +205,7 @@ def events(loc):
 
     # ---- the war
     WAR = SERVES + " is_at_war = yes"
-    ev(4, "Winter Quarters", f"Snow lies on the huts of the army's winter camp. The men have no shoes, and the horses are being eaten. {CMD} writes that unless something is done, the army must starve, dissolve, or disperse to find food.{MOOD}", WAR + " NOT = { stability = 3 }",
+    ev(4, "Winter Quarters", f"Snow lies on the huts of the army's winter camp. The men have no shoes, and the horses are being eaten. {CMD} writes that unless something is done, the army must starve, dissolve, or disperse to find food.{MOOD}", WAR + " NOT = { stability = 3 } OR = { is_month = 10 NOT = { is_month = 2 } }", # November to February
         [("a", "The commander shares the men's hut and their bread.", "add_army_tradition = 5\nadd_yearly_manpower = -0.25\n" + mod("winter", 2) + man(12), 50),
          ("b", "Take what we need from the farms.", "add_yearly_manpower = 0.1\n" + block("random_owned_province", "add_unrest = 5\n") + man(-8, 8), 20),
          ("c", "Buy flour, whatever it costs.", "add_years_of_income = -0.4\n" + man(5), 30)],
@@ -214,7 +214,7 @@ def events(loc):
         [("a", "Let him drill the whole army.", "add_army_professionalism = 0.05\n" + mod("drill", 10), 60),
          ("b", "Citizens don't march like serfs.", "add_army_tradition = 5\n" + man(5), 20)],
         "LAND_MILITARY_eventPicture", 18, "dc_army_e5")
-    ev(6, "The Regiments Want Their Pay", f"Two regiments have formed up without their officers. They have not been paid for a year, and what they were paid with before that buys nothing. {CMD} asks what he may promise them.{MOOD}", WAR,
+    ev(6, "The Regiments Want Their Pay", f"Two regiments have formed up without their officers. They have not been paid for a year, and what they were paid with before that buys nothing. {CMD} asks what he may promise them.{MOOD}", WAR + " had_country_flag = { flag = dc_army_cinc days = 365 }",
         [("a", "Pay them in silver.", "add_years_of_income = -0.75\n" + man(3, -5), 30),
          ("b", "Print more paper.", "add_inflation = 4\n" + mod("paper", 3), 40),
          ("c", "Let the commander settle it his own way.", man(5, 15) + flag("dc_army_unpaid"), 20),

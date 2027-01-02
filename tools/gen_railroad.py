@@ -987,7 +987,7 @@ def main():
     L("cb_dc_rail_empire", "War for an Empire"); L("cb_dc_rail_empire_desc", "Two crowns claim the same continent.")
     L("superiority_dc_rail", "War for an Empire"); L("superiority_dc_rail_desc", "Win the war at sea, in the forests and on the battlefields of Europe.")
     L("DC_RAIL_WAR_NAME", "Seven Years' War")
-    L("DC_REVOLUTION_NAME", "The American Revolution"); L("DC_REVOLUTION_DESC", "It is the 19th of April 1775. In the night a column of British regulars has marched out of Boston to seize the powder at Concord, and on the green at Lexington seventy farmers are waiting for them. Keep history on its rails and the thirteen colonies will rise at once. Playing Britain, you can choose which side to lead.")
+    L("DC_REVOLUTION_NAME", "The American Revolution"); L("DC_REVOLUTION_DESC", "It is the 19th of April 1775. In the night a column of British regulars has marched out of Boston to seize the powder at Concord, and on the green at Lexington seventy farmers are waiting for them. The thirteen colonies will rise at once, whether history keeps to its rails or runs free. Playing Britain, you can choose which side to lead.")
     assert not re.search(r'log = "[^"]*\[', files["common/scripted_effects/dc_railroad.txt"])
     write_files(files, LOC, "dc_railroad", OUTPUT_LIST)
 

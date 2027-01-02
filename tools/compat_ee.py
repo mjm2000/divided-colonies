@@ -41,6 +41,7 @@ conflicts = 0; both = sorted(f for f in files(E) & files(D) if f.endswith(".txt"
 for f in both:
     v, e, d = (norm(rd(os.path.join(r, f))) for r in (V, E, D))
     if not v.strip(): wr(f, d); continue
+    if "# Empty on purpose" in d: wr(f, rd(os.path.join(D, f))); continue # formables of the game that we took out stay out
     p = [os.path.join(T, x) for x in ("_d", "_v", "_e")]
     for q, t in zip(p, (d, v, e)): open(q, "w", encoding="latin-1", newline="").write(t)
     t = subprocess.run(["git", "merge-file", "-p", "-q", "--diff3", "-L", "dc", "-L", "v", "-L", "ee", *p], capture_output=True).stdout.decode("latin-1")
